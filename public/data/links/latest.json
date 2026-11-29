@@ -1,27 +1,147 @@
 {
-  "version": "2026-11-28T16:45:31.675Z",
-  "generatedAt": "2026-11-28T16:45:31.675Z",
+  "version": "2026-11-29T00:22:41.908Z",
+  "generatedAt": "2026-11-29T00:22:41.908Z",
   "source": "hn.algolia",
   "items": [
     {
-      "id": "50679255",
-      "title": "Bifrost: Privacy-Preserving Transformer and LLM Serving Hybrid Tee–FHE Inference",
-      "url": "https://arxiv.org/abs/2606.17421",
-      "summary": "Abstract page for arXiv paper 2606.17421: Bifrost: Hybrid TEE-FHE Inference for Privacy-Preserving Transformer and LLM Serving",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-11-28T16:32:06Z",
+      "id": "50682672",
+      "title": "David Fincher Says A.I. Isn't \"Hurting Cinema,\" Defends Its Use in 'Cliff Booth'",
+      "url": "https://theplaylist.net/david-fincher-cliff-booth-ai-hurting-cinema-controversy-20261128/",
+      "summary": "David Fincher defends his use of A.I. in ‘Cliff Booth,’ detailing digital alterations and dismissing claims that it’s hurting cinema.",
+      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
+      "publishedAt": "2026-11-28T22:13:46Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 15,
+      "author": "Michelangelo11",
+      "likes": 1,
+      "views": 0,
+      "retweets": 0,
+      "text": "David Fincher defends his use of A.I. in ‘Cliff Booth,’ detailing digital alterations and dismissing claims that it’s hurting cinema.",
+      "author_name": "Michelangelo11"
+    },
+    {
+      "id": "50682501",
+      "title": "Musk Wants AI in Space. It's About Money, Not Mars",
+      "url": "https://www.youtube.com/watch?v=yGuj9rIUfWI",
+      "summary": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
+      "publishedAt": "2026-11-28T21:54:08Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
       "score": 17,
-      "author": "yubblegum",
+      "author": "frag",
+      "likes": 3,
+      "views": 1,
+      "retweets": 0,
+      "text": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+      "author_name": "frag"
+    },
+    {
+      "id": "50682205",
+      "title": "Los Angeles schools block Google's AI features, consider dropping products",
+      "url": "https://www.pbs.org/newshour/education/as-google-threatens-to-cut-schools-search-access-los-angeles-blocks-ai-features",
+      "summary": "The LA district, which enrolls half a million students, has made no formal announcement, and the move caught parents and students by surprise, said Bridie Lee, a leader of Schools Beyond Screens LA.",
+      "interpretation": "这条信息更像是市场信号：产品正在从概念迭代走向商业模型验证，真正决定胜负的，是是否能快速形成持续增长。",
+      "publishedAt": "2026-11-28T21:24:12Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 20,
+      "author": "geox",
+      "likes": 6,
+      "views": 1,
+      "retweets": 0,
+      "text": "The LA district, which enrolls half a million students, has made no formal announcement, and the move caught parents and students by surprise, said Bridie Lee, a leader of Schools Beyond Screens LA.",
+      "author_name": "geox"
+    },
+    {
+      "id": "50681853",
+      "title": "The math behind large language models",
+      "url": "https://avidlive.ai/llm-math",
+      "summary": "73 formulas in 20 sections, from byte-pair encoding to speculative decoding. Each with a plain explanation, where a model uses it, a runnable NumPy snippet and the original paper.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-11-28T20:44:54Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 18,
+      "author": "dluuuu",
+      "likes": 4,
+      "views": 0,
+      "retweets": 0,
+      "text": "73 formulas in 20 sections, from byte-pair encoding to speculative decoding. Each with a plain explanation, where a model uses it, a runnable NumPy snippet and the original paper.",
+      "author_name": "dluuuu"
+    },
+    {
+      "id": "50681817",
+      "title": "The NYT's new AI columnist was paid by an Anthropic investor",
+      "url": "https://x.com/i/trending/2126384772712648849",
+      "summary": "On November 17, 2026, the Times hired Sun, publishing her piece on Anthropic employees the next day amid the firm&#x27;s $83-per-share IPO. Reports revealed her earlier Omidyar Network stipend from its residency program, which holds over $55 million in Anthropic shares bought cheaply in 2024; neither the essay nor her…",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-11-28T20:42:10Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 39,
+      "author": "analyst74",
+      "likes": 6,
+      "views": 2,
+      "retweets": 0,
+      "text": "On November 17, 2026, the Times hired Sun, publishing her piece on Anthropic employees the next day amid the firm&#x27;s $83-per-share IPO. Reports revealed her earlier Omidyar Network stipend from its residency program, which holds over $55 million in Anthropic shares bought cheaply in 2024; neither the essay nor her…",
+      "author_name": "analyst74"
+    },
+    {
+      "id": "50681170",
+      "title": "How do you know your AI agent is quietly wrong in production?",
+      "url": "https://github.com/openlit/openlit",
+      "summary": "Same agent, Smaller bill. The tools and infrastructure to get more work from your AI. Fewer tokens. Less compute. Lower cost. - openlit/openlit",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-11-28T19:29:40Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 32,
+      "author": "amanag041",
       "likes": 1,
       "views": 0,
       "retweets": 0,
-      "text": "Abstract page for arXiv paper 2606.17421: Bifrost: Hybrid TEE-FHE Inference for Privacy-Preserving Transformer and LLM Serving",
-      "author_name": "yubblegum"
+      "text": "Same agent, Smaller bill. The tools and infrastructure to get more work from your AI. Fewer tokens. Less compute. Lower cost. - openlit/openlit",
+      "author_name": "amanag041"
+    },
+    {
+      "id": "50679673",
+      "title": "Anthropic: Claude has not been trained to sabotage work",
+      "url": "https://twitter.com/edwinarbus/status/2126507795642187855",
+      "summary": "Claude has not been trained to sabotage work. Yes, it sometimes makes mistakes, and other agents might identify them, but this isn’t sabotage. There have been a few screenshots floating around of an outdated Fable 5 system card. For the first two days of Fable 5&#x27;s launch in June, we did apply non-…",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-11-28T17:09:03Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 24,
+      "author": "enraged_camel",
+      "likes": 7,
+      "views": 0,
+      "retweets": 0,
+      "text": "Claude has not been trained to sabotage work. Yes, it sometimes makes mistakes, and other agents might identify them, but this isn’t sabotage. There have been a few screenshots floating around of an outdated Fable 5 system card. For the first two days of Fable 5&#x27;s launch in June, we did apply non-…",
+      "author_name": "enraged_camel"
     },
     {
       "id": "50678829",
@@ -35,59 +155,19 @@
         "AI",
         "科技"
       ],
-      "score": 33,
+      "score": 36,
       "author": "alexnewman",
-      "likes": 4,
+      "likes": 7,
       "views": 1,
       "retweets": 0,
       "text": "Growing Verified Systems, Guided by Proofs: book manuscript and compiling Lean 4 companion codebase (Vouch) - posix4e/growing-verified-systems",
       "author_name": "alexnewman"
     },
     {
-      "id": "50678713",
-      "title": "AI Code Review and the Age of Autonomy with James Governor",
-      "url": "https://vpetersson.com/podcast/s03e07/",
-      "summary": "In 2026, banks started telling James Governor they would no longer have humans review all of their code. AI code review went from experiment to default faster than almost anyone predicted, including the analyst firm that has spent two decades calling where developers go next. I",
-      "interpretation": "这类内容通常反映金融基础设施、监管边界或客户风险控制正在被重新定义，意味着行业真正的竞争将落在合规与规模效率上。",
-      "publishedAt": "2026-11-28T15:36:35Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 19,
-      "author": "mooreds",
-      "likes": 1,
-      "views": 0,
-      "retweets": 0,
-      "text": "In 2026, banks started telling James Governor they would no longer have humans review all of their code. AI code review went from experiment to default faster than almost anyone predicted, including the analyst firm that has spent two decades calling where developers go next. I",
-      "author_name": "mooreds"
-    },
-    {
-      "id": "50678706",
-      "title": "Best Budget GPU for LLM: Buying Used, Consumer, and Older Pro Cards",
-      "url": "https://www.gmicloud.ai/en/blog/best-budget-gpu-llm-used-consumer-cards",
-      "summary": "How to pick the best budget GPU for LLM workloads when capital is tight. Compare used datacenter cards, consumer GPUs, and older professional cards on VRAM",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-11-28T15:35:57Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 17,
-      "author": "peter_d_sherman",
-      "likes": 1,
-      "views": 0,
-      "retweets": 0,
-      "text": "How to pick the best budget GPU for LLM workloads when capital is tight. Compare used datacenter cards, consumer GPUs, and older professional cards on VRAM",
-      "author_name": "peter_d_sherman"
-    },
-    {
       "id": "50678433",
       "title": "Claude Code wastes millions of tokens for \"Waiting\" notifications",
       "url": "https://github.com/anthropics/claude-code/issues/105928",
-      "summary": "Bug Description Bug description A background subagent (launched with the Agent tool) can start its own background shell or Monitor and then end its turn to wait. When it does, it sends the parent a task-notification with status: complete...",
+      "summary": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands. - [Bug] Background subagents waiting on their own Monitor/background shell wake…",
       "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
       "publishedAt": "2026-11-28T15:08:06Z",
       "source": "Hacker News",
@@ -95,53 +175,13 @@
         "AI",
         "科技"
       ],
-      "score": 35,
+      "score": 36,
       "author": "6581",
-      "likes": 4,
+      "likes": 5,
       "views": 0,
       "retweets": 0,
-      "text": "Bug Description Bug description A background subagent (launched with the Agent tool) can start its own background shell or Monitor and then end its turn to wait. When it does, it sends the parent a task-notification with status: complete...",
+      "text": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands. - [Bug] Background subagents waiting on their own Monitor/background shell wake…",
       "author_name": "6581"
-    },
-    {
-      "id": "50678392",
-      "title": "NYAG James Announces Creation of AI Enforecment Unit",
-      "url": "https://ag.ny.gov/press-release/2026/attorney-general-james-announces-creation-ai-safety-standards-enforcement-and",
-      "summary": "NEW YORK – New York Attorney General Letitia James today announced the creation of a new unit within the Office of the Attorney General (OAG) to protect New",
-      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-11-28T15:04:48Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 15,
-      "author": "PLenz",
-      "likes": 1,
-      "views": 0,
-      "retweets": 0,
-      "text": "NEW YORK – New York Attorney General Letitia James today announced the creation of a new unit within the Office of the Attorney General (OAG) to protect New",
-      "author_name": "PLenz"
-    },
-    {
-      "id": "50677601",
-      "title": "Four frontier LLMs audit each other's \"safety\" hypocrisy [video]",
-      "url": "https://www.youtube.com/watch?v=xysaflmyi4E",
-      "summary": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-11-28T13:46:08Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 15,
-      "author": "voidworldlet",
-      "likes": 1,
-      "views": 0,
-      "retweets": 0,
-      "text": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
-      "author_name": "voidworldlet"
     },
     {
       "id": "50677148",
@@ -224,26 +264,6 @@
       "author_name": "gmays"
     },
     {
-      "id": "50672719",
-      "title": "Strengthening NATO and allied cyber defenses with AI",
-      "url": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai/",
-      "summary": "How OpenAI is working with NATO and allied cyber agencies to help trusted defenders find vulnerabilities, test fixes and protect essential systems.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-11-27T23:33:42Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 34,
-      "author": "gnabgib",
-      "likes": 5,
-      "views": 2,
-      "retweets": 0,
-      "text": "How OpenAI is working with NATO and allied cyber agencies to help trusted defenders find vulnerabilities, test fixes and protect essential systems.",
-      "author_name": "gnabgib"
-    },
-    {
       "id": "50672567",
       "title": "Anthropic CEO pushes back on Axios reporting on AI and free will",
       "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-ceo-pushes-back-axios-184139218.html",
@@ -264,24 +284,24 @@
       "author_name": "cybermango"
     },
     {
-      "id": "50672403",
-      "title": "Rumor: P equals NP and OpenAI was the lab that solved it",
-      "url": "https://twitter.com/imjustnewatai/status/2124999308298567840",
-      "summary": "Highly informed prediction: P equals NP and OpenAI was the lab that solved it, and the reason nobody has seen a proof is that this is the one result you don&#x27;t post first. You brief governments and banks, then you publish. The trail is public. On September 1 they pointed a fleet of agents at every…",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-11-27T22:40:16Z",
+      "id": "50671763",
+      "title": "Japanese brand unveils 5G smartphone with physical buttons, scam call detection",
+      "url": "https://www.notebookcheck.net/Japanese-brand-unveils-5G-smartphone-for-seniors-with-physical-buttons-and-AI-scam-call-detection.1460648.0.html",
+      "summary": "Sharp has announced a new 5G smartphone for seniors called the Simple Smartphone 8. It comes with a 6.1-inch display, dedicated physical buttons, a 4,500mAh battery and AI-powered scam call detection.",
+      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
+      "publishedAt": "2026-11-27T21:21:08Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
-      "score": 32,
-      "author": "aleph_minus_one",
-      "likes": 13,
-      "views": 4,
+      "score": 21,
+      "author": "thunderbong",
+      "likes": 7,
+      "views": 3,
       "retweets": 0,
-      "text": "Highly informed prediction: P equals NP and OpenAI was the lab that solved it, and the reason nobody has seen a proof is that this is the one result you don&#x27;t post first. You brief governments and banks, then you publish. The trail is public. On September 1 they pointed a fleet of agents at every…",
-      "author_name": "aleph_minus_one"
+      "text": "Sharp has announced a new 5G smartphone for seniors called the Simple Smartphone 8. It comes with a 6.1-inch display, dedicated physical buttons, a 4,500mAh battery and AI-powered scam call detection.",
+      "author_name": "thunderbong"
     },
     {
       "id": "50667301",
@@ -362,6 +382,26 @@
       "retweets": 0,
       "text": "An Italian court has placed Revolut’s European banking unit under judicial administration for one year after finding that inadequate anti-money laundering controls allowed suspected criminals to channel €41.9 million through its accounts between 2021 and 2026",
       "author_name": "marcyb5st"
+    },
+    {
+      "id": "50465984",
+      "title": "Oura to acquire AI-native primary care startup Counsel Health for $625M",
+      "url": "https://www.counselhealth.com/newsroom/oura-to-acquire-counsel-health-advancing-vision-for-more-connected-personalized-healthcare",
+      "summary": "Oura announces plans to acquire Counsel Health, connecting continuous biometric insights with AI-native primary care and on-demand physicians.",
+      "interpretation": "这条信息更像是市场信号：产品正在从概念迭代走向商业模型验证，真正决定胜负的，是是否能快速形成持续增长。",
+      "publishedAt": "2026-11-12T12:06:06Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 17,
+      "author": "FemTech_AI",
+      "likes": 1,
+      "views": 0,
+      "retweets": 0,
+      "text": "Oura announces plans to acquire Counsel Health, connecting continuous biometric insights with AI-native primary care and on-demand physicians.",
+      "author_name": "FemTech_AI"
     }
   ]
 }
