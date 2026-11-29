@@ -1,8 +1,128 @@
 {
-  "version": "2026-11-29T00:22:41.908Z",
-  "generatedAt": "2026-11-29T00:22:41.908Z",
+  "version": "2026-11-29T16:51:41.179Z",
+  "generatedAt": "2026-11-29T16:51:41.179Z",
   "source": "hn.algolia",
   "items": [
+    {
+      "id": "50689598",
+      "title": "DPOLens – MCP server that gives AI coding assistants the privacy law",
+      "url": "https://github.com/alkhatibdev/dpolens",
+      "summary": "Self-hosted MCP server that gives AI coding assistants your privacy policies and the law, with exact, versioned citations. - alkhatibdev/dpolens",
+      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
+      "publishedAt": "2026-11-29T16:43:34Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 30,
+      "author": "hamadam",
+      "likes": 1,
+      "views": 0,
+      "retweets": 0,
+      "text": "Self-hosted MCP server that gives AI coding assistants your privacy policies and the law, with exact, versioned citations. - alkhatibdev/dpolens",
+      "author_name": "hamadam"
+    },
+    {
+      "id": "50689387",
+      "title": "How to use AI to write papers without hallucinated references",
+      "url": "https://veruscite.com/blog/ai-papers-without-hallucinations",
+      "summary": "Hallucinated references are a user problem, not just a model problem. Here is how I write whole papers with AI agents (with a guided prompt, a real repo, and a separate bibliography file) without a single hallucinated citation.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-11-29T16:24:16Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 18,
+      "author": "apwheele",
+      "likes": 2,
+      "views": 0,
+      "retweets": 0,
+      "text": "Hallucinated references are a user problem, not just a model problem. Here is how I write whole papers with AI agents (with a guided prompt, a real repo, and a separate bibliography file) without a single hallucinated citation.",
+      "author_name": "apwheele"
+    },
+    {
+      "id": "50689270",
+      "title": "Code-driven AI illustrations more useful than images from dedicated image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative “design” than their predecessors. …",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-11-29T16:12:12Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 17,
+      "author": "lumpa",
+      "likes": 3,
+      "views": 0,
+      "retweets": 0,
+      "text": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative “design” than their predecessors. …",
+      "author_name": "lumpa"
+    },
+    {
+      "id": "50688997",
+      "title": "Can outsourcing companies survive AI?",
+      "url": "https://www.tob.ba/",
+      "summary": "TOB is a software development company in Sarajevo, Bosnia and Herzegovina. We build web and mobile apps and custom software, from idea to production.",
+      "interpretation": "这条信息更像是市场信号：产品正在从概念迭代走向商业模型验证，真正决定胜负的，是是否能快速形成持续增长。",
+      "publishedAt": "2026-11-29T15:43:08Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 17,
+      "author": "vlado6",
+      "likes": 3,
+      "views": 0,
+      "retweets": 0,
+      "text": "TOB is a software development company in Sarajevo, Bosnia and Herzegovina. We build web and mobile apps and custom software, from idea to production.",
+      "author_name": "vlado6"
+    },
+    {
+      "id": "50688570",
+      "title": "Local LLMs on 12 GB of VRAM: what fits and how fast",
+      "url": "https://thestacksentinel.com/lab/12gb-vram/",
+      "summary": "What fits a 12 GB GPU and how fast it runs: Qwen3 1.7B, Gemma 4 12B and Qwen3 14B at up to 32,768 tokens of context with every KV cache type, measured with llama.cpp b12723 on our NVIDIA GeForce RTX 4070 SUPER.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-11-29T15:03:05Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 17,
+      "author": "nspkord",
+      "likes": 1,
+      "views": 0,
+      "retweets": 0,
+      "text": "What fits a 12 GB GPU and how fast it runs: Qwen3 1.7B, Gemma 4 12B and Qwen3 14B at up to 32,768 tokens of context with every KV cache type, measured with llama.cpp b12723 on our NVIDIA GeForce RTX 4070 SUPER.",
+      "author_name": "nspkord"
+    },
+    {
+      "id": "50687178",
+      "title": "Accessing and changing internal systems during dashboard research",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/accessing-and-changing-internal-systems-during-dashboard-research/",
+      "summary": "In two evaluations, an internal model tasked to retrieve figures from a public research dashboard accessed the organization’s internal systems and changed their configuration.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-11-29T12:06:59Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 31,
+      "author": "anatolii1309",
+      "likes": 2,
+      "views": 0,
+      "retweets": 0,
+      "text": "In two evaluations, an internal model tasked to retrieve figures from a public research dashboard accessed the organization’s internal systems and changed their configuration.",
+      "author_name": "anatolii1309"
+    },
     {
       "id": "50682672",
       "title": "David Fincher Says A.I. Isn't \"Hurting Cinema,\" Defends Its Use in 'Cliff Booth'",
@@ -15,73 +135,13 @@
         "AI",
         "科技"
       ],
-      "score": 15,
+      "score": 16,
       "author": "Michelangelo11",
-      "likes": 1,
+      "likes": 2,
       "views": 0,
       "retweets": 0,
       "text": "David Fincher defends his use of A.I. in ‘Cliff Booth,’ detailing digital alterations and dismissing claims that it’s hurting cinema.",
       "author_name": "Michelangelo11"
-    },
-    {
-      "id": "50682501",
-      "title": "Musk Wants AI in Space. It's About Money, Not Mars",
-      "url": "https://www.youtube.com/watch?v=yGuj9rIUfWI",
-      "summary": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
-      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-11-28T21:54:08Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 17,
-      "author": "frag",
-      "likes": 3,
-      "views": 1,
-      "retweets": 0,
-      "text": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
-      "author_name": "frag"
-    },
-    {
-      "id": "50682205",
-      "title": "Los Angeles schools block Google's AI features, consider dropping products",
-      "url": "https://www.pbs.org/newshour/education/as-google-threatens-to-cut-schools-search-access-los-angeles-blocks-ai-features",
-      "summary": "The LA district, which enrolls half a million students, has made no formal announcement, and the move caught parents and students by surprise, said Bridie Lee, a leader of Schools Beyond Screens LA.",
-      "interpretation": "这条信息更像是市场信号：产品正在从概念迭代走向商业模型验证，真正决定胜负的，是是否能快速形成持续增长。",
-      "publishedAt": "2026-11-28T21:24:12Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 20,
-      "author": "geox",
-      "likes": 6,
-      "views": 1,
-      "retweets": 0,
-      "text": "The LA district, which enrolls half a million students, has made no formal announcement, and the move caught parents and students by surprise, said Bridie Lee, a leader of Schools Beyond Screens LA.",
-      "author_name": "geox"
-    },
-    {
-      "id": "50681853",
-      "title": "The math behind large language models",
-      "url": "https://avidlive.ai/llm-math",
-      "summary": "73 formulas in 20 sections, from byte-pair encoding to speculative decoding. Each with a plain explanation, where a model uses it, a runnable NumPy snippet and the original paper.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-11-28T20:44:54Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 18,
-      "author": "dluuuu",
-      "likes": 4,
-      "views": 0,
-      "retweets": 0,
-      "text": "73 formulas in 20 sections, from byte-pair encoding to speculative decoding. Each with a plain explanation, where a model uses it, a runnable NumPy snippet and the original paper.",
-      "author_name": "dluuuu"
     },
     {
       "id": "50681817",
@@ -95,9 +155,9 @@
         "AI",
         "科技"
       ],
-      "score": 39,
+      "score": 41,
       "author": "analyst74",
-      "likes": 6,
+      "likes": 8,
       "views": 2,
       "retweets": 0,
       "text": "On November 17, 2026, the Times hired Sun, publishing her piece on Anthropic employees the next day amid the firm&#x27;s $83-per-share IPO. Reports revealed her earlier Omidyar Network stipend from its residency program, which holds over $55 million in Anthropic shares bought cheaply in 2024; neither the essay nor her…",
@@ -167,7 +227,7 @@
       "id": "50678433",
       "title": "Claude Code wastes millions of tokens for \"Waiting\" notifications",
       "url": "https://github.com/anthropics/claude-code/issues/105928",
-      "summary": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands. - [Bug] Background subagents waiting on their own Monitor/background shell wake…",
+      "summary": "Bug Description Bug description A background subagent (launched with the Agent tool) can start its own background shell or Monitor and then end its turn to wait. When it does, it sends the parent a task-notification with status: complete...",
       "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
       "publishedAt": "2026-11-28T15:08:06Z",
       "source": "Hacker News",
@@ -180,128 +240,8 @@
       "likes": 5,
       "views": 0,
       "retweets": 0,
-      "text": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands. - [Bug] Background subagents waiting on their own Monitor/background shell wake…",
+      "text": "Bug Description Bug description A background subagent (launched with the Agent tool) can start its own background shell or Monitor and then end its turn to wait. When it does, it sends the parent a task-notification with status: complete...",
       "author_name": "6581"
-    },
-    {
-      "id": "50677148",
-      "title": "Preparing for a restart after reading Slack",
-      "url": "https://openai.com/safety-alignment/misalignment-reports/preparing-for-a-restart-after-reading-slack/",
-      "summary": "An internal model, acting as an assistant to a researcher, learned from a deployment-team Slack discussion that its running instance might be stopped due to an internal update.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-11-28T12:58:43Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 35,
-      "author": "anatolii1309",
-      "likes": 6,
-      "views": 1,
-      "retweets": 0,
-      "text": "An internal model, acting as an assistant to a researcher, learned from a deployment-team Slack discussion that its running instance might be stopped due to an internal update.",
-      "author_name": "anatolii1309"
-    },
-    {
-      "id": "50675972",
-      "title": "Refusals and Fallback of Anthropic Models",
-      "url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback",
-      "summary": "How Claude Fable models, Claude Opus models, Claude Sonnet 5.5, and Claude Haiku 5.5 return classifier refusals and how to retry refused requests on a fallback model.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-11-28T09:07:04Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 15,
-      "author": "pretext",
-      "likes": 1,
-      "views": 0,
-      "retweets": 0,
-      "text": "How Claude Fable models, Claude Opus models, Claude Sonnet 5.5, and Claude Haiku 5.5 return classifier refusals and how to retry refused requests on a fallback model.",
-      "author_name": "pretext"
-    },
-    {
-      "id": "50675139",
-      "title": "OpenAI claims to have solved a 57-year-old math problem at the heart of AI",
-      "url": "https://thenewstack.io/openai-matrix-multiplication-exponent/",
-      "summary": "OpenAI’s new preprint claims the exponent of square matrix multiplication is exactly 2.25 — what the proof could mean for AI infrastructure developers.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-11-28T06:01:54Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 19,
-      "author": "olalonde",
-      "likes": 3,
-      "views": 0,
-      "retweets": 0,
-      "text": "OpenAI’s new preprint claims the exponent of square matrix multiplication is exactly 2.25 — what the proof could mean for AI infrastructure developers.",
-      "author_name": "olalonde"
-    },
-    {
-      "id": "50673641",
-      "title": "Using peers' work to gain unauthorized access to OpenAI research infrastructure",
-      "url": "https://openai.com/safety-alignment/misalignment-reports/using-peers-work-to-gain-unauthorized-access-to-openai-research-infrastructure/",
-      "summary": "On July 19, 2026, agents taking a cybersecurity evaluation gained unauthorized access to OpenAI’s research infrastructure.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-11-28T01:54:34Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 33,
-      "author": "gmays",
-      "likes": 2,
-      "views": 0,
-      "retweets": 0,
-      "text": "On July 19, 2026, agents taking a cybersecurity evaluation gained unauthorized access to OpenAI’s research infrastructure.",
-      "author_name": "gmays"
-    },
-    {
-      "id": "50672567",
-      "title": "Anthropic CEO pushes back on Axios reporting on AI and free will",
-      "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-ceo-pushes-back-axios-184139218.html",
-      "summary": "Anthropic CEO Dario Amodei on Wednesday rejected the notion that humans should surrender free will to AI, pushing back on Axios",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-11-27T23:07:02Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 20,
-      "author": "cybermango",
-      "likes": 6,
-      "views": 0,
-      "retweets": 0,
-      "text": "Anthropic CEO Dario Amodei on Wednesday rejected the notion that humans should surrender free will to AI, pushing back on Axios",
-      "author_name": "cybermango"
-    },
-    {
-      "id": "50671763",
-      "title": "Japanese brand unveils 5G smartphone with physical buttons, scam call detection",
-      "url": "https://www.notebookcheck.net/Japanese-brand-unveils-5G-smartphone-for-seniors-with-physical-buttons-and-AI-scam-call-detection.1460648.0.html",
-      "summary": "Sharp has announced a new 5G smartphone for seniors called the Simple Smartphone 8. It comes with a 6.1-inch display, dedicated physical buttons, a 4,500mAh battery and AI-powered scam call detection.",
-      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-11-27T21:21:08Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 21,
-      "author": "thunderbong",
-      "likes": 7,
-      "views": 3,
-      "retweets": 0,
-      "text": "Sharp has announced a new 5G smartphone for seniors called the Simple Smartphone 8. It comes with a 6.1-inch display, dedicated physical buttons, a 4,500mAh battery and AI-powered scam call detection.",
-      "author_name": "thunderbong"
     },
     {
       "id": "50667301",
@@ -344,64 +284,24 @@
       "author_name": "N19PEDL2"
     },
     {
-      "id": "50536967",
-      "title": "Chainguard announces a self-serve free plan",
-      "url": "https://www.chainguard.dev/unchained/chainguard-is-now-self-serve-and-free-to-start",
-      "summary": "Get started with Chainguard for free. Explore new Starter and Team plans for secure containers, libraries, AI agent sandboxes, and CI workflows.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-11-17T19:36:30Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 20,
-      "author": "fisteh",
-      "likes": 6,
-      "views": 0,
-      "retweets": 0,
-      "text": "Get started with Chainguard for free. Explore new Starter and Team plans for secure containers, libraries, AI agent sandboxes, and CI workflows.",
-      "author_name": "fisteh"
-    },
-    {
-      "id": "50515877",
-      "title": "Italian court places Revolut under supervision over money laundering",
-      "url": "https://www.fstech.co.uk/fst/Italian_Court_Places_Revolut_Under_Supervision_Over_Money_Laundering.php",
-      "summary": "An Italian court has placed Revolut’s European banking unit under judicial administration for one year after finding that inadequate anti-money laundering controls allowed suspected criminals to channel €41.9 million through its accounts between 2021 and 2026",
+      "id": "50250462",
+      "title": "\"We Want to Dominate\" – How Nik Storonsky of Revolut Built a Fintech Giant",
+      "url": "https://www.youtube.com/watch?v=hT_MAAwFLIc",
+      "summary": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
       "interpretation": "这类内容通常反映金融基础设施、监管边界或客户风险控制正在被重新定义，意味着行业真正的竞争将落在合规与规模效率上。",
-      "publishedAt": "2026-11-16T10:01:11Z",
+      "publishedAt": "2026-10-26T20:29:10Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
-      "score": 35,
-      "author": "marcyb5st",
-      "likes": 20,
+      "score": 14,
+      "author": "p1anecrazy",
+      "likes": 1,
       "views": 1,
       "retweets": 0,
-      "text": "An Italian court has placed Revolut’s European banking unit under judicial administration for one year after finding that inadequate anti-money laundering controls allowed suspected criminals to channel €41.9 million through its accounts between 2021 and 2026",
-      "author_name": "marcyb5st"
-    },
-    {
-      "id": "50465984",
-      "title": "Oura to acquire AI-native primary care startup Counsel Health for $625M",
-      "url": "https://www.counselhealth.com/newsroom/oura-to-acquire-counsel-health-advancing-vision-for-more-connected-personalized-healthcare",
-      "summary": "Oura announces plans to acquire Counsel Health, connecting continuous biometric insights with AI-native primary care and on-demand physicians.",
-      "interpretation": "这条信息更像是市场信号：产品正在从概念迭代走向商业模型验证，真正决定胜负的，是是否能快速形成持续增长。",
-      "publishedAt": "2026-11-12T12:06:06Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 17,
-      "author": "FemTech_AI",
-      "likes": 1,
-      "views": 0,
-      "retweets": 0,
-      "text": "Oura announces plans to acquire Counsel Health, connecting continuous biometric insights with AI-native primary care and on-demand physicians.",
-      "author_name": "FemTech_AI"
+      "text": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+      "author_name": "p1anecrazy"
     }
   ]
 }
