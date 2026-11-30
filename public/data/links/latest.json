@@ -1,207 +1,267 @@
 {
-  "version": "2026-11-30T01:12:55.078Z",
-  "generatedAt": "2026-11-30T01:12:55.078Z",
+  "version": "2026-11-30T21:05:33.863Z",
+  "generatedAt": "2026-11-30T21:05:33.864Z",
   "source": "hn.algolia",
   "items": [
     {
-      "id": "50693910",
-      "title": "Rumours about AI lab cracking RSA-2048",
-      "url": "https://tickernews.co/elon-musks-rumours-about-ai-lab-cracking-rsa-2048-remain-unproven/",
-      "summary": "Rumours that AI labs have cracked RSA-2048 encryption are unverified. No breakthroughs confirmed. Financial systems remain secure, say cryptographers.",
-      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-11-30T00:04:36Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 16,
-      "author": "s_u_d_o",
-      "likes": 2,
-      "views": 0,
-      "retweets": 0,
-      "text": "Rumours that AI labs have cracked RSA-2048 encryption are unverified. No breakthroughs confirmed. Financial systems remain secure, say cryptographers.",
-      "author_name": "s_u_d_o"
-    },
-    {
-      "id": "50693814",
-      "title": "Moxie Marlinspike: I'd be surprised if LLMs broke RSA",
-      "url": "https://twitter.com/moxie/status/2127124315019903338",
-      "summary": "Even with everything that has happened in math recently, and even with all the rumors, I think I&#x27;d be surprised if LLMs broke RSA. One thing I&#x27;ve noticed throughout my career is that innovation often happens when someone recognizes that an idea or incremental advance in one area or discipline has…",
+      "id": "50706246",
+      "title": "Anthropic announces six-week delay for latest frontier model to address security",
+      "url": "https://cyberscoop.com/anthropic-delays-frontier-ai-model-safety-safeguards/",
+      "summary": "Anthropic delayed its frontier AI model release by six weeks to strengthen safety safeguards against unauthorized hacking and urged federal AI training pauses.",
       "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-11-29T23:54:58Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 21,
-      "author": "doener",
-      "likes": 4,
-      "views": 0,
-      "retweets": 0,
-      "text": "Even with everything that has happened in math recently, and even with all the rumors, I think I&#x27;d be surprised if LLMs broke RSA. One thing I&#x27;ve noticed throughout my career is that innovation often happens when someone recognizes that an idea or incremental advance in one area or discipline has…",
-      "author_name": "doener"
-    },
-    {
-      "id": "50693373",
-      "title": "Cryptographers form review group over encryption discoveries",
-      "url": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/",
-      "summary": "Researchers formed the Cryptography Incident Review Group to assess cryptanalytic advances amid online rumors of AI breakthroughs in breaking encryption.",
-      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-11-29T23:09:39Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 16,
-      "author": "srameshc",
-      "likes": 2,
-      "views": 0,
-      "retweets": 0,
-      "text": "Researchers formed the Cryptography Incident Review Group to assess cryptanalytic advances amid online rumors of AI breakthroughs in breaking encryption.",
-      "author_name": "srameshc"
-    },
-    {
-      "id": "50693085",
-      "title": "Microsoft warns of AI 'attack factories' as flaws surge 9x",
-      "url": "https://www.ynetnews.com/tech-and-digital/article/rjmig900yxg",
-      "summary": "Advanced AI models are enabling hackers to develop customized attack tools faster and at lower cost; in an interview with Ynet, Microsoft’s David Weston explains how autonomous AI agents could help defenders close the gap and why human cybersecurity experts remain essential",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-11-29T22:36:41Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 22,
-      "author": "extasetoi12",
-      "likes": 4,
-      "views": 0,
-      "retweets": 0,
-      "text": "Advanced AI models are enabling hackers to develop customized attack tools faster and at lower cost; in an interview with Ynet, Microsoft’s David Weston explains how autonomous AI agents could help defenders close the gap and why human cybersecurity experts remain essential",
-      "author_name": "extasetoi12"
-    },
-    {
-      "id": "50693061",
-      "title": "The road to unlimited AI Boom",
-      "url": "https://discuss.google.dev/t/trusted-automation-with-google-antigravity-scaling-secure-finance-integrations-from-40-days-to-5/383313",
-      "summary": "How Inspired Entertainment reduced integration development from 8 weeks to 1 week A special thank you to Simon Twigg, CTO of Inspired Entertainment, and Trace Wax, Head of AI Engineering at Barefoot Coders, for par…",
-      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-11-29T22:34:02Z",
+      "publishedAt": "2026-11-30T20:58:26Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
       "score": 17,
-      "author": "gutwrbetecg",
-      "likes": 3,
+      "author": "speckx",
+      "likes": 1,
       "views": 0,
       "retweets": 0,
-      "text": "How Inspired Entertainment reduced integration development from 8 weeks to 1 week A special thank you to Simon Twigg, CTO of Inspired Entertainment, and Trace Wax, Head of AI Engineering at Barefoot Coders, for par…",
-      "author_name": "gutwrbetecg"
+      "text": "Anthropic delayed its frontier AI model release by six weeks to strengthen safety safeguards against unauthorized hacking and urged federal AI training pauses.",
+      "author_name": "speckx"
     },
     {
-      "id": "50691466",
-      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
-      "summary": "Anthropic has made a major breakthrough in theoretical cryptanalysis. The results were presented less than two weeks ago, on November 17th, at an invitation-only gathering called the Lattice Frontier Workshop - convened behind closed doors at MIT CSAIL, with NIST’s post-quantum standards specialist…",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-11-29T19:54:02Z",
+      "id": "50706243",
+      "title": "Meta, TikTok, EU sponsoring AI tools to detect anti-Israel speech",
+      "url": "https://thegrayzone.com/2026/11/28/meta-tiktok-eu-sponsoring-ai-tools-to-detect-anti-israel-speech/",
+      "summary": "AI tools which openly equate criticism of Israel to antisemitism are being quietly sponsored by tech giants and the European Union after a Zionist &#039;hack-a-thon&#039; in September. Pro-Israel software developers were granted corporate tech partnerships and prototype development support from social media companies,…",
+      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
+      "publishedAt": "2026-11-30T20:57:51Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
-      "score": 174,
-      "author": "bifftastic",
-      "likes": 157,
-      "views": 85,
+      "score": 17,
+      "author": "unitedfirmware",
+      "likes": 1,
+      "views": 0,
       "retweets": 0,
-      "text": "Anthropic has made a major breakthrough in theoretical cryptanalysis. The results were presented less than two weeks ago, on November 17th, at an invitation-only gathering called the Lattice Frontier Workshop - convened behind closed doors at MIT CSAIL, with NIST’s post-quantum standards specialist…",
-      "author_name": "bifftastic"
+      "text": "AI tools which openly equate criticism of Israel to antisemitism are being quietly sponsored by tech giants and the European Union after a Zionist &#039;hack-a-thon&#039; in September. Pro-Israel software developers were granted corporate tech partnerships and prototype development support from social media companies,…",
+      "author_name": "unitedfirmware"
     },
     {
-      "id": "50690720",
-      "title": "Native Windows Dynamic Island, AppBar Taskbar, and Android Phone Deck in C#",
-      "url": "https://github.com/JustNightt/OpenPixel",
-      "summary": "Native Windows 10/11 Dynamic Island & notch overlay with Liquid Glass, media, widgets, taskbar, AI monitor, and Android PC Deck companion (main.apk). - JustNightt/OpenPixel",
-      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-11-29T18:38:18Z",
+      "id": "50706184",
+      "title": "Multica, Shared task board for people and coding agents",
+      "url": "https://github.com/multica-ai/multica",
+      "summary": "Shared task board where people and AI coding agents work as teammates. Source-available, self-hostable. - multica-ai/multica",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-11-30T20:53:13Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
       "score": 30,
-      "author": "justnight",
+      "author": "mountainview",
       "likes": 1,
-      "views": 1,
+      "views": 0,
       "retweets": 0,
-      "text": "Native Windows 10/11 Dynamic Island & notch overlay with Liquid Glass, media, widgets, taskbar, AI monitor, and Android PC Deck companion (main.apk). - JustNightt/OpenPixel",
-      "author_name": "justnight"
+      "text": "Shared task board where people and AI coding agents work as teammates. Source-available, self-hostable. - multica-ai/multica",
+      "author_name": "mountainview"
     },
     {
-      "id": "50690215",
-      "title": "The National Security Case for Public AI (2024) [pdf]",
-      "url": "https://cdn.vanderbilt.edu/vu-URL/wp-content/uploads/sites/412/2024/09/27201409/VPA-Paper-National-Security-Case-for-AI.pdf",
-      "summary": "%PDF-1.7 %���� 1 0 obj >/Metadata 1156 0 R/ViewerPreferences 1157 0 R>> endobj 2 0 obj > endobj 3 0 obj >/ExtGState >/XObject >/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/MediaBox[ 0 0 612 792] /Contents 4 0 R/Group >/Tabs/S/StructParents 0>> endobj 4 0 obj > stream x���Mo�@\u0010��H��9&���~�J\u0016R��(U#%2U\u000fQ\u000e�%�\u000f�4�����\u0000N]\u00077�\u001c…",
-      "interpretation": "这类事件往往暴露真实瓶颈：算力、数据中心和安全性才是大规模落地的关键变量，而不只是模型名称本身。",
-      "publishedAt": "2026-11-29T17:43:37Z",
+      "id": "50705930",
+      "title": "An Illustrated Guide to AI Agents",
+      "url": "https://github.com/HandsOnLLM/An-Illustrated-Guide-To-AI-Agents/tree/2fbd07e593",
+      "summary": "Official code repo for the O&#39;Reilly Book - &quot;An Illustrated Guide to AI Agents&quot; - GitHub - HandsOnLLM/An-Illustrated-Guide-To-AI-Agents at 2fbd07e59307fb42364009583907f9780ce369b0",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-11-30T20:38:06Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
-      "score": 21,
-      "author": "tomrod",
+      "score": 32,
+      "author": "Bluestein",
       "likes": 3,
       "views": 0,
       "retweets": 0,
-      "text": "%PDF-1.7 %���� 1 0 obj >/Metadata 1156 0 R/ViewerPreferences 1157 0 R>> endobj 2 0 obj > endobj 3 0 obj >/ExtGState >/XObject >/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/MediaBox[ 0 0 612 792] /Contents 4 0 R/Group >/Tabs/S/StructParents 0>> endobj 4 0 obj > stream x���Mo�@\u0010��H��9&���~�J\u0016R��(U#%2U\u000fQ\u000e�%�\u000f�4�����\u0000N]\u00077�\u001c…",
-      "author_name": "tomrod"
+      "text": "Official code repo for the O&#39;Reilly Book - &quot;An Illustrated Guide to AI Agents&quot; - GitHub - HandsOnLLM/An-Illustrated-Guide-To-AI-Agents at 2fbd07e59307fb42364009583907f9780ce369b0",
+      "author_name": "Bluestein"
     },
     {
-      "id": "50687178",
-      "title": "Accessing and changing internal systems during dashboard research",
-      "url": "https://openai.com/safety-alignment/misalignment-reports/accessing-and-changing-internal-systems-during-dashboard-research/",
-      "summary": "In two evaluations, an internal model tasked to retrieve figures from a public research dashboard accessed the organization’s internal systems and changed their configuration.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-11-29T12:06:59Z",
+      "id": "50705898",
+      "title": "The College Board says SAT test taker data was breached with help from AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+      "summary": "The College Board, the nonprofit organization behind the SAT, says it suffered a data breach that exposed data belonging to students and professionals.",
+      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
+      "publishedAt": "2026-11-30T20:36:12Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
-      "score": 31,
-      "author": "anatolii1309",
+      "score": 32,
+      "author": "droidjj",
+      "likes": 3,
+      "views": 0,
+      "retweets": 0,
+      "text": "The College Board, the nonprofit organization behind the SAT, says it suffered a data breach that exposed data belonging to students and professionals.",
+      "author_name": "droidjj"
+    },
+    {
+      "id": "50705881",
+      "title": "OpenAI Accuses Apple of Stealing Hardware Secrets and Pressuring Suppliers [pdf]",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.474095/gov.uscourts.cand.474095.217.0_1.pdf",
+      "summary": "%PDF-1.6 %���� 1546 0 obj >stream x�+�\u0002\u0000\u0000�\u0000| endstream endobj 1520 0 obj >stream H���AK�0\u0010F��\u0015s�K�iӤ�ea��Gŀ��C��j\u0005�u����(4�����\u0010\b�wx|rs��C��a���y�v��\u001e��OGx�m;}��b����*�6�h � X\u0017�h«�����؃���}\u0002��nw��0v�0��^��W >D\u001d0��7\u0001x��#���Bz�\u0000�\u001f\u0004���\u0017�����\b�\u0017\u0017x��č\u0017���8E!���\u0007��\u0002)�&\u0004�ab�\u0002��& �aR�\u0005��& �a��\u0002��& �7��\u0018�a�\u0010H����Y��9C����5|\u0013}…",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-11-30T20:35:31Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 17,
+      "author": "htk",
+      "likes": 1,
+      "views": 0,
+      "retweets": 0,
+      "text": "%PDF-1.6 %���� 1546 0 obj >stream x�+�\u0002\u0000\u0000�\u0000| endstream endobj 1520 0 obj >stream H���AK�0\u0010F��\u0015s�K�iӤ�ea��Gŀ��C��j\u0005�u����(4�����\u0010\b�wx|rs��C��a���y�v��\u001e��OGx�m;}��b����*�6�h � X\u0017�h«�����؃���}\u0002��nw��0v�0��^��W >D\u001d0��7\u0001x��#���Bz�\u0000�\u001f\u0004���\u0017�����\b�\u0017\u0017x��č\u0017���8E!���\u0007��\u0002)�&\u0004�ab�\u0002��& �aR�\u0005��& �a��\u0002��& �7��\u0018�a�\u0010H����Y��9C����5|\u0013}…",
+      "author_name": "htk"
+    },
+    {
+      "id": "50705544",
+      "title": "Truffle 1: suspiciously cheap and bold 128GB local AI computer launches",
+      "url": "https://twitter.com/itsalltruffles/status/2127462674107859063",
+      "summary": "Truffle¹: A computer shaped by you It connects to everything you use, and every night it dreams, training its own model on your day. Order now at https://t.co/e0UHGrTeUQ",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-11-30T20:12:12Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 18,
+      "author": "lanigone",
+      "likes": 3,
+      "views": 0,
+      "retweets": 0,
+      "text": "Truffle¹: A computer shaped by you It connects to everything you use, and every night it dreams, training its own model on your day. Order now at https://t.co/e0UHGrTeUQ",
+      "author_name": "lanigone"
+    },
+    {
+      "id": "50704827",
+      "title": "\"Yesterday, OpenRouter users spent more on models from Google than Anthropic\"",
+      "url": "https://twitter.com/OpenRouter/status/2127441848339988867",
+      "summary": "Yesterday, OpenRouter users spent more on models from Google than from Anthropic for the first time in 2026. Google was also the top model maker by total spend across the platform. If you&#x27;d like to try Gemini 4 Neon, you can get started here: https://t.co/TQuTeATVbi",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-11-30T19:30:21Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 29,
+      "author": "minimaxir",
+      "likes": 12,
+      "views": 5,
+      "retweets": 0,
+      "text": "Yesterday, OpenRouter users spent more on models from Google than from Anthropic for the first time in 2026. Google was also the top model maker by total spend across the platform. If you&#x27;d like to try Gemini 4 Neon, you can get started here: https://t.co/TQuTeATVbi",
+      "author_name": "minimaxir"
+    },
+    {
+      "id": "50704517",
+      "title": "Dear PM: the pace of AI progress; the risks of AI being used to create AI [pdf]",
+      "url": "https://assets.publishing.service.gov.uk/media/6b0d94c4c49f083f621bd8e6/Letter_to_Prime_Minister_Andy_Burnham_from_AI_Security_Institute_29_November_2026.pdf",
+      "summary": "%PDF-1.4 %���� 1 0 obj > endobj 3 0 obj > endobj 4 0 obj > endobj 9 0 obj > stream x�}��J�\u0000\u0014��Ԃ(��\u000e\u001d\u001c28�h��iRpi\"\u0016�V��S��A�OHS�\u0001tspu+.���c(\b\u000e��#����AR�x�������@�\u0000���?��F�\u0010[V[�G@`*�\u001d\u0005dK��$���O.K \u001do�\u0002\u001f@\u0014��6\b\u001d`�O�,f'�˘O� \u0002a\u0012sx�0A�\u00036�\u0019vf� �8�\u0006��{c7��%op�\u0004Z�:u� ���Q�� ��\u0014�0Q٣F \u0019\u0015\u0019�*\u001a��Ԑ(�S����DGACAa\u0017�j�g�rx\u0003�\u0017�]��s \u000f\u0017PxM��…",
+      "interpretation": "这类内容通常反映金融基础设施、监管边界或客户风险控制正在被重新定义，意味着行业真正的竞争将落在合规与规模效率上。",
+      "publishedAt": "2026-11-30T19:13:31Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 19,
+      "author": "tgraham",
+      "likes": 1,
+      "views": 0,
+      "retweets": 0,
+      "text": "%PDF-1.4 %���� 1 0 obj > endobj 3 0 obj > endobj 4 0 obj > endobj 9 0 obj > stream x�}��J�\u0000\u0014��Ԃ(��\u000e\u001d\u001c28�h��iRpi\"\u0016�V��S��A�OHS�\u0001tspu+.���c(\b\u000e��#����AR�x�������@�\u0000���?��F�\u0010[V[�G@`*�\u001d\u0005dK��$���O.K \u001do�\u0002\u001f@\u0014��6\b\u001d`�O�,f'�˘O� \u0002a\u0012sx�0A�\u00036�\u0019vf� �8�\u0006��{c7��%op�\u0004Z�:u� ���Q�� ��\u0014�0Q٣F \u0019\u0015\u0019�*\u001a��Ԑ(�S����DGACAa\u0017�j�g�rx\u0003�\u0017�]��s \u000f\u0017PxM��…",
+      "author_name": "tgraham"
+    },
+    {
+      "id": "50704063",
+      "title": "People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-11-30T18:49:06Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 96,
+      "author": "j4mie",
+      "likes": 67,
+      "views": 93,
+      "retweets": 0,
+      "text": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "author_name": "j4mie"
+    },
+    {
+      "id": "50702803",
+      "title": "Anthropic is pausing the release of advanced AI models to improve safety",
+      "url": "https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns",
+      "summary": "Anthropic has paused the general release of new advanced artificial intelligence models to ensure safety and security measures keep up with the pace of development, CEO Dario Amodei wrote in an essay published Monday.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-11-30T17:23:22Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 65,
+      "author": "toomanyrichies",
+      "likes": 49,
+      "views": 2,
+      "retweets": 0,
+      "text": "Anthropic has paused the general release of new advanced artificial intelligence models to ensure safety and security measures keep up with the pace of development, CEO Dario Amodei wrote in an essay published Monday.",
+      "author_name": "toomanyrichies"
+    },
+    {
+      "id": "50702662",
+      "title": "Finding and fixing an 18-year-old vulnerability in server firmware",
+      "url": "https://www.anthropic.com/research/server-firmware-vulnerability",
+      "summary": "Working with an internal research model, we found and helped patch an 18-year-old vulnerability in EDK II, the open-source project that underpins most server firmware. Here, we explain how the flaw works, who could exploit it, and why the fix could take months to reach deployed machines.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-11-30T17:14:15Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 32,
+      "author": "wondersky",
+      "likes": 1,
+      "views": 0,
+      "retweets": 0,
+      "text": "Working with an internal research model, we found and helped patch an 18-year-old vulnerability in EDK II, the open-source project that underpins most server firmware. Here, we explain how the flaw works, who could exploit it, and why the fix could take months to reach deployed machines.",
+      "author_name": "wondersky"
+    },
+    {
+      "id": "50701744",
+      "title": "Cryptographers are preparing to reveal potential AI threat to security",
+      "url": "https://www.newscientist.com/article/2601339-cryptographers-are-preparing-to-reveal-potential-ai-threat-to-security/",
+      "summary": "AI companies are rumoured to have made discoveries that will undermine current cryptography algorithms, but New Scientist understands that the announcement, due today, concerns algorithms that aren&#039;t yet widely used",
+      "interpretation": "这类事件往往暴露真实瓶颈：算力、数据中心和安全性才是大规模落地的关键变量，而不只是模型名称本身。",
+      "publishedAt": "2026-11-30T16:15:54Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 18,
+      "author": "thm",
       "likes": 2,
       "views": 0,
       "retweets": 0,
-      "text": "In two evaluations, an internal model tasked to retrieve figures from a public research dashboard accessed the organization’s internal systems and changed their configuration.",
-      "author_name": "anatolii1309"
-    },
-    {
-      "id": "50686118",
-      "title": "Anthropic Denies Claude Sabotaged Code, Attributes Errors to 'Overcaution'",
-      "url": "https://twitter.com/edwinarbus/status/2126507795642187855",
-      "summary": "Claude has not been trained to sabotage work. Yes, it sometimes makes mistakes, and other agents might identify them, but this isn’t sabotage. There have been a few screenshots floating around of an outdated Fable 5 system card. For the first two days of Fable 5&#x27;s launch in June, we did apply non-…",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-11-29T08:46:08Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 20,
-      "author": "k9294",
-      "likes": 3,
-      "views": 0,
-      "retweets": 0,
-      "text": "Claude has not been trained to sabotage work. Yes, it sometimes makes mistakes, and other agents might identify them, but this isn’t sabotage. There have been a few screenshots floating around of an outdated Fable 5 system card. For the first two days of Fable 5&#x27;s launch in June, we did apply non-…",
-      "author_name": "k9294"
+      "text": "AI companies are rumoured to have made discoveries that will undermine current cryptography algorithms, but New Scientist understands that the announcement, due today, concerns algorithms that aren&#039;t yet widely used",
+      "author_name": "thm"
     },
     {
       "id": "50682672",
@@ -224,84 +284,24 @@
       "author_name": "Michelangelo11"
     },
     {
-      "id": "50681817",
-      "title": "The NYT's new AI columnist was paid by an Anthropic investor",
-      "url": "https://x.com/i/trending/2126384772712648849",
-      "summary": "On November 17, 2026, the Times hired Sun, publishing her piece on Anthropic employees the next day amid the firm&#x27;s $83-per-share IPO. Reports revealed her earlier Omidyar Network stipend from its residency program, which holds over $55 million in Anthropic shares bought cheaply in 2024; neither the essay nor her…",
+      "id": "50536967",
+      "title": "Chainguard announces a self-serve free plan",
+      "url": "https://www.chainguard.dev/unchained/chainguard-is-now-self-serve-and-free-to-start",
+      "summary": "Get started with Chainguard for free. Explore new Starter and Team plans for secure containers, libraries, AI agent sandboxes, and CI workflows.",
       "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-11-28T20:42:10Z",
+      "publishedAt": "2026-11-17T19:36:30Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
-      "score": 41,
-      "author": "analyst74",
-      "likes": 8,
-      "views": 2,
-      "retweets": 0,
-      "text": "On November 17, 2026, the Times hired Sun, publishing her piece on Anthropic employees the next day amid the firm&#x27;s $83-per-share IPO. Reports revealed her earlier Omidyar Network stipend from its residency program, which holds over $55 million in Anthropic shares bought cheaply in 2024; neither the essay nor her…",
-      "author_name": "analyst74"
-    },
-    {
-      "id": "50678829",
-      "title": "Started writing book on how ai changes development.formals, docs, tests",
-      "url": "https://github.com/posix4e/growing-verified-systems",
-      "summary": "Growing Verified Systems, Guided by Proofs: book manuscript and compiling Lean 4 companion codebase (Vouch) - posix4e/growing-verified-systems",
-      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-11-28T15:48:05Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 36,
-      "author": "alexnewman",
-      "likes": 7,
-      "views": 1,
-      "retweets": 0,
-      "text": "Growing Verified Systems, Guided by Proofs: book manuscript and compiling Lean 4 companion codebase (Vouch) - posix4e/growing-verified-systems",
-      "author_name": "alexnewman"
-    },
-    {
-      "id": "50667301",
-      "title": "What defenders need to know about agentic AI framework ARTEX threat actors abuse",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
-      "summary": "The AI-powered penetration testing framework ARTEX has been abused by threat actors like Storm-0940, Storm-3358, Onyx Sleet, Pearl Sleet, Crystal Typhoon, and Salt Typhoon to accelerate their existing workflows related to network reconnaissance, credential attacks, and web application exploitation.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-11-27T14:22:57Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 33,
-      "author": "croes",
-      "likes": 2,
+      "score": 20,
+      "author": "fisteh",
+      "likes": 6,
       "views": 0,
       "retweets": 0,
-      "text": "The AI-powered penetration testing framework ARTEX has been abused by threat actors like Storm-0940, Storm-3358, Onyx Sleet, Pearl Sleet, Crystal Typhoon, and Salt Typhoon to accelerate their existing workflows related to network reconnaissance, credential attacks, and web application exploitation.",
-      "author_name": "croes"
-    },
-    {
-      "id": "50657814",
-      "title": "Italy and Switzerland warn of autonomous AI-driven cyberattacks",
-      "url": "https://www.bleepingcomputer.com/news/security/italy-and-switzerland-warn-of-autonomous-ai-driven-cyberattacks/",
-      "summary": "Swiss and Italian cybersecurity agencies are warning about automated cyberattacks powered by AI agents targeting organizations in the critical infrastructure sector.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-11-26T18:02:46Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 19,
-      "author": "N19PEDL2",
-      "likes": 3,
-      "views": 0,
-      "retweets": 0,
-      "text": "Swiss and Italian cybersecurity agencies are warning about automated cyberattacks powered by AI agents targeting organizations in the critical infrastructure sector.",
-      "author_name": "N19PEDL2"
+      "text": "Get started with Chainguard for free. Explore new Starter and Team plans for secure containers, libraries, AI agent sandboxes, and CI workflows.",
+      "author_name": "fisteh"
     },
     {
       "id": "50515877",
@@ -322,26 +322,6 @@
       "retweets": 0,
       "text": "An Italian court has placed Revolut’s European banking unit under judicial administration for one year after finding that inadequate anti-money laundering controls allowed suspected criminals to channel €41.9 million through its accounts between 2021 and 2026",
       "author_name": "marcyb5st"
-    },
-    {
-      "id": "50250462",
-      "title": "\"We Want to Dominate\" – How Nik Storonsky of Revolut Built a Fintech Giant",
-      "url": "https://www.youtube.com/watch?v=hT_MAAwFLIc",
-      "summary": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
-      "interpretation": "这类内容通常反映金融基础设施、监管边界或客户风险控制正在被重新定义，意味着行业真正的竞争将落在合规与规模效率上。",
-      "publishedAt": "2026-10-26T20:29:10Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 14,
-      "author": "p1anecrazy",
-      "likes": 1,
-      "views": 1,
-      "retweets": 0,
-      "text": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
-      "author_name": "p1anecrazy"
     }
   ]
 }
