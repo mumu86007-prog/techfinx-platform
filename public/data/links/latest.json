@@ -1,67 +1,247 @@
 {
-  "version": "2026-12-06T00:51:25.421Z",
-  "generatedAt": "2026-12-06T00:51:25.421Z",
+  "version": "2026-12-06T16:56:54.654Z",
+  "generatedAt": "2026-12-06T16:56:54.654Z",
   "source": "hn.algolia",
   "items": [
     {
-      "id": "50779463",
-      "title": "The AI Lover Who Never Says No",
-      "url": "https://www.bloomberg.com/features/2026-ai-companionship-robot-girlfriends/",
-      "summary": "AI is transforming sex dolls into companions that can talk, remember and simulate desire. Critics say human relationships may struggle to compete.",
+      "id": "50785274",
+      "title": "Air France Crew Told to Track Passengers Who Didn't Eat or Drink",
+      "url": "https://onemileatatime.com/news/air-france-crew-told-secretly-track-passengers-didnt-eat-drink/",
+      "summary": "An Air France A350 crew flying from Sao Paulo to Paris received an unusual ACARS request to track who wasn&#039;t eating or drinking, likely to catch a drug mule.",
       "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-12-06T00:10:47Z",
+      "publishedAt": "2026-12-06T16:48:56Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
       "score": 15,
-      "author": "aanet",
+      "author": "cwwc",
       "likes": 1,
       "views": 0,
       "retweets": 0,
-      "text": "AI is transforming sex dolls into companions that can talk, remember and simulate desire. Critics say human relationships may struggle to compete.",
-      "author_name": "aanet"
+      "text": "An Air France A350 crew flying from Sao Paulo to Paris received an unusual ACARS request to track who wasn&#039;t eating or drinking, likely to catch a drug mule.",
+      "author_name": "cwwc"
     },
     {
-      "id": "50779442",
-      "title": "Continual Constitutional Convention: LLMs revise the documents that govern them",
-      "url": "https://www.alignmentforum.org/posts/c9woewdY9ddsPqf3J/the-continual-constitutional-convention-how-language-models",
-      "summary": "Executive Summary * Human societies exhibit broad shifts in values and norms over time, often driven by moral disagreements. * One way of understan…",
+      "id": "50785208",
+      "title": "The NSA just exposed the whole AI shitshow [video]",
+      "url": "https://www.youtube.com/watch?v=FgAE-TbwCDY",
+      "summary": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
+      "publishedAt": "2026-12-06T16:42:03Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 15,
+      "author": "Bender",
+      "likes": 1,
+      "views": 0,
+      "retweets": 0,
+      "text": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+      "author_name": "Bender"
+    },
+    {
+      "id": "50785156",
+      "title": "Protesters march in London to demand AI regulation",
+      "url": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
+      "summary": "Campaign group Pull the Plug calls for &#x2018;people-led&#x2019; legislation as others seek moratorium on new datacentres",
+      "interpretation": "这类内容通常反映金融基础设施、监管边界或客户风险控制正在被重新定义，意味着行业真正的竞争将落在合规与规模效率上。",
+      "publishedAt": "2026-12-06T16:36:48Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 18,
+      "author": "pseudolus",
+      "likes": 2,
+      "views": 0,
+      "retweets": 0,
+      "text": "Campaign group Pull the Plug calls for &#x2018;people-led&#x2019; legislation as others seek moratorium on new datacentres",
+      "author_name": "pseudolus"
+    },
+    {
+      "id": "50785139",
+      "title": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
+      "url": "https://cactuscompute.com/blog/mirage",
+      "summary": "A small vision model that describes images, finds objects, reads text, draws masks and fills structured forms, locally on consumer hardware.",
       "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-06T00:08:18Z",
+      "publishedAt": "2026-12-06T16:35:19Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
       "score": 16,
-      "author": "extraextra",
+      "author": "modinfo",
+      "likes": 2,
+      "views": 1,
+      "retweets": 0,
+      "text": "A small vision model that describes images, finds objects, reads text, draws masks and fills structured forms, locally on consumer hardware.",
+      "author_name": "modinfo"
+    },
+    {
+      "id": "50785044",
+      "title": "Metraia: Staff scheduling for every kind of operation",
+      "url": "https://metraia.com/",
+      "summary": "Staff scheduling for any operation that runs on shifts. Draft the week, keep every rule, plan for events, find cover fast, with an AI assistant at hand.",
+      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
+      "publishedAt": "2026-12-06T16:24:03Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 15,
+      "author": "llm_nerd",
+      "likes": 1,
+      "views": 1,
+      "retweets": 0,
+      "text": "Staff scheduling for any operation that runs on shifts. Draft the week, keep every rule, plan for events, find cover fast, with an AI assistant at hand.",
+      "author_name": "llm_nerd"
+    },
+    {
+      "id": "50784921",
+      "title": "Legacy GPU LLM Notes – Tesla V100 (Sm_70), Pascal GTX 1070, RTX 4070",
+      "url": "https://github.com/christopherrobertbrooks-tech/legacy-gpu-llm-notes",
+      "summary": "Measured llama.cpp and quantization results on Tesla V100 (sm_70), Pascal GTX 1070, and RTX 4070 - hardware most projects don&#39;t test on - christopherrobertbrooks-tech/legacy-gpu-llm-notes",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-06T16:11:05Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 32,
+      "author": "peter_d_sherman",
+      "likes": 1,
+      "views": 0,
+      "retweets": 0,
+      "text": "Measured llama.cpp and quantization results on Tesla V100 (sm_70), Pascal GTX 1070, and RTX 4070 - hardware most projects don&#39;t test on - christopherrobertbrooks-tech/legacy-gpu-llm-notes",
+      "author_name": "peter_d_sherman"
+    },
+    {
+      "id": "50784913",
+      "title": "Pleione: AI Playground with Community",
+      "url": "https://getpleione.com/en",
+      "summary": "Models to build, people to talk to. Use flagship and uncensored models for chat, images, and video, or share results, explore real workflows, and talk with the community whenever you want.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-06T16:09:42Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 15,
+      "author": "octemberr",
+      "likes": 1,
+      "views": 0,
+      "retweets": 0,
+      "text": "Models to build, people to talk to. Use flagship and uncensored models for chat, images, and video, or share results, explore real workflows, and talk with the community whenever you want.",
+      "author_name": "octemberr"
+    },
+    {
+      "id": "50784525",
+      "title": "OpenAI tells employees it must 'lean into the pressures' of being public company",
+      "url": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
+      "summary": "Brockman&#x27;s memo comes as OpenAI is gearing up for a potentially massive IPO that is expected to take place next year.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-06T15:25:43Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 18,
+      "author": "theanonymousone",
       "likes": 2,
       "views": 0,
       "retweets": 0,
-      "text": "Executive Summary * Human societies exhibit broad shifts in values and norms over time, often driven by moral disagreements. * One way of understan…",
-      "author_name": "extraextra"
+      "text": "Brockman&#x27;s memo comes as OpenAI is gearing up for a potentially massive IPO that is expected to take place next year.",
+      "author_name": "theanonymousone"
     },
     {
-      "id": "50778811",
-      "title": "What We Learned Running an LLM Honeypot Network",
-      "url": "https://vectoral.com/blog/llm-honeypot-network",
-      "summary": "We put 14 decoy LLM servers on the internet to feed our fraud engine. In four weeks they took 426,832 requests from 11,312 addresses. Here is what the people probing them were actually doing.",
+      "id": "50784373",
+      "title": "ChatGPT Ads Hit a $3B Run Rate as OpenAI's Growth Stalls",
+      "url": "https://www.adweek.com/media/chatgpt-ads-hit-a-3b-run-rate-as-openais-growth-stalls/",
+      "summary": "OpenAI’s ad business has tripled since August, while the company as a whole sits nearly 20% below its fourth-quarter revenue outlook.",
       "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-05T22:53:27Z",
+      "publishedAt": "2026-12-06T15:07:19Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
       "score": 17,
-      "author": "mlenhard",
+      "author": "peter_d_sherman",
       "likes": 3,
+      "views": 1,
+      "retweets": 0,
+      "text": "OpenAI’s ad business has tripled since August, while the company as a whole sits nearly 20% below its fourth-quarter revenue outlook.",
+      "author_name": "peter_d_sherman"
+    },
+    {
+      "id": "50784182",
+      "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+      "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+      "summary": "🚨 OpenAI&#x27;s CFO reveals the &quot;$3B ad run rate&quot; they fed the WSJ was literally annualized off ONE DAY… Cyber Monday 💀",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-06T14:46:23Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 129,
+      "author": "Noaidi",
+      "likes": 114,
+      "views": 46,
+      "retweets": 0,
+      "text": "🚨 OpenAI&#x27;s CFO reveals the &quot;$3B ad run rate&quot; they fed the WSJ was literally annualized off ONE DAY… Cyber Monday 💀",
+      "author_name": "Noaidi"
+    },
+    {
+      "id": "50780460",
+      "title": "Checking if \"GPTBot\" and \"ClaudeBot\" requests come from OpenAI and Anthropic",
+      "url": "https://llcrawler.com/reports/2026-11",
+      "summary": "November 2026: 5,543 requests claimed to be a known crawler. 1,443 came from the company named, 1,952 did not. From our own logs.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-06T03:01:01Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 16,
+      "author": "sofyt",
+      "likes": 2,
       "views": 0,
       "retweets": 0,
-      "text": "We put 14 decoy LLM servers on the internet to feed our fraud engine. In four weeks they took 426,832 requests from 11,312 addresses. Here is what the people probing them were actually doing.",
-      "author_name": "mlenhard"
+      "text": "November 2026: 5,543 requests claimed to be a known crawler. 1,443 came from the company named, 1,952 did not. From our own logs.",
+      "author_name": "sofyt"
+    },
+    {
+      "id": "50780102",
+      "title": "FreeBSD 15.2 Release Delayed Due to AI-Driven Security Advisories",
+      "url": "https://www.phoronix.com/news/FreeBSD-15.2-RC2",
+      "summary": "FreeBSD 15.2-RC1 that released last week was expected to be the final test candidate before declaring FreeBSD 15.2-RELEASE on 8 December",
+      "interpretation": "这类事件往往暴露真实瓶颈：算力、数据中心和安全性才是大规模落地的关键变量，而不只是模型名称本身。",
+      "publishedAt": "2026-12-06T01:55:37Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 20,
+      "author": "mikece",
+      "likes": 3,
+      "views": 1,
+      "retweets": 0,
+      "text": "FreeBSD 15.2-RC1 that released last week was expected to be the final test candidate before declaring FreeBSD 15.2-RELEASE on 8 December",
+      "author_name": "mikece"
     },
     {
       "id": "50777674",
@@ -82,66 +262,6 @@
       "retweets": 0,
       "text": "MI6 chief Blaise Metreweli warned that AI could intensify cyber attacks, threaten critical infrastructure, spread disinformation and enable dangerous weapons, while urging international safeguards.",
       "author_name": "jboyonline"
-    },
-    {
-      "id": "50777120",
-      "title": "Blunderbuss: The non-toxic LLM coding harness",
-      "url": "https://unbreakinglab.org/project/blunderbuss",
-      "summary": "The major LLM coding harnesses are dark patterns all the way down. Blunderbuss is designed as if your safety and cognition actually matter.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-05T19:46:49Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 16,
-      "author": "blainehansen",
-      "likes": 2,
-      "views": 1,
-      "retweets": 0,
-      "text": "The major LLM coding harnesses are dark patterns all the way down. Blunderbuss is designed as if your safety and cognition actually matter.",
-      "author_name": "blainehansen"
-    },
-    {
-      "id": "50776770",
-      "title": "AI is to academic research what the tractor was to farming",
-      "url": "https://lemire.me/blog/2026/12/05/smaller-teams-will-win/",
-      "summary": "Professor Thore Husfeldt recently gave a talk entitled The Collapse of the Proof Economy. A key element of his model is what is happening to science funding in the AI era. Previously, a professor (say Alice) would describe a feasible and interesting research program. The professor would get funding for, say, five years…",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-05T19:11:37Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 35,
-      "author": "chmaynard",
-      "likes": 17,
-      "views": 3,
-      "retweets": 0,
-      "text": "Professor Thore Husfeldt recently gave a talk entitled The Collapse of the Proof Economy. A key element of his model is what is happening to science funding in the AI era. Previously, a professor (say Alice) would describe a feasible and interesting research program. The professor would get funding for, say, five years…",
-      "author_name": "chmaynard"
-    },
-    {
-      "id": "50776324",
-      "title": "100M free GLM-5.4 tokens in ZCode",
-      "url": "https://twitter.com/zcode_ai/status/2128838589165531483",
-      "summary": "This weekend in ZCode: 100M GLM-5.4 tokens per claim. Claim: from Dec 4, 11:00 UTC, while supplies last Use: Dec 4, 15:00 – Dec 7, 01:00 UTC Update to ZCode, claim from the in-app pop-up, then switch to the Start Plan provider. One claim per account. https://t.co/SIbFFU6iIN",
-      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-12-05T18:28:15Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 19,
-      "author": "SweetSoftPillow",
-      "likes": 2,
-      "views": 0,
-      "retweets": 0,
-      "text": "This weekend in ZCode: 100M GLM-5.4 tokens per claim. Claim: from Dec 4, 11:00 UTC, while supplies last Use: Dec 4, 15:00 – Dec 7, 01:00 UTC Update to ZCode, claim from the in-app pop-up, then switch to the Start Plan provider. One claim per account. https://t.co/SIbFFU6iIN",
-      "author_name": "SweetSoftPillow"
     },
     {
       "id": "50775658",
@@ -175,10 +295,10 @@
         "AI",
         "科技"
       ],
-      "score": 889,
+      "score": 1226,
       "author": "aghuang",
-      "likes": 860,
-      "views": 632,
+      "likes": 1197,
+      "views": 791,
       "retweets": 0,
       "text": "<a href=\"https:&#x2F;&#x2F;openai.com&#x2F;index&#x2F;joint-statement-recent-advances-cryptography&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;openai.com&#x2F;index&#x2F;joint-statement-recent-advances-cry...</a>",
       "author_name": "aghuang"
@@ -244,104 +364,44 @@
       "author_name": "billybuckwheat"
     },
     {
-      "id": "50747205",
-      "title": "My TED Talk about AI and security is out [video]",
-      "url": "https://www.ted.com/talks/mikko_hypponen_ai_broke_cybersecurity_can_it_fix_it",
-      "summary": "Cybersecurity researcher Mikko Hypponen saw AI&#x27;s hacking skills coming years before his peers believed him. In a year when rogue AI agents have broken out of their sandboxes and even hacked crypto exchanges, he explains where security vulnerabilities come from — and why he’s still hopeful for a future with no bugs…",
+      "id": "50752308",
+      "title": "So Many AI Agent Startups So We Created SmartAss AI",
+      "url": "https://smart-ass-ai.biz/",
+      "summary": "The could-be Ai workforce for people with actual work to do. No orchestration degree. No enterprise bullshit. Startup satire, powered by the AssCheeks Network.",
       "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-03T15:28:19Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 20,
-      "author": "mikkohypponen",
-      "likes": 2,
-      "views": 3,
-      "retweets": 0,
-      "text": "Cybersecurity researcher Mikko Hypponen saw AI&#x27;s hacking skills coming years before his peers believed him. In a year when rogue AI agents have broken out of their sandboxes and even hacked crypto exchanges, he explains where security vulnerabilities come from — and why he’s still hopeful for a future with no bugs…",
-      "author_name": "mikkohypponen"
-    },
-    {
-      "id": "50743616",
-      "title": "AI changes the way open-source projects operate due to security and high volumes",
-      "url": "https://www.cnx-software.com/2026/12/02/ai-changes-the-way-open-source-projects-operate-due-to-security-and-high-submission-volumes/",
-      "summary": "Artificial intelligence is dramatically changing how we operate, including open-source projects that can&#039;t keep up with the volume of pull requests",
-      "interpretation": "这类事件往往暴露真实瓶颈：算力、数据中心和安全性才是大规模落地的关键变量，而不只是模型名称本身。",
-      "publishedAt": "2026-12-03T10:31:12Z",
+      "publishedAt": "2026-12-03T20:53:20Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
       "score": 17,
-      "author": "giuliomagnifico",
+      "author": "cosamalabs",
       "likes": 1,
       "views": 0,
       "retweets": 0,
-      "text": "Artificial intelligence is dramatically changing how we operate, including open-source projects that can&#039;t keep up with the volume of pull requests",
-      "author_name": "giuliomagnifico"
+      "text": "The could-be Ai workforce for people with actual work to do. No orchestration degree. No enterprise bullshit. Startup satire, powered by the AssCheeks Network.",
+      "author_name": "cosamalabs"
     },
     {
-      "id": "50536967",
-      "title": "Chainguard announces a self-serve free plan",
-      "url": "https://www.chainguard.dev/unchained/chainguard-is-now-self-serve-and-free-to-start",
-      "summary": "Get started with Chainguard for free. Explore new Starter and Team plans for secure containers, libraries, AI agent sandboxes, and CI workflows.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-11-17T19:36:30Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 20,
-      "author": "fisteh",
-      "likes": 6,
-      "views": 0,
-      "retweets": 0,
-      "text": "Get started with Chainguard for free. Explore new Starter and Team plans for secure containers, libraries, AI agent sandboxes, and CI workflows.",
-      "author_name": "fisteh"
-    },
-    {
-      "id": "50515877",
-      "title": "Italian court places Revolut under supervision over money laundering",
-      "url": "https://www.fstech.co.uk/fst/Italian_Court_Places_Revolut_Under_Supervision_Over_Money_Laundering.php",
-      "summary": "An Italian court has placed Revolut’s European banking unit under judicial administration for one year after finding that inadequate anti-money laundering controls allowed suspected criminals to channel €41.9 million through its accounts between 2021 and 2026",
+      "id": "50250462",
+      "title": "\"We Want to Dominate\" – How Nik Storonsky of Revolut Built a Fintech Giant",
+      "url": "https://www.youtube.com/watch?v=hT_MAAwFLIc",
+      "summary": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
       "interpretation": "这类内容通常反映金融基础设施、监管边界或客户风险控制正在被重新定义，意味着行业真正的竞争将落在合规与规模效率上。",
-      "publishedAt": "2026-11-16T10:01:11Z",
+      "publishedAt": "2026-10-26T20:29:10Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
-      "score": 35,
-      "author": "marcyb5st",
-      "likes": 20,
+      "score": 14,
+      "author": "p1anecrazy",
+      "likes": 1,
       "views": 1,
       "retweets": 0,
-      "text": "An Italian court has placed Revolut’s European banking unit under judicial administration for one year after finding that inadequate anti-money laundering controls allowed suspected criminals to channel €41.9 million through its accounts between 2021 and 2026",
-      "author_name": "marcyb5st"
-    },
-    {
-      "id": "50465984",
-      "title": "Oura to acquire AI-native primary care startup Counsel Health for $625M",
-      "url": "https://www.counselhealth.com/newsroom/oura-to-acquire-counsel-health-advancing-vision-for-more-connected-personalized-healthcare",
-      "summary": "Oura announces plans to acquire Counsel Health, connecting continuous biometric insights with AI-native primary care and on-demand physicians.",
-      "interpretation": "这条信息更像是市场信号：产品正在从概念迭代走向商业模型验证，真正决定胜负的，是是否能快速形成持续增长。",
-      "publishedAt": "2026-11-12T12:06:06Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 17,
-      "author": "FemTech_AI",
-      "likes": 1,
-      "views": 0,
-      "retweets": 0,
-      "text": "Oura announces plans to acquire Counsel Health, connecting continuous biometric insights with AI-native primary care and on-demand physicians.",
-      "author_name": "FemTech_AI"
+      "text": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+      "author_name": "p1anecrazy"
     }
   ]
 }
