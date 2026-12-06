@@ -1,47 +1,187 @@
 {
-  "version": "2026-12-05T16:58:19.158Z",
-  "generatedAt": "2026-12-05T16:58:19.158Z",
+  "version": "2026-12-06T00:51:25.421Z",
+  "generatedAt": "2026-12-06T00:51:25.421Z",
   "source": "hn.algolia",
   "items": [
     {
-      "id": "50774786",
-      "title": "AI notetakers are spreading at work. The legal risks are growing",
-      "url": "https://www.cnbc.com/2026/12/05/ai-notetaker-workplace-legal-risks.html",
-      "summary": "AI from Otter, Zoom and Granola make it easy to record and transcribe work meetings. Consent, privacy, biometric and employment-law risk may be underestimated.",
-      "interpretation": "这类内容通常反映金融基础设施、监管边界或客户风险控制正在被重新定义，意味着行业真正的竞争将落在合规与规模效率上。",
-      "publishedAt": "2026-12-05T15:58:10Z",
+      "id": "50779463",
+      "title": "The AI Lover Who Never Says No",
+      "url": "https://www.bloomberg.com/features/2026-ai-companionship-robot-girlfriends/",
+      "summary": "AI is transforming sex dolls into companions that can talk, remember and simulate desire. Critics say human relationships may struggle to compete.",
+      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
+      "publishedAt": "2026-12-06T00:10:47Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
-      "score": 20,
-      "author": "gwu78",
-      "likes": 4,
+      "score": 15,
+      "author": "aanet",
+      "likes": 1,
       "views": 0,
       "retweets": 0,
-      "text": "AI from Otter, Zoom and Granola make it easy to record and transcribe work meetings. Consent, privacy, biometric and employment-law risk may be underestimated.",
-      "author_name": "gwu78"
+      "text": "AI is transforming sex dolls into companions that can talk, remember and simulate desire. Critics say human relationships may struggle to compete.",
+      "author_name": "aanet"
     },
     {
-      "id": "50774542",
-      "title": "Crypto's Crisis of Faith Deepens as AI Threatens to Crack Code",
-      "url": "https://news.bloomberglaw.com/crypto/cryptos-crisis-of-faith-deepens-as-ai-threatens-to-crack-code",
-      "summary": "The crypto industry has spent much of the past year watching its grandest promises misfire. Bitcoin has failed to offer refuge from market turmoil. An industry that promised to democratize finance has again been tarnished by pump-and-dump schemes and insider enrichment. The AI revolution has supplanted crypto as the de…",
-      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-12-05T15:34:41Z",
+      "id": "50779442",
+      "title": "Continual Constitutional Convention: LLMs revise the documents that govern them",
+      "url": "https://www.alignmentforum.org/posts/c9woewdY9ddsPqf3J/the-continual-constitutional-convention-how-language-models",
+      "summary": "Executive Summary * Human societies exhibit broad shifts in values and norms over time, often driven by moral disagreements. * One way of understan…",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-06T00:08:18Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 16,
+      "author": "extraextra",
+      "likes": 2,
+      "views": 0,
+      "retweets": 0,
+      "text": "Executive Summary * Human societies exhibit broad shifts in values and norms over time, often driven by moral disagreements. * One way of understan…",
+      "author_name": "extraextra"
+    },
+    {
+      "id": "50778811",
+      "title": "What We Learned Running an LLM Honeypot Network",
+      "url": "https://vectoral.com/blog/llm-honeypot-network",
+      "summary": "We put 14 decoy LLM servers on the internet to feed our fraud engine. In four weeks they took 426,832 requests from 11,312 addresses. Here is what the people probing them were actually doing.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-05T22:53:27Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 17,
+      "author": "mlenhard",
+      "likes": 3,
+      "views": 0,
+      "retweets": 0,
+      "text": "We put 14 decoy LLM servers on the internet to feed our fraud engine. In four weeks they took 426,832 requests from 11,312 addresses. Here is what the people probing them were actually doing.",
+      "author_name": "mlenhard"
+    },
+    {
+      "id": "50777674",
+      "title": "AI Poses 'Catastrophic Risks' to Global Security, MI6 Chief Warns over Threats",
+      "url": "https://www.ibtimes.co.uk/mi6-chief-warns-ai-global-security-risks-1836893",
+      "summary": "MI6 chief Blaise Metreweli warned that AI could intensify cyber attacks, threaten critical infrastructure, spread disinformation and enable dangerous weapons, while urging international safeguards.",
+      "interpretation": "这类内容通常反映金融基础设施、监管边界或客户风险控制正在被重新定义，意味着行业真正的竞争将落在合规与规模效率上。",
+      "publishedAt": "2026-12-05T20:46:57Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
       "score": 21,
-      "author": "gwu78",
-      "likes": 3,
+      "author": "jboyonline",
+      "likes": 5,
       "views": 0,
       "retweets": 0,
-      "text": "The crypto industry has spent much of the past year watching its grandest promises misfire. Bitcoin has failed to offer refuge from market turmoil. An industry that promised to democratize finance has again been tarnished by pump-and-dump schemes and insider enrichment. The AI revolution has supplanted crypto as the de…",
-      "author_name": "gwu78"
+      "text": "MI6 chief Blaise Metreweli warned that AI could intensify cyber attacks, threaten critical infrastructure, spread disinformation and enable dangerous weapons, while urging international safeguards.",
+      "author_name": "jboyonline"
+    },
+    {
+      "id": "50777120",
+      "title": "Blunderbuss: The non-toxic LLM coding harness",
+      "url": "https://unbreakinglab.org/project/blunderbuss",
+      "summary": "The major LLM coding harnesses are dark patterns all the way down. Blunderbuss is designed as if your safety and cognition actually matter.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-05T19:46:49Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 16,
+      "author": "blainehansen",
+      "likes": 2,
+      "views": 1,
+      "retweets": 0,
+      "text": "The major LLM coding harnesses are dark patterns all the way down. Blunderbuss is designed as if your safety and cognition actually matter.",
+      "author_name": "blainehansen"
+    },
+    {
+      "id": "50776770",
+      "title": "AI is to academic research what the tractor was to farming",
+      "url": "https://lemire.me/blog/2026/12/05/smaller-teams-will-win/",
+      "summary": "Professor Thore Husfeldt recently gave a talk entitled The Collapse of the Proof Economy. A key element of his model is what is happening to science funding in the AI era. Previously, a professor (say Alice) would describe a feasible and interesting research program. The professor would get funding for, say, five years…",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-05T19:11:37Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 35,
+      "author": "chmaynard",
+      "likes": 17,
+      "views": 3,
+      "retweets": 0,
+      "text": "Professor Thore Husfeldt recently gave a talk entitled The Collapse of the Proof Economy. A key element of his model is what is happening to science funding in the AI era. Previously, a professor (say Alice) would describe a feasible and interesting research program. The professor would get funding for, say, five years…",
+      "author_name": "chmaynard"
+    },
+    {
+      "id": "50776324",
+      "title": "100M free GLM-5.4 tokens in ZCode",
+      "url": "https://twitter.com/zcode_ai/status/2128838589165531483",
+      "summary": "This weekend in ZCode: 100M GLM-5.4 tokens per claim. Claim: from Dec 4, 11:00 UTC, while supplies last Use: Dec 4, 15:00 – Dec 7, 01:00 UTC Update to ZCode, claim from the in-app pop-up, then switch to the Start Plan provider. One claim per account. https://t.co/SIbFFU6iIN",
+      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
+      "publishedAt": "2026-12-05T18:28:15Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 19,
+      "author": "SweetSoftPillow",
+      "likes": 2,
+      "views": 0,
+      "retweets": 0,
+      "text": "This weekend in ZCode: 100M GLM-5.4 tokens per claim. Claim: from Dec 4, 11:00 UTC, while supplies last Use: Dec 4, 15:00 – Dec 7, 01:00 UTC Update to ZCode, claim from the in-app pop-up, then switch to the Start Plan provider. One claim per account. https://t.co/SIbFFU6iIN",
+      "author_name": "SweetSoftPillow"
+    },
+    {
+      "id": "50775658",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-05T17:24:50Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 119,
+      "author": "robbiet480",
+      "likes": 90,
+      "views": 3,
+      "retweets": 0,
+      "text": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "author_name": "robbiet480"
+    },
+    {
+      "id": "50775641",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "summary": "<a href=\"https:&#x2F;&#x2F;openai.com&#x2F;index&#x2F;joint-statement-recent-advances-cryptography&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;openai.com&#x2F;index&#x2F;joint-statement-recent-advances-cry...</a>",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-05T17:22:31Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 889,
+      "author": "aghuang",
+      "likes": 860,
+      "views": 632,
+      "retweets": 0,
+      "text": "<a href=\"https:&#x2F;&#x2F;openai.com&#x2F;index&#x2F;joint-statement-recent-advances-cryptography&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;openai.com&#x2F;index&#x2F;joint-statement-recent-advances-cry...</a>",
+      "author_name": "aghuang"
     },
     {
       "id": "50773110",
@@ -62,126 +202,6 @@
       "retweets": 0,
       "text": "AI companies raised their next round 7 to 10 months sooner. Against companies founded in the same years, the gap is 1 to 4 months. 1,773 step-ups, December 2025 to November 2026.",
       "author_name": "ghostfoxgod"
-    },
-    {
-      "id": "50771887",
-      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-      "url": "https://www.bbc.com/news/articles/c6wy48yv4xw7o",
-      "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects &quot;human extinction in the next few years&quot;.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-05T09:49:01Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 21,
-      "author": "jo_in_europe",
-      "likes": 5,
-      "views": 0,
-      "retweets": 0,
-      "text": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects &quot;human extinction in the next few years&quot;.",
-      "author_name": "jo_in_europe"
-    },
-    {
-      "id": "50771457",
-      "title": "Avoid 256-bit ECC. AI solved elliptic curve discrete logarithm problem",
-      "url": "https://twitter.com/franzbruckhoff/status/2129058407898300662",
-      "summary": "Just returned from a meeting. I have reason to believe that frontier AI did, in fact, discover a highly efficient algorithm capable of solving the elliptic-curve discrete logarithm problem. What this means is that standard public-key cryptography based on 256-bit elliptic curves such as P-256, X25…",
-      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-12-05T08:29:02Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 20,
-      "author": "oger",
-      "likes": 3,
-      "views": 0,
-      "retweets": 0,
-      "text": "Just returned from a meeting. I have reason to believe that frontier AI did, in fact, discover a highly efficient algorithm capable of solving the elliptic-curve discrete logarithm problem. What this means is that standard public-key cryptography based on 256-bit elliptic curves such as P-256, X25…",
-      "author_name": "oger"
-    },
-    {
-      "id": "50770622",
-      "title": "SF supe weighing limits on AI labs in indu. districts after new Anthropic lease",
-      "url": "https://sfist.com/2026/12/04/sf-leaders-push-to-restrict-ai-labs-in-industrial-districts-after-anthropic-signs-new-lease/",
-      "summary": "Following news of Anthropic’s new lease on a Mission District warehouse, Supervisor Fielder is pushing legislation to restrict AI labs in protected industrial zones, with a public hearing Monday on concerns about displacement and job losses.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-05T05:32:07Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 18,
-      "author": "littlexsparkee",
-      "likes": 2,
-      "views": 0,
-      "retweets": 0,
-      "text": "Following news of Anthropic’s new lease on a Mission District warehouse, Supervisor Fielder is pushing legislation to restrict AI labs in protected industrial zones, with a public hearing Monday on concerns about displacement and job losses.",
-      "author_name": "littlexsparkee"
-    },
-    {
-      "id": "50769100",
-      "title": "Hugging Face CEO: OpenAI,Anthropic,Google Each Control as Much Compute as China [video]",
-      "url": "https://www.youtube.com/watch?v=41YCqYYxq_Y",
-      "summary": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-05T01:12:30Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 15,
-      "author": "diskmuncher",
-      "likes": 1,
-      "views": 0,
-      "retweets": 0,
-      "text": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
-      "author_name": "diskmuncher"
-    },
-    {
-      "id": "50767405",
-      "title": "Liva AI (YC S25): First Leaderboard for EQ in Voice AI",
-      "url": "https://twitter.com/bigvalleyblue/status/2128927323600679187",
-      "summary": "We’re launching EQ Arena, the first leaderboard built to evaluate the Emotional Intelligence (EQ) of Voice AI using real-world conversational data. Voice AI evaluation has mostly focused on word error rate, latency, and task completion. These don’t tell you whether a real-time voice interaction ac…",
-      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-12-04T21:51:26Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 18,
-      "author": "ashlleymo",
-      "likes": 1,
-      "views": 0,
-      "retweets": 0,
-      "text": "We’re launching EQ Arena, the first leaderboard built to evaluate the Emotional Intelligence (EQ) of Voice AI using real-world conversational data. Voice AI evaluation has mostly focused on word error rate, latency, and task completion. These don’t tell you whether a real-time voice interaction ac…",
-      "author_name": "ashlleymo"
-    },
-    {
-      "id": "50764058",
-      "title": "We should be talking more about biosecurity and AI",
-      "url": "https://twitter.com/kesvelt/status/2100238200207716488",
-      "summary": "Some scientists argue civilization-threatening bioweapons are a fantasy. I wish they were correct, and that I&#x27;ve wasted years building defenses. That you can&#x27;t see a way, or evidence that others can, doesn&#x27;t mean no one could – especially if anyone cautious would stay silent. My ask to colleagues…",
-      "interpretation": "这类事件往往暴露真实瓶颈：算力、数据中心和安全性才是大规模落地的关键变量，而不只是模型名称本身。",
-      "publishedAt": "2026-12-04T17:37:12Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 21,
-      "author": "tectonic",
-      "likes": 2,
-      "views": 0,
-      "retweets": 0,
-      "text": "Some scientists argue civilization-threatening bioweapons are a fantasy. I wish they were correct, and that I&#x27;ve wasted years building defenses. That you can&#x27;t see a way, or evidence that others can, doesn&#x27;t mean no one could – especially if anyone cautious would stay silent. My ask to colleagues…",
-      "author_name": "tectonic"
     },
     {
       "id": "50757781",
@@ -264,24 +284,64 @@
       "author_name": "giuliomagnifico"
     },
     {
-      "id": "50250462",
-      "title": "\"We Want to Dominate\" – How Nik Storonsky of Revolut Built a Fintech Giant",
-      "url": "https://www.youtube.com/watch?v=hT_MAAwFLIc",
-      "summary": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
-      "interpretation": "这类内容通常反映金融基础设施、监管边界或客户风险控制正在被重新定义，意味着行业真正的竞争将落在合规与规模效率上。",
-      "publishedAt": "2026-10-26T20:29:10Z",
+      "id": "50536967",
+      "title": "Chainguard announces a self-serve free plan",
+      "url": "https://www.chainguard.dev/unchained/chainguard-is-now-self-serve-and-free-to-start",
+      "summary": "Get started with Chainguard for free. Explore new Starter and Team plans for secure containers, libraries, AI agent sandboxes, and CI workflows.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-11-17T19:36:30Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
-      "score": 14,
-      "author": "p1anecrazy",
-      "likes": 1,
+      "score": 20,
+      "author": "fisteh",
+      "likes": 6,
+      "views": 0,
+      "retweets": 0,
+      "text": "Get started with Chainguard for free. Explore new Starter and Team plans for secure containers, libraries, AI agent sandboxes, and CI workflows.",
+      "author_name": "fisteh"
+    },
+    {
+      "id": "50515877",
+      "title": "Italian court places Revolut under supervision over money laundering",
+      "url": "https://www.fstech.co.uk/fst/Italian_Court_Places_Revolut_Under_Supervision_Over_Money_Laundering.php",
+      "summary": "An Italian court has placed Revolut’s European banking unit under judicial administration for one year after finding that inadequate anti-money laundering controls allowed suspected criminals to channel €41.9 million through its accounts between 2021 and 2026",
+      "interpretation": "这类内容通常反映金融基础设施、监管边界或客户风险控制正在被重新定义，意味着行业真正的竞争将落在合规与规模效率上。",
+      "publishedAt": "2026-11-16T10:01:11Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 35,
+      "author": "marcyb5st",
+      "likes": 20,
       "views": 1,
       "retweets": 0,
-      "text": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
-      "author_name": "p1anecrazy"
+      "text": "An Italian court has placed Revolut’s European banking unit under judicial administration for one year after finding that inadequate anti-money laundering controls allowed suspected criminals to channel €41.9 million through its accounts between 2021 and 2026",
+      "author_name": "marcyb5st"
+    },
+    {
+      "id": "50465984",
+      "title": "Oura to acquire AI-native primary care startup Counsel Health for $625M",
+      "url": "https://www.counselhealth.com/newsroom/oura-to-acquire-counsel-health-advancing-vision-for-more-connected-personalized-healthcare",
+      "summary": "Oura announces plans to acquire Counsel Health, connecting continuous biometric insights with AI-native primary care and on-demand physicians.",
+      "interpretation": "这条信息更像是市场信号：产品正在从概念迭代走向商业模型验证，真正决定胜负的，是是否能快速形成持续增长。",
+      "publishedAt": "2026-11-12T12:06:06Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 17,
+      "author": "FemTech_AI",
+      "likes": 1,
+      "views": 0,
+      "retweets": 0,
+      "text": "Oura announces plans to acquire Counsel Health, connecting continuous biometric insights with AI-native primary care and on-demand physicians.",
+      "author_name": "FemTech_AI"
     }
   ]
 }
