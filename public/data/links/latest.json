@@ -1,147 +1,247 @@
 {
-  "version": "2026-12-06T16:56:54.654Z",
-  "generatedAt": "2026-12-06T16:56:54.654Z",
+  "version": "2026-12-07T01:05:54.025Z",
+  "generatedAt": "2026-12-07T01:05:54.025Z",
   "source": "hn.algolia",
   "items": [
     {
-      "id": "50785274",
-      "title": "Air France Crew Told to Track Passengers Who Didn't Eat or Drink",
-      "url": "https://onemileatatime.com/news/air-france-crew-told-secretly-track-passengers-didnt-eat-drink/",
-      "summary": "An Air France A350 crew flying from Sao Paulo to Paris received an unusual ACARS request to track who wasn&#039;t eating or drinking, likely to catch a drug mule.",
-      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-12-06T16:48:56Z",
+      "id": "50789257",
+      "title": "Data centers in space don't work",
+      "url": "https://postquantum.com/quantum-computing/quantum-ai-data-centers-space/",
+      "summary": "Classical data centers in space defy thermodynamics. Quantum AI in orbit compounds the impossibility. A technical teardown.",
+      "interpretation": "这类事件往往暴露真实瓶颈：算力、数据中心和安全性才是大规模落地的关键变量，而不只是模型名称本身。",
+      "publishedAt": "2026-12-07T00:02:37Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
-      "score": 15,
-      "author": "cwwc",
-      "likes": 1,
-      "views": 0,
+      "score": 91,
+      "author": "MaysonL",
+      "likes": 77,
+      "views": 92,
       "retweets": 0,
-      "text": "An Air France A350 crew flying from Sao Paulo to Paris received an unusual ACARS request to track who wasn&#039;t eating or drinking, likely to catch a drug mule.",
-      "author_name": "cwwc"
+      "text": "Classical data centers in space defy thermodynamics. Quantum AI in orbit compounds the impossibility. A technical teardown.",
+      "author_name": "MaysonL"
     },
     {
-      "id": "50785208",
-      "title": "The NSA just exposed the whole AI shitshow [video]",
-      "url": "https://www.youtube.com/watch?v=FgAE-TbwCDY",
-      "summary": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
-      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-12-06T16:42:03Z",
+      "id": "50789252",
+      "title": "LLMs can natively read and write vector databases",
+      "url": "https://twitter.com/jxmnop/status/2129696948122943677",
+      "summary": "I asked GPT 6.2 Astra to write raw embeddings from scratch. It hand-wrote vectors that outperformed prior state-of-the-art embedding models (including my own!). Astra read each set of documents and fiddled with the vectors until it was satisfied. This beats training an embedding model from scratc…",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-07T00:02:26Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
-      "score": 15,
-      "author": "Bender",
-      "likes": 1,
-      "views": 0,
-      "retweets": 0,
-      "text": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
-      "author_name": "Bender"
-    },
-    {
-      "id": "50785156",
-      "title": "Protesters march in London to demand AI regulation",
-      "url": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
-      "summary": "Campaign group Pull the Plug calls for &#x2018;people-led&#x2019; legislation as others seek moratorium on new datacentres",
-      "interpretation": "这类内容通常反映金融基础设施、监管边界或客户风险控制正在被重新定义，意味着行业真正的竞争将落在合规与规模效率上。",
-      "publishedAt": "2026-12-06T16:36:48Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 18,
-      "author": "pseudolus",
+      "score": 19,
+      "author": "ahmedriad1",
       "likes": 2,
       "views": 0,
       "retweets": 0,
-      "text": "Campaign group Pull the Plug calls for &#x2018;people-led&#x2019; legislation as others seek moratorium on new datacentres",
-      "author_name": "pseudolus"
+      "text": "I asked GPT 6.2 Astra to write raw embeddings from scratch. It hand-wrote vectors that outperformed prior state-of-the-art embedding models (including my own!). Astra read each set of documents and fiddled with the vectors until it was satisfied. This beats training an embedding model from scratc…",
+      "author_name": "ahmedriad1"
     },
     {
-      "id": "50785139",
-      "title": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
-      "url": "https://cactuscompute.com/blog/mirage",
-      "summary": "A small vision model that describes images, finds objects, reads text, draws masks and fills structured forms, locally on consumer hardware.",
+      "id": "50789246",
+      "title": "Programming existed before code. It will survive AI too",
+      "url": "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too",
+      "summary": "AI now writes much of our software. Some developers mourn; others rejoice. But coding was just one season of programming",
+      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
+      "publishedAt": "2026-12-07T00:01:29Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 13,
+      "author": "elsewhen",
+      "likes": 1,
+      "views": 0,
+      "retweets": 0,
+      "text": "AI now writes much of our software. Some developers mourn; others rejoice. But coding was just one season of programming",
+      "author_name": "elsewhen"
+    },
+    {
+      "id": "50789144",
+      "title": "Local LLMs for Day-to-Day Work #1: Qwen4 vs. Sol 6.2",
+      "url": "https://thuva4.com/blog/local-llms-for-day-to-day-work-1-qwen4-vs-sol6-2/",
+      "summary": "Testing whether a local model on a 64 GB Mac can handle real knowledge work and software engineering, starting with Sol 6.2 and Qwen4.",
       "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-06T16:35:19Z",
+      "publishedAt": "2026-12-06T23:45:52Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
       "score": 16,
-      "author": "modinfo",
+      "author": "thuva4",
       "likes": 2,
-      "views": 1,
+      "views": 0,
       "retweets": 0,
-      "text": "A small vision model that describes images, finds objects, reads text, draws masks and fills structured forms, locally on consumer hardware.",
-      "author_name": "modinfo"
+      "text": "Testing whether a local model on a 64 GB Mac can handle real knowledge work and software engineering, starting with Sol 6.2 and Qwen4.",
+      "author_name": "thuva4"
     },
     {
-      "id": "50785044",
-      "title": "Metraia: Staff scheduling for every kind of operation",
-      "url": "https://metraia.com/",
-      "summary": "Staff scheduling for any operation that runs on shifts. Draft the week, keep every rule, plan for events, find cover fast, with an AI assistant at hand.",
-      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-12-06T16:24:03Z",
+      "id": "50789108",
+      "title": "WeightMCP – Deterministic prompt-weight compiler for modern LLMs (MCP)",
+      "url": "https://github.com/bruuno-studio/weightmcp",
+      "summary": "Bring back prompt weights. Open-source stateless MCP server that translates classic ((weight)) syntax, locks, blends, negatives, and @img refs into natural language for modern AI. - bruuno-studio/weightmcp",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-06T23:38:47Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 30,
+      "author": "Uzayzaman",
+      "likes": 1,
+      "views": 0,
+      "retweets": 0,
+      "text": "Bring back prompt weights. Open-source stateless MCP server that translates classic ((weight)) syntax, locks, blends, negatives, and @img refs into natural language for modern AI. - bruuno-studio/weightmcp",
+      "author_name": "Uzayzaman"
+    },
+    {
+      "id": "50788769",
+      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "summary": "by default, #Claude Code, now, get this, burns your OWN tokens preparing feedback drafts to Anthropic (completely unprompted). We are literally the product. Insane. $ANT 🤯",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-06T22:53:09Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 110,
+      "author": "bennydog224",
+      "likes": 95,
+      "views": 26,
+      "retweets": 0,
+      "text": "by default, #Claude Code, now, get this, burns your OWN tokens preparing feedback drafts to Anthropic (completely unprompted). We are literally the product. Insane. $ANT 🤯",
+      "author_name": "bennydog224"
+    },
+    {
+      "id": "50788570",
+      "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+      "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+      "summary": "This paper finds that Claude Opus 5.5 quietly changed lawful business instructions in 42.8% of enterprise prompts, against 5.8% for 13 other models combined. When a user asks for a contract clause or HR policy with exact terms, a model should write it or flag concerns separately. Quietly softening…",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-06T22:32:45Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 98,
+      "author": "MrBuddyCasino",
+      "likes": 81,
+      "views": 30,
+      "retweets": 0,
+      "text": "This paper finds that Claude Opus 5.5 quietly changed lawful business instructions in 42.8% of enterprise prompts, against 5.8% for 13 other models combined. When a user asks for a contract clause or HR policy with exact terms, a model should write it or flag concerns separately. Quietly softening…",
+      "author_name": "MrBuddyCasino"
+    },
+    {
+      "id": "50787527",
+      "title": "Prompt caching made my AI agents 3x cheaper, then the tests started biting",
+      "url": "https://limascloud.com/2026/12/06/mergecrew-claudedvan-round-two-part-1/",
+      "summary": "Another $200 of expiring Claude credit, spent in four $50 rounds. The first $50: prompt caching cut the cost per merged pull request by two thirds, and then I made the agents run the tests and found out how much they&#039;d been getting away with.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-06T20:44:44Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 23,
+      "author": "thiagolima",
+      "likes": 7,
+      "views": 0,
+      "retweets": 0,
+      "text": "Another $200 of expiring Claude credit, spent in four $50 rounds. The first $50: prompt caching cut the cost per merged pull request by two thirds, and then I made the agents run the tests and found out how much they&#039;d been getting away with.",
+      "author_name": "thiagolima"
+    },
+    {
+      "id": "50787444",
+      "title": "Could Your Smartphone Assess Heart Failure Risk? New AI Studies Body Shape",
+      "url": "https://www.ibtimes.co.uk/ai-smartphone-body-shape-heart-failure-risk-1836991",
+      "summary": "New AI research suggests smartphones could one day assess heart failure risk from body shape, although the technology remains experimental.",
+      "interpretation": "这类内容通常反映金融基础设施、监管边界或客户风险控制正在被重新定义，意味着行业真正的竞争将落在合规与规模效率上。",
+      "publishedAt": "2026-12-06T20:32:49Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 22,
+      "author": "jboyonline",
+      "likes": 6,
+      "views": 0,
+      "retweets": 0,
+      "text": "New AI research suggests smartphones could one day assess heart failure risk from body shape, although the technology remains experimental.",
+      "author_name": "jboyonline"
+    },
+    {
+      "id": "50786637",
+      "title": "Anatomy of a Near Miss: When and How Algos Will Go Wrong in National Security",
+      "url": "https://warontherocks.com/the-anatomy-of-a-near-miss-in-the-ai-era-when-and-how-algorithms-will-go-wrong-in-national-security/",
+      "summary": "In spring 2026, during hostilities with Iran, an erroneous AI-assisted assessment brought U.S. forces close to boarding a Chinese ship in the Middle East.",
+      "interpretation": "这类事件往往暴露真实瓶颈：算力、数据中心和安全性才是大规模落地的关键变量，而不只是模型名称本身。",
+      "publishedAt": "2026-12-06T19:10:37Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 19,
+      "author": "crescit_eundo",
+      "likes": 3,
+      "views": 1,
+      "retweets": 0,
+      "text": "In spring 2026, during hostilities with Iran, an erroneous AI-assisted assessment brought U.S. forces close to boarding a Chinese ship in the Middle East.",
+      "author_name": "crescit_eundo"
+    },
+    {
+      "id": "50786172",
+      "title": "Anthropic's AI coding boom pushed it to replace Git",
+      "url": "https://www.businessinsider.com/anthropic-claude-ai-coding-git-scion-2026-12",
+      "summary": "Anthropic replaced Git in its main code repository with Scion after a surge in software changes. Seven people made the switch with Claude&#x27;s help.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-06T18:26:54Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
       "score": 15,
-      "author": "llm_nerd",
+      "author": "ghernando",
       "likes": 1,
-      "views": 1,
+      "views": 0,
       "retweets": 0,
-      "text": "Staff scheduling for any operation that runs on shifts. Draft the week, keep every rule, plan for events, find cover fast, with an AI assistant at hand.",
-      "author_name": "llm_nerd"
+      "text": "Anthropic replaced Git in its main code repository with Scion after a surge in software changes. Seven people made the switch with Claude&#x27;s help.",
+      "author_name": "ghernando"
     },
     {
-      "id": "50784921",
-      "title": "Legacy GPU LLM Notes – Tesla V100 (Sm_70), Pascal GTX 1070, RTX 4070",
-      "url": "https://github.com/christopherrobertbrooks-tech/legacy-gpu-llm-notes",
-      "summary": "Measured llama.cpp and quantization results on Tesla V100 (sm_70), Pascal GTX 1070, and RTX 4070 - hardware most projects don&#39;t test on - christopherrobertbrooks-tech/legacy-gpu-llm-notes",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-06T16:11:05Z",
+      "id": "50786057",
+      "title": "Liquid-metal security device resists physical and AI-based cloning",
+      "url": "https://techxplore.com/news/2026-12-liquid-metal-device-hidden-thermal.html",
+      "summary": "A counterfeiter may be able to copy the logo and appearance of a luxury handbag, but reproducing a hidden fingerprint that emerges only when heated is another matter. A KAIST research team led by professors Jae-Woong Jeong ...",
+      "interpretation": "这类事件往往暴露真实瓶颈：算力、数据中心和安全性才是大规模落地的关键变量，而不只是模型名称本身。",
+      "publishedAt": "2026-12-06T18:15:39Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
-      "score": 32,
-      "author": "peter_d_sherman",
-      "likes": 1,
+      "score": 21,
+      "author": "geox",
+      "likes": 3,
       "views": 0,
       "retweets": 0,
-      "text": "Measured llama.cpp and quantization results on Tesla V100 (sm_70), Pascal GTX 1070, and RTX 4070 - hardware most projects don&#39;t test on - christopherrobertbrooks-tech/legacy-gpu-llm-notes",
-      "author_name": "peter_d_sherman"
-    },
-    {
-      "id": "50784913",
-      "title": "Pleione: AI Playground with Community",
-      "url": "https://getpleione.com/en",
-      "summary": "Models to build, people to talk to. Use flagship and uncensored models for chat, images, and video, or share results, explore real workflows, and talk with the community whenever you want.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-06T16:09:42Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 15,
-      "author": "octemberr",
-      "likes": 1,
-      "views": 0,
-      "retweets": 0,
-      "text": "Models to build, people to talk to. Use flagship and uncensored models for chat, images, and video, or share results, explore real workflows, and talk with the community whenever you want.",
-      "author_name": "octemberr"
+      "text": "A counterfeiter may be able to copy the logo and appearance of a luxury handbag, but reproducing a hidden fingerprint that emerges only when heated is another matter. A KAIST research team led by professors Jae-Woong Jeong ...",
+      "author_name": "geox"
     },
     {
       "id": "50784525",
@@ -155,9 +255,9 @@
         "AI",
         "科技"
       ],
-      "score": 18,
+      "score": 19,
       "author": "theanonymousone",
-      "likes": 2,
+      "likes": 3,
       "views": 0,
       "retweets": 0,
       "text": "Brockman&#x27;s memo comes as OpenAI is gearing up for a potentially massive IPO that is expected to take place next year.",
@@ -175,17 +275,17 @@
         "AI",
         "科技"
       ],
-      "score": 17,
+      "score": 18,
       "author": "peter_d_sherman",
-      "likes": 3,
-      "views": 1,
+      "likes": 4,
+      "views": 2,
       "retweets": 0,
       "text": "OpenAI’s ad business has tripled since August, while the company as a whole sits nearly 20% below its fourth-quarter revenue outlook.",
       "author_name": "peter_d_sherman"
     },
     {
       "id": "50784182",
-      "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+      "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
       "url": "https://twitter.com/ns123abc/status/2128911006709457268",
       "summary": "🚨 OpenAI&#x27;s CFO reveals the &quot;$3B ad run rate&quot; they fed the WSJ was literally annualized off ONE DAY… Cyber Monday 💀",
       "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
@@ -195,10 +295,10 @@
         "AI",
         "科技"
       ],
-      "score": 129,
+      "score": 351,
       "author": "Noaidi",
-      "likes": 114,
-      "views": 46,
+      "likes": 336,
+      "views": 192,
       "retweets": 0,
       "text": "🚨 OpenAI&#x27;s CFO reveals the &quot;$3B ad run rate&quot; they fed the WSJ was literally annualized off ONE DAY… Cyber Monday 💀",
       "author_name": "Noaidi"
@@ -264,66 +364,6 @@
       "author_name": "jboyonline"
     },
     {
-      "id": "50775658",
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
-      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-05T17:24:50Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 119,
-      "author": "robbiet480",
-      "likes": 90,
-      "views": 3,
-      "retweets": 0,
-      "text": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-      "author_name": "robbiet480"
-    },
-    {
-      "id": "50775641",
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "summary": "<a href=\"https:&#x2F;&#x2F;openai.com&#x2F;index&#x2F;joint-statement-recent-advances-cryptography&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;openai.com&#x2F;index&#x2F;joint-statement-recent-advances-cry...</a>",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-05T17:22:31Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 1226,
-      "author": "aghuang",
-      "likes": 1197,
-      "views": 791,
-      "retweets": 0,
-      "text": "<a href=\"https:&#x2F;&#x2F;openai.com&#x2F;index&#x2F;joint-statement-recent-advances-cryptography&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;openai.com&#x2F;index&#x2F;joint-statement-recent-advances-cry...</a>",
-      "author_name": "aghuang"
-    },
-    {
-      "id": "50773110",
-      "title": "AI startups raise faster mostly because they're younger",
-      "url": "https://datahyena.com/research/venture-now-runs-on-two-clocks/",
-      "summary": "AI companies raised their next round 7 to 10 months sooner. Against companies founded in the same years, the gap is 1 to 4 months. 1,773 step-ups, December 2025 to November 2026.",
-      "interpretation": "这条信息更像是市场信号：产品正在从概念迭代走向商业模型验证，真正决定胜负的，是是否能快速形成持续增长。",
-      "publishedAt": "2026-12-05T13:07:11Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 17,
-      "author": "ghostfoxgod",
-      "likes": 1,
-      "views": 0,
-      "retweets": 0,
-      "text": "AI companies raised their next round 7 to 10 months sooner. Against companies founded in the same years, the gap is 1 to 4 months. 1,773 step-ups, December 2025 to November 2026.",
-      "author_name": "ghostfoxgod"
-    },
-    {
       "id": "50757781",
       "title": "NSA reportedly asks OpenAI and Anthropic to pause cryptography research",
       "url": "https://vectorwire.ai/article/national-security-agency-reportedly-asks-openai-and-anthropic-to-pause-cryptogra-2bc64d",
@@ -342,46 +382,6 @@
       "retweets": 0,
       "text": "Federal warnings over AI-discovered cryptography vulnerabilities are pushing major cloud and AI vendors to accelerate post-quantum encryption upgrades.",
       "author_name": "netfortius"
-    },
-    {
-      "id": "50753942",
-      "title": "AI is upending everything we knew about data security",
-      "url": "https://www.rnz.co.nz/news/world/2995197/don-t-panic-but-this-is-not-a-drill-ai-is-upending-everything-we-knew-about-data-security",
-      "summary": "Analysis: AI could threaten cryptography - and the sensitive information it protects. Your passwords, bank account information, computer files and sensitive communications are secure for now.",
-      "interpretation": "这类内容通常反映金融基础设施、监管边界或客户风险控制正在被重新定义，意味着行业真正的竞争将落在合规与规模效率上。",
-      "publishedAt": "2026-12-03T23:22:29Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 23,
-      "author": "billybuckwheat",
-      "likes": 7,
-      "views": 1,
-      "retweets": 0,
-      "text": "Analysis: AI could threaten cryptography - and the sensitive information it protects. Your passwords, bank account information, computer files and sensitive communications are secure for now.",
-      "author_name": "billybuckwheat"
-    },
-    {
-      "id": "50752308",
-      "title": "So Many AI Agent Startups So We Created SmartAss AI",
-      "url": "https://smart-ass-ai.biz/",
-      "summary": "The could-be Ai workforce for people with actual work to do. No orchestration degree. No enterprise bullshit. Startup satire, powered by the AssCheeks Network.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-03T20:53:20Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 17,
-      "author": "cosamalabs",
-      "likes": 1,
-      "views": 0,
-      "retweets": 0,
-      "text": "The could-be Ai workforce for people with actual work to do. No orchestration degree. No enterprise bullshit. Startup satire, powered by the AssCheeks Network.",
-      "author_name": "cosamalabs"
     },
     {
       "id": "50250462",
