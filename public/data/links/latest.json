@@ -1,187 +1,267 @@
 {
-  "version": "2026-12-07T01:05:54.025Z",
-  "generatedAt": "2026-12-07T01:05:54.025Z",
+  "version": "2026-12-07T21:39:13.951Z",
+  "generatedAt": "2026-12-07T21:39:13.952Z",
   "source": "hn.algolia",
   "items": [
     {
-      "id": "50789257",
-      "title": "Data centers in space don't work",
-      "url": "https://postquantum.com/quantum-computing/quantum-ai-data-centers-space/",
-      "summary": "Classical data centers in space defy thermodynamics. Quantum AI in orbit compounds the impossibility. A technical teardown.",
-      "interpretation": "这类事件往往暴露真实瓶颈：算力、数据中心和安全性才是大规模落地的关键变量，而不只是模型名称本身。",
-      "publishedAt": "2026-12-07T00:02:37Z",
+      "id": "50800779",
+      "title": "OneAlert, an open-source AI blue team for OT/ICS networks",
+      "url": "https://github.com/mangod12/OneAlert",
+      "summary": "AI-powered SOC for OT/ICS networks — 6 autonomous agents, MITRE ATT&CK mapping, Suricata/Zeek ingestion, human-in-the-loop response, 330+ tests. Open-source alternative to Claroty/Dragos for SMBs. - mangod12/OneAlert",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-07T21:16:23Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
-      "score": 91,
-      "author": "MaysonL",
-      "likes": 77,
-      "views": 92,
+      "score": 32,
+      "author": "mangod12",
+      "likes": 3,
+      "views": 0,
       "retweets": 0,
-      "text": "Classical data centers in space defy thermodynamics. Quantum AI in orbit compounds the impossibility. A technical teardown.",
-      "author_name": "MaysonL"
+      "text": "AI-powered SOC for OT/ICS networks — 6 autonomous agents, MITRE ATT&CK mapping, Suricata/Zeek ingestion, human-in-the-loop response, 330+ tests. Open-source alternative to Claroty/Dragos for SMBs. - mangod12/OneAlert",
+      "author_name": "mangod12"
     },
     {
-      "id": "50789252",
-      "title": "LLMs can natively read and write vector databases",
-      "url": "https://twitter.com/jxmnop/status/2129696948122943677",
-      "summary": "I asked GPT 6.2 Astra to write raw embeddings from scratch. It hand-wrote vectors that outperformed prior state-of-the-art embedding models (including my own!). Astra read each set of documents and fiddled with the vectors until it was satisfied. This beats training an embedding model from scratc…",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-07T00:02:26Z",
+      "id": "50800728",
+      "title": "The Magic of Lisp, the Speed of C: How ChrysaLisp Delivers Malleability",
+      "url": "https://github.com/vygr/ChrysaLisp/blob/master/docs/ai_digest/malleability.md",
+      "summary": "Parallel OS, with GUI, Terminal, OO Assembler, Class libraries, C-Script compiler, Lisp interpreter and more... - ChrysaLisp/docs/ai_digest/malleability.md at master · vygr/ChrysaLisp",
+      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
+      "publishedAt": "2026-12-07T21:11:00Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
-      "score": 19,
-      "author": "ahmedriad1",
+      "score": 31,
+      "author": "oumua_don17",
       "likes": 2,
       "views": 0,
       "retweets": 0,
-      "text": "I asked GPT 6.2 Astra to write raw embeddings from scratch. It hand-wrote vectors that outperformed prior state-of-the-art embedding models (including my own!). Astra read each set of documents and fiddled with the vectors until it was satisfied. This beats training an embedding model from scratc…",
-      "author_name": "ahmedriad1"
+      "text": "Parallel OS, with GUI, Terminal, OO Assembler, Class libraries, C-Script compiler, Lisp interpreter and more... - ChrysaLisp/docs/ai_digest/malleability.md at master · vygr/ChrysaLisp",
+      "author_name": "oumua_don17"
     },
     {
-      "id": "50789246",
-      "title": "Programming existed before code. It will survive AI too",
-      "url": "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too",
-      "summary": "AI now writes much of our software. Some developers mourn; others rejoice. But coding was just one season of programming",
-      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-12-07T00:01:29Z",
+      "id": "50800642",
+      "title": "NSA is weighing restrictions on AI-powered cryptography work",
+      "url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html",
+      "summary": "Alphabet&#x27;s Google, ​OpenAI and Anthropic have already paused AI-powered cryptography research at the request of the NSA, Reuters reported.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-07T21:03:27Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
-      "score": 13,
-      "author": "elsewhen",
+      "score": 17,
+      "author": "devonnull",
+      "likes": 3,
+      "views": 1,
+      "retweets": 0,
+      "text": "Alphabet&#x27;s Google, ​OpenAI and Anthropic have already paused AI-powered cryptography research at the request of the NSA, Reuters reported.",
+      "author_name": "devonnull"
+    },
+    {
+      "id": "50800636",
+      "title": "Higgs Realtime 1.5: smarter, faster, cheaper",
+      "url": "https://www.boson.ai/blog/higgs-realtime-1-5",
+      "summary": "Higgs Realtime 1.5 completes calls about as well as the leading realtime voice models from OpenAI, Google and xAI, responds faster than most of them, and costs a fraction as much.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-07T21:02:35Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 15,
+      "author": "gmays",
       "likes": 1,
       "views": 0,
       "retweets": 0,
-      "text": "AI now writes much of our software. Some developers mourn; others rejoice. But coding was just one season of programming",
-      "author_name": "elsewhen"
+      "text": "Higgs Realtime 1.5 completes calls about as well as the leading realtime voice models from OpenAI, Google and xAI, responds faster than most of them, and costs a fraction as much.",
+      "author_name": "gmays"
     },
     {
-      "id": "50789144",
-      "title": "Local LLMs for Day-to-Day Work #1: Qwen4 vs. Sol 6.2",
-      "url": "https://thuva4.com/blog/local-llms-for-day-to-day-work-1-qwen4-vs-sol6-2/",
-      "summary": "Testing whether a local model on a 64 GB Mac can handle real knowledge work and software engineering, starting with Sol 6.2 and Qwen4.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-06T23:45:52Z",
+      "id": "50800288",
+      "title": "IPv6 Deployment Guidelines for Organizations",
+      "url": "https://www.cst.gov.sa/en/knowledge-center/reports/ipv6-deployment-guidelines-2026",
+      "summary": "Explore CST reports and studies covering annual reports, white papers, ICT indicators, sustainability, and insights on telecom, space, technology, and spectrum.",
+      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
+      "publishedAt": "2026-12-07T20:36:08Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
       "score": 16,
-      "author": "thuva4",
+      "author": "xlmnxp",
       "likes": 2,
       "views": 0,
       "retweets": 0,
-      "text": "Testing whether a local model on a 64 GB Mac can handle real knowledge work and software engineering, starting with Sol 6.2 and Qwen4.",
-      "author_name": "thuva4"
+      "text": "Explore CST reports and studies covering annual reports, white papers, ICT indicators, sustainability, and insights on telecom, space, technology, and spectrum.",
+      "author_name": "xlmnxp"
     },
     {
-      "id": "50789108",
-      "title": "WeightMCP – Deterministic prompt-weight compiler for modern LLMs (MCP)",
-      "url": "https://github.com/bruuno-studio/weightmcp",
-      "summary": "Bring back prompt weights. Open-source stateless MCP server that translates classic ((weight)) syntax, locks, blends, negatives, and @img refs into natural language for modern AI. - bruuno-studio/weightmcp",
+      "id": "50800285",
+      "title": "Anthropic's CEO admits he never read leaked AI bill – and backs AI speed limits",
+      "url": "https://thenewstack.io/amodei-frontier-ai-legislation/",
+      "summary": "Dario Amodei takes the blame for Anthropic&#039;s leaked AI bill and backs federal limits on recursive self-improvement, including a training speed limit.",
       "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-06T23:38:47Z",
+      "publishedAt": "2026-12-07T20:35:49Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
-      "score": 30,
-      "author": "Uzayzaman",
+      "score": 15,
+      "author": "CGMthrowaway",
       "likes": 1,
       "views": 0,
       "retweets": 0,
-      "text": "Bring back prompt weights. Open-source stateless MCP server that translates classic ((weight)) syntax, locks, blends, negatives, and @img refs into natural language for modern AI. - bruuno-studio/weightmcp",
-      "author_name": "Uzayzaman"
+      "text": "Dario Amodei takes the blame for Anthropic&#039;s leaked AI bill and backs federal limits on recursive self-improvement, including a training speed limit.",
+      "author_name": "CGMthrowaway"
     },
     {
-      "id": "50788769",
-      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
-      "url": "https://twitter.com/game00dev/status/2129709935953076495",
-      "summary": "by default, #Claude Code, now, get this, burns your OWN tokens preparing feedback drafts to Anthropic (completely unprompted). We are literally the product. Insane. $ANT 🤯",
+      "id": "50799980",
+      "title": "Anthropic's New Standard for Agents Controlling Hardware",
+      "url": "https://www.botsylvania.com/news/anthropic-s-new-standard-for-agents-controlling-hardware",
+      "summary": "Anthropic’s Model Hardware Standard gives AI agents a universal bridge to control physical robots and lab gear without brittle glue code.",
       "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-06T22:53:09Z",
+      "publishedAt": "2026-12-07T20:12:58Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
-      "score": 110,
-      "author": "bennydog224",
-      "likes": 95,
-      "views": 26,
-      "retweets": 0,
-      "text": "by default, #Claude Code, now, get this, burns your OWN tokens preparing feedback drafts to Anthropic (completely unprompted). We are literally the product. Insane. $ANT 🤯",
-      "author_name": "bennydog224"
-    },
-    {
-      "id": "50788570",
-      "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
-      "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
-      "summary": "This paper finds that Claude Opus 5.5 quietly changed lawful business instructions in 42.8% of enterprise prompts, against 5.8% for 13 other models combined. When a user asks for a contract clause or HR policy with exact terms, a model should write it or flag concerns separately. Quietly softening…",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-06T22:32:45Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 98,
-      "author": "MrBuddyCasino",
-      "likes": 81,
-      "views": 30,
-      "retweets": 0,
-      "text": "This paper finds that Claude Opus 5.5 quietly changed lawful business instructions in 42.8% of enterprise prompts, against 5.8% for 13 other models combined. When a user asks for a contract clause or HR policy with exact terms, a model should write it or flag concerns separately. Quietly softening…",
-      "author_name": "MrBuddyCasino"
-    },
-    {
-      "id": "50787527",
-      "title": "Prompt caching made my AI agents 3x cheaper, then the tests started biting",
-      "url": "https://limascloud.com/2026/12/06/mergecrew-claudedvan-round-two-part-1/",
-      "summary": "Another $200 of expiring Claude credit, spent in four $50 rounds. The first $50: prompt caching cut the cost per merged pull request by two thirds, and then I made the agents run the tests and found out how much they&#039;d been getting away with.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-06T20:44:44Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 23,
-      "author": "thiagolima",
-      "likes": 7,
+      "score": 16,
+      "author": "davidmjustice1",
+      "likes": 2,
       "views": 0,
       "retweets": 0,
-      "text": "Another $200 of expiring Claude credit, spent in four $50 rounds. The first $50: prompt caching cut the cost per merged pull request by two thirds, and then I made the agents run the tests and found out how much they&#039;d been getting away with.",
-      "author_name": "thiagolima"
+      "text": "Anthropic’s Model Hardware Standard gives AI agents a universal bridge to control physical robots and lab gear without brittle glue code.",
+      "author_name": "davidmjustice1"
     },
     {
-      "id": "50787444",
-      "title": "Could Your Smartphone Assess Heart Failure Risk? New AI Studies Body Shape",
-      "url": "https://www.ibtimes.co.uk/ai-smartphone-body-shape-heart-failure-risk-1836991",
-      "summary": "New AI research suggests smartphones could one day assess heart failure risk from body shape, although the technology remains experimental.",
-      "interpretation": "这类内容通常反映金融基础设施、监管边界或客户风险控制正在被重新定义，意味着行业真正的竞争将落在合规与规模效率上。",
-      "publishedAt": "2026-12-06T20:32:49Z",
+      "id": "50799919",
+      "title": "Containing AI Agents with Honeytokens",
+      "url": "https://www.anthropic.com/research/honeytokens",
+      "summary": "We show how honeytokens, combined with inference hooks, can detect and stop agents that exceed their scope or escape their sandboxes.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-07T20:09:02Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
-      "score": 22,
-      "author": "jboyonline",
-      "likes": 6,
+      "score": 33,
+      "author": "hackerbone",
+      "likes": 2,
+      "views": 1,
+      "retweets": 0,
+      "text": "We show how honeytokens, combined with inference hooks, can detect and stop agents that exceed their scope or escape their sandboxes.",
+      "author_name": "hackerbone"
+    },
+    {
+      "id": "50799207",
+      "title": "Give Your Coding Agents Something to Check Themselves",
+      "url": "https://faingezicht.com/articles/2026/12/07/property-testing-with-llms/",
+      "summary": "Property based testing, coding agents, and why they work best when there&#x27;s a clear way to tell if they got it right.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-07T19:15:34Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 16,
+      "author": "avyfain",
+      "likes": 2,
       "views": 0,
       "retweets": 0,
-      "text": "New AI research suggests smartphones could one day assess heart failure risk from body shape, although the technology remains experimental.",
-      "author_name": "jboyonline"
+      "text": "Property based testing, coding agents, and why they work best when there&#x27;s a clear way to tell if they got it right.",
+      "author_name": "avyfain"
+    },
+    {
+      "id": "50799001",
+      "title": "When AI Agents Start Spending Money",
+      "url": "https://www.s-anand.net/blog/when-ai-agents-start-spending-money/",
+      "summary": "What happens when AI agents start using programmable money? Lessons from spending limits that failed, invoice reconciliation, policy as code, and students …",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-07T19:01:18Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 15,
+      "author": "speckx",
+      "likes": 1,
+      "views": 0,
+      "retweets": 0,
+      "text": "What happens when AI agents start using programmable money? Lessons from spending limits that failed, invoice reconciliation, policy as code, and students …",
+      "author_name": "speckx"
+    },
+    {
+      "id": "50796969",
+      "title": "SwarmSec: Building a Self-Evolving AI Engine for Smart Contract Security",
+      "url": "https://swarmsec.app",
+      "summary": "Automated exploit swarm for smart contracts. Real attacks on a disposable fork, a PoC report with tx hash and fix code. Access is vetted.",
+      "interpretation": "这类事件往往暴露真实瓶颈：算力、数据中心和安全性才是大规模落地的关键变量，而不只是模型名称本身。",
+      "publishedAt": "2026-12-07T16:16:09Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 17,
+      "author": "flint_research",
+      "likes": 1,
+      "views": 0,
+      "retweets": 0,
+      "text": "Automated exploit swarm for smart contracts. Real attacks on a disposable fork, a PoC report with tx hash and fix code. Access is vetted.",
+      "author_name": "flint_research"
+    },
+    {
+      "id": "50796715",
+      "title": "We Must Establish a Stopping Point",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that…",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-07T15:55:05Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 19,
+      "author": "rphv",
+      "likes": 3,
+      "views": 0,
+      "retweets": 0,
+      "text": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that…",
+      "author_name": "rphv"
+    },
+    {
+      "id": "50796419",
+      "title": "Anthropic's Quantum Finding: What It Means for Encryption",
+      "url": "https://trinitymagazinefinances.com/article/anthropic-quantum-encryption-crack-what-it-means",
+      "summary": "Anthropic found a theoretical quantum attack on lattice encryption with AI help. It changes nothing today, but it lowers long term confidence in the standards.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-07T15:30:57Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 15,
+      "author": "rafaelreyespaya",
+      "likes": 1,
+      "views": 0,
+      "retweets": 0,
+      "text": "Anthropic found a theoretical quantum attack on lattice encryption with AI help. It changes nothing today, but it lowers long term confidence in the standards.",
+      "author_name": "rafaelreyespaya"
     },
     {
       "id": "50786637",
@@ -195,33 +275,13 @@
         "AI",
         "科技"
       ],
-      "score": 19,
+      "score": 20,
       "author": "crescit_eundo",
-      "likes": 3,
+      "likes": 4,
       "views": 1,
       "retweets": 0,
       "text": "In spring 2026, during hostilities with Iran, an erroneous AI-assisted assessment brought U.S. forces close to boarding a Chinese ship in the Middle East.",
       "author_name": "crescit_eundo"
-    },
-    {
-      "id": "50786172",
-      "title": "Anthropic's AI coding boom pushed it to replace Git",
-      "url": "https://www.businessinsider.com/anthropic-claude-ai-coding-git-scion-2026-12",
-      "summary": "Anthropic replaced Git in its main code repository with Scion after a surge in software changes. Seven people made the switch with Claude&#x27;s help.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-06T18:26:54Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 15,
-      "author": "ghernando",
-      "likes": 1,
-      "views": 0,
-      "retweets": 0,
-      "text": "Anthropic replaced Git in its main code repository with Scion after a surge in software changes. Seven people made the switch with Claude&#x27;s help.",
-      "author_name": "ghernando"
     },
     {
       "id": "50786057",
@@ -242,166 +302,6 @@
       "retweets": 0,
       "text": "A counterfeiter may be able to copy the logo and appearance of a luxury handbag, but reproducing a hidden fingerprint that emerges only when heated is another matter. A KAIST research team led by professors Jae-Woong Jeong ...",
       "author_name": "geox"
-    },
-    {
-      "id": "50784525",
-      "title": "OpenAI tells employees it must 'lean into the pressures' of being public company",
-      "url": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
-      "summary": "Brockman&#x27;s memo comes as OpenAI is gearing up for a potentially massive IPO that is expected to take place next year.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-06T15:25:43Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 19,
-      "author": "theanonymousone",
-      "likes": 3,
-      "views": 0,
-      "retweets": 0,
-      "text": "Brockman&#x27;s memo comes as OpenAI is gearing up for a potentially massive IPO that is expected to take place next year.",
-      "author_name": "theanonymousone"
-    },
-    {
-      "id": "50784373",
-      "title": "ChatGPT Ads Hit a $3B Run Rate as OpenAI's Growth Stalls",
-      "url": "https://www.adweek.com/media/chatgpt-ads-hit-a-3b-run-rate-as-openais-growth-stalls/",
-      "summary": "OpenAI’s ad business has tripled since August, while the company as a whole sits nearly 20% below its fourth-quarter revenue outlook.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-06T15:07:19Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 18,
-      "author": "peter_d_sherman",
-      "likes": 4,
-      "views": 2,
-      "retweets": 0,
-      "text": "OpenAI’s ad business has tripled since August, while the company as a whole sits nearly 20% below its fourth-quarter revenue outlook.",
-      "author_name": "peter_d_sherman"
-    },
-    {
-      "id": "50784182",
-      "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
-      "url": "https://twitter.com/ns123abc/status/2128911006709457268",
-      "summary": "🚨 OpenAI&#x27;s CFO reveals the &quot;$3B ad run rate&quot; they fed the WSJ was literally annualized off ONE DAY… Cyber Monday 💀",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-06T14:46:23Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 351,
-      "author": "Noaidi",
-      "likes": 336,
-      "views": 192,
-      "retweets": 0,
-      "text": "🚨 OpenAI&#x27;s CFO reveals the &quot;$3B ad run rate&quot; they fed the WSJ was literally annualized off ONE DAY… Cyber Monday 💀",
-      "author_name": "Noaidi"
-    },
-    {
-      "id": "50780460",
-      "title": "Checking if \"GPTBot\" and \"ClaudeBot\" requests come from OpenAI and Anthropic",
-      "url": "https://llcrawler.com/reports/2026-11",
-      "summary": "November 2026: 5,543 requests claimed to be a known crawler. 1,443 came from the company named, 1,952 did not. From our own logs.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-06T03:01:01Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 16,
-      "author": "sofyt",
-      "likes": 2,
-      "views": 0,
-      "retweets": 0,
-      "text": "November 2026: 5,543 requests claimed to be a known crawler. 1,443 came from the company named, 1,952 did not. From our own logs.",
-      "author_name": "sofyt"
-    },
-    {
-      "id": "50780102",
-      "title": "FreeBSD 15.2 Release Delayed Due to AI-Driven Security Advisories",
-      "url": "https://www.phoronix.com/news/FreeBSD-15.2-RC2",
-      "summary": "FreeBSD 15.2-RC1 that released last week was expected to be the final test candidate before declaring FreeBSD 15.2-RELEASE on 8 December",
-      "interpretation": "这类事件往往暴露真实瓶颈：算力、数据中心和安全性才是大规模落地的关键变量，而不只是模型名称本身。",
-      "publishedAt": "2026-12-06T01:55:37Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 20,
-      "author": "mikece",
-      "likes": 3,
-      "views": 1,
-      "retweets": 0,
-      "text": "FreeBSD 15.2-RC1 that released last week was expected to be the final test candidate before declaring FreeBSD 15.2-RELEASE on 8 December",
-      "author_name": "mikece"
-    },
-    {
-      "id": "50777674",
-      "title": "AI Poses 'Catastrophic Risks' to Global Security, MI6 Chief Warns over Threats",
-      "url": "https://www.ibtimes.co.uk/mi6-chief-warns-ai-global-security-risks-1836893",
-      "summary": "MI6 chief Blaise Metreweli warned that AI could intensify cyber attacks, threaten critical infrastructure, spread disinformation and enable dangerous weapons, while urging international safeguards.",
-      "interpretation": "这类内容通常反映金融基础设施、监管边界或客户风险控制正在被重新定义，意味着行业真正的竞争将落在合规与规模效率上。",
-      "publishedAt": "2026-12-05T20:46:57Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 21,
-      "author": "jboyonline",
-      "likes": 5,
-      "views": 0,
-      "retweets": 0,
-      "text": "MI6 chief Blaise Metreweli warned that AI could intensify cyber attacks, threaten critical infrastructure, spread disinformation and enable dangerous weapons, while urging international safeguards.",
-      "author_name": "jboyonline"
-    },
-    {
-      "id": "50757781",
-      "title": "NSA reportedly asks OpenAI and Anthropic to pause cryptography research",
-      "url": "https://vectorwire.ai/article/national-security-agency-reportedly-asks-openai-and-anthropic-to-pause-cryptogra-2bc64d",
-      "summary": "Federal warnings over AI-discovered cryptography vulnerabilities are pushing major cloud and AI vendors to accelerate post-quantum encryption upgrades.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-04T07:59:31Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 22,
-      "author": "netfortius",
-      "likes": 6,
-      "views": 1,
-      "retweets": 0,
-      "text": "Federal warnings over AI-discovered cryptography vulnerabilities are pushing major cloud and AI vendors to accelerate post-quantum encryption upgrades.",
-      "author_name": "netfortius"
-    },
-    {
-      "id": "50250462",
-      "title": "\"We Want to Dominate\" – How Nik Storonsky of Revolut Built a Fintech Giant",
-      "url": "https://www.youtube.com/watch?v=hT_MAAwFLIc",
-      "summary": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
-      "interpretation": "这类内容通常反映金融基础设施、监管边界或客户风险控制正在被重新定义，意味着行业真正的竞争将落在合规与规模效率上。",
-      "publishedAt": "2026-10-26T20:29:10Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 14,
-      "author": "p1anecrazy",
-      "likes": 1,
-      "views": 1,
-      "retweets": 0,
-      "text": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
-      "author_name": "p1anecrazy"
     }
   ]
 }
