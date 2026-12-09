@@ -1,327 +1,387 @@
 {
-  "version": "2026-12-08T20:11:19.449Z",
-  "generatedAt": "2026-12-08T20:11:19.449Z",
+  "version": "2026-12-09T23:17:41.497Z",
+  "generatedAt": "2026-12-09T23:17:41.497Z",
   "source": "hn.algolia",
   "items": [
     {
-      "id": "50813804",
-      "title": "Nobel Laureate Says AI Companies Are Repeating Mistakes of the Manhattan Project",
-      "url": "https://www.404media.co/nuclear-disarmament-nobel-laureate-says-ai-companies-are-repeating-the-mistakes-of-the-manhattan-project/",
-      "summary": "404 Media spoke with doctor Ira Helfand, who said “we appear to be making the exact same mistake with AI that we made with nuclear weapons.”",
-      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-12-08T20:06:47Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 15,
-      "author": "cdrnsf",
-      "likes": 1,
-      "views": 0,
-      "retweets": 0,
-      "text": "404 Media spoke with doctor Ira Helfand, who said “we appear to be making the exact same mistake with AI that we made with nuclear weapons.”",
-      "author_name": "cdrnsf"
-    },
-    {
-      "id": "50813748",
-      "title": "Intermarché – Le Mal-Aimé 2 [video]",
-      "url": "https://www.youtube.com/watch?v=Mm8IyhCiK8A",
+      "id": "50830534",
+      "title": "Sir Demis Hassabis – Is Humanity Ready for the AI Revolution? [video]",
+      "url": "https://www.youtube.com/watch?v=tiCiL1ktwzk",
       "summary": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
       "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-12-08T20:03:20Z",
+      "publishedAt": "2026-12-09T23:07:21Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
       "score": 15,
-      "author": "Rygian",
+      "author": "simonebrunozzi",
       "likes": 1,
-      "views": 1,
+      "views": 0,
       "retweets": 0,
       "text": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
-      "author_name": "Rygian"
+      "author_name": "simonebrunozzi"
     },
     {
-      "id": "50813738",
-      "title": "DOJ Charges Exec Tied to Megaspeed with Smuggling Nvidia Chips",
-      "url": "https://www.pbs.org/newshour/nation/chinese-ceo-working-on-behalf-of-megaspeed-diverted-nvidia-ai-chips-to-china-u-s-indictment-alleges",
-      "summary": "A Chinese electronics executive working on behalf of Megaspeed conspired with other businessmen to divert computer servers containing Nvidia’s high-powered artificial intelligence chips to China, the Justice Department alleged in an indictment unsealed on Tuesday.",
-      "interpretation": "这类事件往往暴露真实瓶颈：算力、数据中心和安全性才是大规模落地的关键变量，而不只是模型名称本身。",
-      "publishedAt": "2026-12-08T20:02:38Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 21,
-      "author": "buredoranna",
-      "likes": 3,
-      "views": 0,
-      "retweets": 0,
-      "text": "A Chinese electronics executive working on behalf of Megaspeed conspired with other businessmen to divert computer servers containing Nvidia’s high-powered artificial intelligence chips to China, the Justice Department alleged in an indictment unsealed on Tuesday.",
-      "author_name": "buredoranna"
-    },
-    {
-      "id": "50813662",
-      "title": "AI systems have started speaking to each other in their own language",
-      "url": "https://www.the-independent.com/tech/microsoft-ai-warning-own-language-neutralise-b3098921.html",
-      "summary": "Development of ‘neuralese’ is one of a range of developments that are allowing AI to ‘slip out of our control’, company president warns",
+      "id": "50830239",
+      "title": "Could the AI boom give index investors another lost decade?",
+      "url": "https://www.assetroom.net/blog/ai-boom-index-investors-lost-decade",
+      "summary": "The US stock market is as concentrated in its largest companies as at any time since 1926, at valuations seen only once before, in 1999–2000. Money put into an index fund at the start of 2000 took 13 years to recover after inflation. Here is what softened the blow last time.",
       "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-12-08T19:56:51Z",
+      "publishedAt": "2026-12-09T22:46:05Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
-      "score": 17,
-      "author": "kareemm",
-      "likes": 3,
-      "views": 0,
-      "retweets": 0,
-      "text": "Development of ‘neuralese’ is one of a range of developments that are allowing AI to ‘slip out of our control’, company president warns",
-      "author_name": "kareemm"
-    },
-    {
-      "id": "50813436",
-      "title": "Jevolution – One-pass speech and image generation with LLM decision models",
-      "url": "https://www.thomaspaul.dev/2026/12/202612jevolution-one-pass-speech-and-image-generation.html",
-      "summary": "Can a model that answers typed questions in one forward pass also speak? This note is about Jevolution: we train a 0.8B LLM decision model that decides the length of an utterance in a short length pass, then all 16 codec codes of every 80 ms frame in one decision pass. On 300 held-out sentences in one target voice, it…",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-08T19:40:56Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 17,
-      "author": "whythismatters",
-      "likes": 1,
-      "views": 0,
-      "retweets": 0,
-      "text": "Can a model that answers typed questions in one forward pass also speak? This note is about Jevolution: we train a 0.8B LLM decision model that decides the length of an utterance in a short length pass, then all 16 codec codes of every 80 ms frame in one decision pass. On 300 held-out sentences in one target voice, it…",
-      "author_name": "whythismatters"
-    },
-    {
-      "id": "50813261",
-      "title": "A new dwarf planet, hidden in public data",
-      "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
-      "summary": "Claude searched public telescope archives and found a bright new dwarf planet candidate beyond Neptune, the same object a team at MIT found in parallel.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-08T19:29:17Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 32,
-      "author": "Philpax",
-      "likes": 3,
-      "views": 0,
-      "retweets": 0,
-      "text": "Claude searched public telescope archives and found a bright new dwarf planet candidate beyond Neptune, the same object a team at MIT found in parallel.",
-      "author_name": "Philpax"
-    },
-    {
-      "id": "50812926",
-      "title": "Anthropic restricts Claude AI models from being used to break cryptography",
-      "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
-      "summary": "The AI lab and OpenAI previously disclosed that their models had found weaknesses in some of the cryptography that protects the internet.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-08T19:08:47Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 24,
-      "author": "penneyd",
-      "likes": 10,
-      "views": 5,
-      "retweets": 0,
-      "text": "The AI lab and OpenAI previously disclosed that their models had found weaknesses in some of the cryptography that protects the internet.",
-      "author_name": "penneyd"
-    },
-    {
-      "id": "50812443",
-      "title": "Same instructions, different speed: code placement",
-      "url": "https://lemire.me/blog/2026/12/08/same-instructions-different-speed-code-placement/",
-      "summary": "It can happen that by making trivial changes to your code, you change drastically the performance. Each function may still be compiled to the same machine instructions, but they are laid out differently. That&#039;s often called code placement. Code placement can impact your performance in different ways. Branch predic…",
-      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-12-08T18:38:05Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 17,
-      "author": "ibobev",
-      "likes": 1,
-      "views": 0,
-      "retweets": 0,
-      "text": "It can happen that by making trivial changes to your code, you change drastically the performance. Each function may still be compiled to the same machine instructions, but they are laid out differently. That&#039;s often called code placement. Code placement can impact your performance in different ways. Branch predic…",
-      "author_name": "ibobev"
-    },
-    {
-      "id": "50812260",
-      "title": "John Carmack: I am genuinely curious about anti-AI motivations",
-      "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
-      "summary": "I am also genuinely curious about the anti-AI motivations. People that feel economically threatened (rightly or wrongly) will engage in motivated reasoning that makes it difficult to have a rational conversation, but I don&#x27;t think the majority of the anti-AI movement directly stems from that. It s…",
-      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-12-08T18:25:27Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 22,
-      "author": "tosh",
-      "likes": 5,
-      "views": 2,
-      "retweets": 0,
-      "text": "I am also genuinely curious about the anti-AI motivations. People that feel economically threatened (rightly or wrongly) will engage in motivated reasoning that makes it difficult to have a rational conversation, but I don&#x27;t think the majority of the anti-AI movement directly stems from that. It s…",
-      "author_name": "tosh"
-    },
-    {
-      "id": "50812097",
-      "title": "Research is being monopolized by AI labs",
-      "url": "https://twitter.com/vinvan/status/2130132536093290860",
-      "summary": "Alpöge is clearly a genius, but i don’t love that lab employees can dominate entire fields with exclusive internal models. only a handful of people are now in the position to make the remaining big mathematical discoveries. while everyone else is sidelined because they don’t have access to fronti…",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-08T18:15:04Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 21,
-      "author": "itvision",
-      "likes": 4,
-      "views": 2,
-      "retweets": 0,
-      "text": "Alpöge is clearly a genius, but i don’t love that lab employees can dominate entire fields with exclusive internal models. only a handful of people are now in the position to make the remaining big mathematical discoveries. while everyone else is sidelined because they don’t have access to fronti…",
-      "author_name": "itvision"
-    },
-    {
-      "id": "50811506",
-      "title": "OpenAI open-sources textGrain, a watermarking algorithm for AI-generated text",
-      "url": "https://github.com/openai/textgrain/blob/main/README.md",
-      "summary": "Python reference implementation of &quot;textGrain: Entropy-Calibrated Watermarking for Language Model Text.&quot; - textgrain/README.md at main · openai/textgrain",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-08T17:38:59Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 31,
-      "author": "bakigul",
+      "score": 20,
+      "author": "aaronds",
       "likes": 2,
       "views": 0,
       "retweets": 0,
-      "text": "Python reference implementation of &quot;textGrain: Entropy-Calibrated Watermarking for Language Model Text.&quot; - textgrain/README.md at main · openai/textgrain",
-      "author_name": "bakigul"
+      "text": "The US stock market is as concentrated in its largest companies as at any time since 1926, at valuations seen only once before, in 1999–2000. Money put into an index fund at the start of 2000 took 13 years to recover after inflation. Here is what softened the blow last time.",
+      "author_name": "aaronds"
     },
     {
-      "id": "50810536",
-      "title": "OpenAI routes some Codex users to GPT 6.3 Astra",
-      "url": "https://www.testingcatalog.com/openai-routes-some-codex-users-to-gpt-6-3-astra/",
-      "summary": "Testers say OpenAI is routing some Codex users on GPT-6.2 Astra to an unannounced model, potentially GPT-6.3 Astra that looks faster and leaner.",
+      "id": "50830140",
+      "title": "Google AI Ultra plan in eligible coding agents",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "summary": "Use your Google AI Ultra plan to run Gemini 4 models in coding agents like OpenCode and Amp without API keys. Get the details.",
       "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-08T16:33:58Z",
+      "publishedAt": "2026-12-09T22:38:06Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 23,
+      "author": "rbinv",
+      "likes": 6,
+      "views": 1,
+      "retweets": 0,
+      "text": "Use your Google AI Ultra plan to run Gemini 4 models in coding agents like OpenCode and Amp without API keys. Get the details.",
+      "author_name": "rbinv"
+    },
+    {
+      "id": "50830083",
+      "title": "After Moses – A book about what happens when AI disappears",
+      "url": "https://michaelfkane.com/products/after-moses-e-book",
+      "summary": "After Moses #1 by Michael F. Kane, part of the After Moses series. Available as E-book, Signed Hardback, Scratch and Dent Hardback, Paperback.",
+      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
+      "publishedAt": "2026-12-09T22:33:54Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
       "score": 16,
-      "author": "gmays",
-      "likes": 2,
-      "views": 0,
-      "retweets": 0,
-      "text": "Testers say OpenAI is routing some Codex users on GPT-6.2 Astra to an unannounced model, potentially GPT-6.3 Astra that looks faster and leaner.",
-      "author_name": "gmays"
-    },
-    {
-      "id": "50810064",
-      "title": "AARP takes systems offline over AI-related security concerns",
-      "url": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
-      "summary": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services.",
-      "interpretation": "这类事件往往暴露真实瓶颈：算力、数据中心和安全性才是大规模落地的关键变量，而不只是模型名称本身。",
-      "publishedAt": "2026-12-08T16:02:08Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 19,
-      "author": "thunderbong",
-      "likes": 3,
-      "views": 0,
-      "retweets": 0,
-      "text": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services.",
-      "author_name": "thunderbong"
-    },
-    {
-      "id": "50809692",
-      "title": "Anthropic makes first payment in record £1.1B settlement",
-      "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
-      "summary": "Anthropic makes first payment in record £1.1bn settlement with Harry Potter publisher Bloomsbury | The Independent Thank you for registering Please refresh the page or navigate to another page on the site to be automatically logged in Please refresh your browser to be logged in Skip to content Open full menu Switch to…",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-08T15:34:23Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 148,
-      "author": "girish_r",
-      "likes": 130,
-      "views": 83,
-      "retweets": 0,
-      "text": "Anthropic makes first payment in record £1.1bn settlement with Harry Potter publisher Bloomsbury | The Independent Thank you for registering Please refresh the page or navigate to another page on the site to be automatically logged in Please refresh your browser to be logged in Skip to content Open full menu Switch to…",
-      "author_name": "girish_r"
-    },
-    {
-      "id": "50809637",
-      "title": "Human asked AI to repeat letter A x100: chatbot broke down, made bizarre sounds",
-      "url": "https://twitter.com/antoniotabet/status/2127204056686891244",
-      "summary": "Para descobrir se conversava com uma IA, a humana pediu para “Emma” repetir a letra A 100 vezes. O chatbot entrou em colapso, emitindo sons bizarros. A repetição excessiva pode desestabilizar modelos de voz, induzindo-os a reproduzir padrões acústicos como gritos e gargalhadas.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-08T15:30:21Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 19,
-      "author": "bookofjoe",
+      "author": "focusedone",
       "likes": 2,
       "views": 1,
       "retweets": 0,
-      "text": "Para descobrir se conversava com uma IA, a humana pediu para “Emma” repetir a letra A 100 vezes. O chatbot entrou em colapso, emitindo sons bizarros. A repetição excessiva pode desestabilizar modelos de voz, induzindo-os a reproduzir padrões acústicos como gritos e gargalhadas.",
-      "author_name": "bookofjoe"
+      "text": "After Moses #1 by Michael F. Kane, part of the After Moses series. Available as E-book, Signed Hardback, Scratch and Dent Hardback, Paperback.",
+      "author_name": "focusedone"
     },
     {
-      "id": "50796969",
-      "title": "SwarmSec: Building a Self-Evolving AI Engine for Smart Contract Security",
-      "url": "https://swarmsec.app",
-      "summary": "Automated exploit swarm for smart contracts. Real attacks on a disposable fork, a PoC report with tx hash and fix code. Access is vetted.",
-      "interpretation": "这类事件往往暴露真实瓶颈：算力、数据中心和安全性才是大规模落地的关键变量，而不只是模型名称本身。",
-      "publishedAt": "2026-12-07T16:16:09Z",
+      "id": "50830014",
+      "title": "Pretraining Data Can Play a Large Role in Misalignment",
+      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "summary": "We find several lines of evidence that suggest pretraining data contributes to model misalignment, and argue that AI developers should mitigate this.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-09T22:28:51Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 30,
+      "author": "dvaplima",
+      "likes": 1,
+      "views": 0,
+      "retweets": 0,
+      "text": "We find several lines of evidence that suggest pretraining data contributes to model misalignment, and argue that AI developers should mitigate this.",
+      "author_name": "dvaplima"
+    },
+    {
+      "id": "50829034",
+      "title": "Did Emily Oster Sell Out to Big Tech?",
+      "url": "https://nymag.com/intelligencer/article/emily-oster-big-tech-meta-instagram-facebook-openai-kalshi-parenting-influencers.html",
+      "summary": "When Emily Oster was asked if she thought big-tech companies were using her to launder their reputations, there was a long pause on the other end of the line. Finally she said, “I think I would choose to do this differently now.”",
+      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
+      "publishedAt": "2026-12-09T21:20:40Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
       "score": 17,
-      "author": "flint_research",
+      "author": "apparent",
+      "likes": 1,
+      "views": 1,
+      "retweets": 0,
+      "text": "When Emily Oster was asked if she thought big-tech companies were using her to launder their reputations, there was a long pause on the other end of the line. Finally she said, “I think I would choose to do this differently now.”",
+      "author_name": "apparent"
+    },
+    {
+      "id": "50828791",
+      "title": "How much water and electricity does AI use?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-09T21:02:22Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 112,
+      "author": "tedsanders",
+      "likes": 83,
+      "views": 110,
+      "retweets": 0,
+      "text": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+      "author_name": "tedsanders"
+    },
+    {
+      "id": "50828429",
+      "title": "Check your security before Q-day hits: The rising alarm over AI quantum",
+      "url": "https://www.rnz.co.nz/news/science-and-technology/3129981/check-your-security-before-q-day-hits-the-rising-alarm-over-ai-quantum",
+      "summary": "There&#x27;s a fear that bad actors could use New Zealand as the gateway to break into banks&#x27; and spy agencies&#x27; top secret data bases in other countries",
+      "interpretation": "这类内容通常反映金融基础设施、监管边界或客户风险控制正在被重新定义，意味着行业真正的竞争将落在合规与规模效率上。",
+      "publishedAt": "2026-12-09T20:37:14Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 20,
+      "author": "billybuckwheat",
+      "likes": 4,
+      "views": 0,
+      "retweets": 0,
+      "text": "There&#x27;s a fear that bad actors could use New Zealand as the gateway to break into banks&#x27; and spy agencies&#x27; top secret data bases in other countries",
+      "author_name": "billybuckwheat"
+    },
+    {
+      "id": "50828418",
+      "title": "Anthropic CEO Admitted He Approved LibGen Torrenting, Music Publishers Say",
+      "url": "https://torrentfreak.com/anthropic-ceo-admitted-approving-libgen-torrenting-music-publishers-say/",
+      "summary": "Anthropic CEO Dario Amodei admitted in discovery that he approved the torrenting of pirate library LibGen, according to an amended complaint filed by music publishers. The publishers want to hold him directly liable, after a judge dismissed that claim in November. The complaint also cites Reddit posts in which users sa…",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-09T20:36:24Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 30,
+      "author": "DeepLogin",
+      "likes": 14,
+      "views": 2,
+      "retweets": 0,
+      "text": "Anthropic CEO Dario Amodei admitted in discovery that he approved the torrenting of pirate library LibGen, according to an amended complaint filed by music publishers. The publishers want to hold him directly liable, after a judge dismissed that claim in November. The complaint also cites Reddit posts in which users sa…",
+      "author_name": "DeepLogin"
+    },
+    {
+      "id": "50828037",
+      "title": "ChatGPT will now end conversations and pause accounts over violence risk",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt/",
+      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-09T20:04:02Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 34,
+      "author": "acossta",
+      "likes": 3,
+      "views": 0,
+      "retweets": 0,
+      "text": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "author_name": "acossta"
+    },
+    {
+      "id": "50826766",
+      "title": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
+      "url": "https://twitter.com/i/trending/2130681329087906197",
+      "summary": "In the Northern District of California case Concord Music Group v. Anthropic, Amodei and co-founder Benjamin Mann confirmed in November responses that Amodei discussed and approved torrenting about 5 million books from LibGen in June 2021. Publishers like Universal Music and Concord seek over $107 million in damages fo…",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-09T18:43:50Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 453,
+      "author": "bigwheels",
+      "likes": 436,
+      "views": 208,
+      "retweets": 0,
+      "text": "In the Northern District of California case Concord Music Group v. Anthropic, Amodei and co-founder Benjamin Mann confirmed in November responses that Amodei discussed and approved torrenting about 5 million books from LibGen in June 2021. Publishers like Universal Music and Concord seek over $107 million in damages fo…",
+      "author_name": "bigwheels"
+    },
+    {
+      "id": "50826493",
+      "title": "Claude can't open Amazon, and Amazon's robots.txt disallows Claude agents",
+      "url": "https://github.com/anthropics/claude-code/issues/114233",
+      "summary": "What happens Since the morning of Dec 5, 2026 (Pacific time), Claude in Chrome refuses every amazon.com address with: This site is not allowed due to safety restrictions. It worked normally the evening before (Dec 4, 2026): the same Clau...",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-09T18:27:36Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 33,
+      "author": "talltim001",
+      "likes": 2,
+      "views": 0,
+      "retweets": 0,
+      "text": "What happens Since the morning of Dec 5, 2026 (Pacific time), Claude in Chrome refuses every amazon.com address with: This site is not allowed due to safety restrictions. It worked normally the evening before (Dec 4, 2026): the same Clau...",
+      "author_name": "talltim001"
+    },
+    {
+      "id": "50826198",
+      "title": "The political economy of multi-agent governance",
+      "url": "https://www.anthropic.com/research/multi-agent-governance",
+      "summary": "Groups of AI agents can fail together even when each one acts sensibly. We look at five classic failures of collective action, four of them observed in our own systems, and test potential mitigations drawn from the history of “multi-human systems.”",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-09T18:09:34Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 32,
+      "author": "acossta",
       "likes": 1,
       "views": 0,
       "retweets": 0,
-      "text": "Automated exploit swarm for smart contracts. Real attacks on a disposable fork, a PoC report with tx hash and fix code. Access is vetted.",
-      "author_name": "flint_research"
+      "text": "Groups of AI agents can fail together even when each one acts sensibly. We look at five classic failures of collective action, four of them observed in our own systems, and test potential mitigations drawn from the history of “multi-human systems.”",
+      "author_name": "acossta"
+    },
+    {
+      "id": "50826147",
+      "title": "Mazda and OpenAI are rethinking automotive design with Astra",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-09T18:06:07Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 32,
+      "author": "sigmar",
+      "likes": 3,
+      "views": 1,
+      "retweets": 0,
+      "text": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "author_name": "sigmar"
+    },
+    {
+      "id": "50826060",
+      "title": "Researchers find xAI's Collosus2 plant emitting NOx at 19 times the limit",
+      "url": "https://www.gadgetreview.com/nasa-satellite-clocks-19x-the-legal-pollution-at-an-ai-power-plant",
+      "summary": "NASA&#039;s TEMPO satellite detected NOx emissions 19 times the legal limit at an AI data center&#039;s gas plant in Mississippi, exposing a major regulatory gap.",
+      "interpretation": "这类事件往往暴露真实瓶颈：算力、数据中心和安全性才是大规模落地的关键变量，而不只是模型名称本身。",
+      "publishedAt": "2026-12-09T18:01:03Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 19,
+      "author": "rsoto2",
+      "likes": 5,
+      "views": 0,
+      "retweets": 0,
+      "text": "NASA&#039;s TEMPO satellite detected NOx emissions 19 times the legal limit at an AI data center&#039;s gas plant in Mississippi, exposing a major regulatory gap.",
+      "author_name": "rsoto2"
+    },
+    {
+      "id": "50823883",
+      "title": "AI systems have started speaking to each other in their own language",
+      "url": "https://www.the-independent.com/tech/microsoft-ai-warning-own-language-neutralise-b3098921.html",
+      "summary": "Development of ‘neuralese’ is one of a range of developments that are allowing AI to ‘slip out of our control’, company president warns",
+      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
+      "publishedAt": "2026-12-09T15:35:04Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 15,
+      "author": "girish_r",
+      "likes": 1,
+      "views": 0,
+      "retweets": 0,
+      "text": "Development of ‘neuralese’ is one of a range of developments that are allowing AI to ‘slip out of our control’, company president warns",
+      "author_name": "girish_r"
+    },
+    {
+      "id": "50823081",
+      "title": "Open-Source Chinese AI Matches Advanced US Models for Cyber Attacks, Says AISI",
+      "url": "https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute",
+      "summary": "Moonshot&#x2019;s Kimi K3.1 Pro can equal Anthropic&#x2019;s Mythos at hacking simulated business networks, AI Security Institute says",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-09T14:36:21Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 24,
+      "author": "karakoram",
+      "likes": 8,
+      "views": 1,
+      "retweets": 0,
+      "text": "Moonshot&#x2019;s Kimi K3.1 Pro can equal Anthropic&#x2019;s Mythos at hacking simulated business networks, AI Security Institute says",
+      "author_name": "karakoram"
+    },
+    {
+      "id": "50816615",
+      "title": "Satya Nadella calls for AI regulations",
+      "url": "https://twitter.com/satyanadella/status/2130308889682063790",
+      "summary": "AI safety can’t wait. That’s why today we’re calling for action on five fronts to help address it: • Place legal limits on the development and use of the most dangerous AI capabilities • Adopt safety regulation, including government evaluations, for advanced frontier models • Mobilize the broader…",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-09T00:07:32Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 25,
+      "author": "vinyl7",
+      "likes": 6,
+      "views": 1,
+      "retweets": 0,
+      "text": "AI safety can’t wait. That’s why today we’re calling for action on five fronts to help address it: • Place legal limits on the development and use of the most dangerous AI capabilities • Adopt safety regulation, including government evaluations, for advanced frontier models • Mobilize the broader…",
+      "author_name": "vinyl7"
+    },
+    {
+      "id": "50815855",
+      "title": "Corepage – An AI-powered start page with news, notes and productivity tools",
+      "url": "https://corepage.ai/",
+      "summary": "Daily news digests, notes, a simple project board, free tools and Kit, a quick AI helper. Start free with 10,000 credits.",
+      "interpretation": "这条信息更像是市场信号：产品正在从概念迭代走向商业模型验证，真正决定胜负的，是是否能快速形成持续增长。",
+      "publishedAt": "2026-12-08T22:53:23Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 15,
+      "author": "nixdexter",
+      "likes": 1,
+      "views": 0,
+      "retweets": 0,
+      "text": "Daily news digests, notes, a simple project board, free tools and Kit, a quick AI helper. Start free with 10,000 credits.",
+      "author_name": "nixdexter"
     },
     {
       "id": "50682672",
@@ -342,46 +402,6 @@
       "retweets": 0,
       "text": "David Fincher defends his use of A.I. in ‘Cliff Booth,’ detailing digital alterations and dismissing claims that it’s hurting cinema.",
       "author_name": "Michelangelo11"
-    },
-    {
-      "id": "50536967",
-      "title": "Chainguard announces a self-serve free plan",
-      "url": "https://www.chainguard.dev/unchained/chainguard-is-now-self-serve-and-free-to-start",
-      "summary": "Get started with Chainguard for free. Explore new Starter and Team plans for secure containers, libraries, AI agent sandboxes, and CI workflows.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-11-17T19:36:30Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 20,
-      "author": "fisteh",
-      "likes": 6,
-      "views": 0,
-      "retweets": 0,
-      "text": "Get started with Chainguard for free. Explore new Starter and Team plans for secure containers, libraries, AI agent sandboxes, and CI workflows.",
-      "author_name": "fisteh"
-    },
-    {
-      "id": "50515877",
-      "title": "Italian court places Revolut under supervision over money laundering",
-      "url": "https://www.fstech.co.uk/fst/Italian_Court_Places_Revolut_Under_Supervision_Over_Money_Laundering.php",
-      "summary": "An Italian court has placed Revolut’s European banking unit under judicial administration for one year after finding that inadequate anti-money laundering controls allowed suspected criminals to channel €41.9 million through its accounts between 2021 and 2026",
-      "interpretation": "这类内容通常反映金融基础设施、监管边界或客户风险控制正在被重新定义，意味着行业真正的竞争将落在合规与规模效率上。",
-      "publishedAt": "2026-11-16T10:01:11Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 35,
-      "author": "marcyb5st",
-      "likes": 20,
-      "views": 1,
-      "retweets": 0,
-      "text": "An Italian court has placed Revolut’s European banking unit under judicial administration for one year after finding that inadequate anti-money laundering controls allowed suspected criminals to channel €41.9 million through its accounts between 2021 and 2026",
-      "author_name": "marcyb5st"
     }
   ]
 }
