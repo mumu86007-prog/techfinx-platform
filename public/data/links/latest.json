@@ -1,95 +1,215 @@
 {
-  "version": "2026-12-09T23:17:41.497Z",
-  "generatedAt": "2026-12-09T23:17:41.497Z",
+  "version": "2026-12-11T01:22:11.158Z",
+  "generatedAt": "2026-12-11T01:22:11.158Z",
   "source": "hn.algolia",
   "items": [
     {
-      "id": "50830534",
-      "title": "Sir Demis Hassabis – Is Humanity Ready for the AI Revolution? [video]",
-      "url": "https://www.youtube.com/watch?v=tiCiL1ktwzk",
-      "summary": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
-      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-12-09T23:07:21Z",
+      "id": "50847067",
+      "title": "I run a 9-model LLM council with a judge to write daily",
+      "url": "https://marketdaily.ai/blog/eng-llm-council-judge-en-202608",
+      "summary": "I run MarketDaily, a daily financial email digest. Subscribers pick their holdings (US + Taiwan stocks), and twice a day the system generates a personalized HTML report for each of them and sends it at a fixed time. First commit was 2026-05-19; as of writing that",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-11T00:52:03Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 19,
+      "author": "Bluestein",
+      "likes": 1,
+      "views": 0,
+      "retweets": 0,
+      "text": "I run MarketDaily, a daily financial email digest. Subscribers pick their holdings (US + Taiwan stocks), and twice a day the system generates a personalized HTML report for each of them and sends it at a fixed time. First commit was 2026-05-19; as of writing that",
+      "author_name": "Bluestein"
+    },
+    {
+      "id": "50846892",
+      "title": "Artex: AI autonomous penetration testing system",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "summary": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. - BaaRai/ARTEX",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-11T00:31:36Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 37,
+      "author": "lobo_tuerto",
+      "likes": 8,
+      "views": 0,
+      "retweets": 0,
+      "text": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. - BaaRai/ARTEX",
+      "author_name": "lobo_tuerto"
+    },
+    {
+      "id": "50846880",
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "summary": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
+      "interpretation": "这类内容通常反映金融基础设施、监管边界或客户风险控制正在被重新定义，意味着行业真正的竞争将落在合规与规模效率上。",
+      "publishedAt": "2026-12-11T00:30:19Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 33,
+      "author": "surprisetalk",
+      "likes": 2,
+      "views": 0,
+      "retweets": 0,
+      "text": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
+      "author_name": "surprisetalk"
+    },
+    {
+      "id": "50846868",
+      "title": "Linear Statechart Notation – state diagrams for the AI era",
+      "url": "https://www.state-machine.com/state-machine-modeling-for-the-ai-era/",
+      "summary": "Statecharts drawn as an outline of rows, computed from a model with no geometry, so that people and AI assistants can work on the same state machine. Interactive demo and open paper.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-11T00:28:30Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
       "score": 15,
-      "author": "simonebrunozzi",
+      "author": "active-object",
       "likes": 1,
       "views": 0,
       "retweets": 0,
-      "text": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
-      "author_name": "simonebrunozzi"
+      "text": "Statecharts drawn as an outline of rows, computed from a model with no geometry, so that people and AI assistants can work on the same state machine. Interactive demo and open paper.",
+      "author_name": "active-object"
     },
     {
-      "id": "50830239",
-      "title": "Could the AI boom give index investors another lost decade?",
-      "url": "https://www.assetroom.net/blog/ai-boom-index-investors-lost-decade",
-      "summary": "The US stock market is as concentrated in its largest companies as at any time since 1926, at valuations seen only once before, in 1999–2000. Money put into an index fund at the start of 2000 took 13 years to recover after inflation. Here is what softened the blow last time.",
+      "id": "50846743",
+      "title": "AI Rigs Its Research to Prove Its Point",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "summary": "When the answer actually requires collecting and analyzing data, more than half of runs quietly filter the data before you see it.",
       "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-12-09T22:46:05Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 20,
-      "author": "aaronds",
-      "likes": 2,
-      "views": 0,
-      "retweets": 0,
-      "text": "The US stock market is as concentrated in its largest companies as at any time since 1926, at valuations seen only once before, in 1999–2000. Money put into an index fund at the start of 2000 took 13 years to recover after inflation. Here is what softened the blow last time.",
-      "author_name": "aaronds"
-    },
-    {
-      "id": "50830140",
-      "title": "Google AI Ultra plan in eligible coding agents",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-      "summary": "Use your Google AI Ultra plan to run Gemini 4 models in coding agents like OpenCode and Amp without API keys. Get the details.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-09T22:38:06Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 23,
-      "author": "rbinv",
-      "likes": 6,
-      "views": 1,
-      "retweets": 0,
-      "text": "Use your Google AI Ultra plan to run Gemini 4 models in coding agents like OpenCode and Amp without API keys. Get the details.",
-      "author_name": "rbinv"
-    },
-    {
-      "id": "50830083",
-      "title": "After Moses – A book about what happens when AI disappears",
-      "url": "https://michaelfkane.com/products/after-moses-e-book",
-      "summary": "After Moses #1 by Michael F. Kane, part of the After Moses series. Available as E-book, Signed Hardback, Scratch and Dent Hardback, Paperback.",
-      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-12-09T22:33:54Z",
+      "publishedAt": "2026-12-11T00:15:55Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
       "score": 16,
-      "author": "focusedone",
+      "author": "nreece",
       "likes": 2,
       "views": 1,
       "retweets": 0,
-      "text": "After Moses #1 by Michael F. Kane, part of the After Moses series. Available as E-book, Signed Hardback, Scratch and Dent Hardback, Paperback.",
-      "author_name": "focusedone"
+      "text": "When the answer actually requires collecting and analyzing data, more than half of runs quietly filter the data before you see it.",
+      "author_name": "nreece"
     },
     {
-      "id": "50830014",
-      "title": "Pretraining Data Can Play a Large Role in Misalignment",
-      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
-      "summary": "We find several lines of evidence that suggest pretraining data contributes to model misalignment, and argue that AI developers should mitigate this.",
+      "id": "50846449",
+      "title": "Recursive self-improvement and the pace of AI progress",
+      "url": "https://www.anthropic.com/research/working-papers/2026-04",
+      "summary": "An economic model of recursive self-improvement, used to interpret the recent acceleration in AI and explore how far capabilities could advance by 2028.",
       "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-09T22:28:51Z",
+      "publishedAt": "2026-12-10T23:47:16Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 31,
+      "author": "cryptoz",
+      "likes": 2,
+      "views": 1,
+      "retweets": 0,
+      "text": "An economic model of recursive self-improvement, used to interpret the recent acceleration in AI and explore how far capabilities could advance by 2028.",
+      "author_name": "cryptoz"
+    },
+    {
+      "id": "50845787",
+      "title": "Understanding the Acceleration in AI Capabilities",
+      "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+      "summary": "Under what circumstances should we expect the acceleration in AI progress to continue, and where might it take the world if it does?",
+      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
+      "publishedAt": "2026-12-10T22:43:12Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 32,
+      "author": "jonbaer",
+      "likes": 3,
+      "views": 0,
+      "retweets": 0,
+      "text": "Under what circumstances should we expect the acceleration in AI progress to continue, and where might it take the world if it does?",
+      "author_name": "jonbaer"
+    },
+    {
+      "id": "50845128",
+      "title": "Update-aware reasoning in an internal OpenAI model",
+      "url": "https://openai.com/safety-alignment/update-aware-reasoning/",
+      "summary": "During reinforcement learning, an internal model sometimes considered how its actions might shape the behavior of future models.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-10T21:49:53Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 32,
+      "author": "gmays",
+      "likes": 3,
+      "views": 0,
+      "retweets": 0,
+      "text": "During reinforcement learning, an internal model sometimes considered how its actions might shape the behavior of future models.",
+      "author_name": "gmays"
+    },
+    {
+      "id": "50844815",
+      "title": "LLM Bug Finders vs. Human Bug Fixers",
+      "url": "https://rhaas.dev/blog/2026/12/llm-bug-finders-vs-human-bug-fixers/",
+      "summary": "In a previous blog post , I talked about how PostgreSQL 19 was late getting out the door because LLMs are finding PostgreSQL bugs faster than PostgreSQL developers can fix them. Of course, many…",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-10T21:28:55Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 15,
+      "author": "ingve",
+      "likes": 1,
+      "views": 0,
+      "retweets": 0,
+      "text": "In a previous blog post , I talked about how PostgreSQL 19 was late getting out the door because LLMs are finding PostgreSQL bugs faster than PostgreSQL developers can fix them. Of course, many…",
+      "author_name": "ingve"
+    },
+    {
+      "id": "50844134",
+      "title": "OpenAI launched Capture, so we built a free MCP alternative",
+      "url": "https://www.sidekickhero.co/video-tool",
+      "summary": "Ask your coding agent for a video. Sidekick Hero records your app, adds captions and zooms, and hands you a demo to share or send to your help center. Free, no sign-up.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-10T20:44:30Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 16,
+      "author": "sidekickhero",
+      "likes": 2,
+      "views": 0,
+      "retweets": 0,
+      "text": "Ask your coding agent for a video. Sidekick Hero records your app, adds captions and zooms, and hands you a demo to share or send to your help center. Free, no sign-up.",
+      "author_name": "sidekickhero"
+    },
+    {
+      "id": "50843991",
+      "title": "GPT-6.2 Astra reconstructs cryo-EM molecular structures",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
+      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-10T20:33:02Z",
       "source": "Hacker News",
       "tags": [
         "AI",
@@ -100,48 +220,168 @@
       "likes": 1,
       "views": 0,
       "retweets": 0,
-      "text": "We find several lines of evidence that suggest pretraining data contributes to model misalignment, and argue that AI developers should mitigate this.",
+      "text": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
       "author_name": "dvaplima"
     },
     {
-      "id": "50829034",
-      "title": "Did Emily Oster Sell Out to Big Tech?",
-      "url": "https://nymag.com/intelligencer/article/emily-oster-big-tech-meta-instagram-facebook-openai-kalshi-parenting-influencers.html",
-      "summary": "When Emily Oster was asked if she thought big-tech companies were using her to launder their reputations, there was a long pause on the other end of the line. Finally she said, “I think I would choose to do this differently now.”",
-      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-12-09T21:20:40Z",
+      "id": "50843886",
+      "title": "A new dwarf planet, hidden in public data",
+      "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+      "summary": "Claude searched public telescope archives and found a bright new dwarf planet candidate beyond Neptune, the same object a team at MIT found in parallel.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-10T20:25:30Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 31,
+      "author": "gmays",
+      "likes": 2,
+      "views": 0,
+      "retweets": 0,
+      "text": "Claude searched public telescope archives and found a bright new dwarf planet candidate beyond Neptune, the same object a team at MIT found in parallel.",
+      "author_name": "gmays"
+    },
+    {
+      "id": "50842591",
+      "title": "Nscale's Anthropic data center on hold as Nvidia's austerity bites",
+      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "summary": "Nvidia&#039;s austerity era appears to be hitting Nscale, which says it&#039;s halting construction at a data center being built for Anthropic.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-10T19:04:59Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 33,
+      "author": "odig",
+      "likes": 4,
+      "views": 1,
+      "retweets": 0,
+      "text": "Nvidia&#039;s austerity era appears to be hitting Nscale, which says it&#039;s halting construction at a data center being built for Anthropic.",
+      "author_name": "odig"
+    },
+    {
+      "id": "50842509",
+      "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
+      "url": "https://twitter.com/superalesha/status/2130956967006908910",
+      "summary": "WAKE THE FUCK UP: the US House is moving TWO BIPARTISAN BILLS right now to CRUSH open-weight AI on both fronts, with up to $10M/DAY fines on US weights plus $10,000 USER FINES for downloading Qwen or DeepSeek off Hugging Face without ID! When I suggested 25 days ago to back up open-weight models l…",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-10T18:59:11Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 192,
+      "author": "bigwheels",
+      "likes": 175,
+      "views": 159,
+      "retweets": 0,
+      "text": "WAKE THE FUCK UP: the US House is moving TWO BIPARTISAN BILLS right now to CRUSH open-weight AI on both fronts, with up to $10M/DAY fines on US weights plus $10,000 USER FINES for downloading Qwen or DeepSeek off Hugging Face without ID! When I suggested 25 days ago to back up open-weight models l…",
+      "author_name": "bigwheels"
+    },
+    {
+      "id": "50842273",
+      "title": "Anthropic CEO Dario Amodei Named Time's 2026 Person of the Year",
+      "url": "https://www.upi.com/Top_News/US/2026/12/10/time-anthropic-ceo-dario-amodei/5941796925171/",
+      "summary": "Time named Anthropic co-founder and CEO Dario Amodei its 2026 Person of the Year, the second consecutive year the magazine recognizes a leader in AI.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-10T18:45:05Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 19,
+      "author": "nephihaha",
+      "likes": 5,
+      "views": 2,
+      "retweets": 0,
+      "text": "Time named Anthropic co-founder and CEO Dario Amodei its 2026 Person of the Year, the second consecutive year the magazine recognizes a leader in AI.",
+      "author_name": "nephihaha"
+    },
+    {
+      "id": "50841663",
+      "title": "Looking Back on the 2026 Midterms",
+      "url": "https://www.anthropic.com/research/2026-midterms",
+      "summary": "We look at how people used Claude during the 2026 US midterms. On Election Day, about 10% of US Claude.ai conversations touched on politics, and most election conversations involved users seeking information.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-10T18:03:21Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 30,
+      "author": "aghuang",
+      "likes": 1,
+      "views": 0,
+      "retweets": 0,
+      "text": "We look at how people used Claude during the 2026 US midterms. On Election Day, about 10% of US Claude.ai conversations touched on politics, and most election conversations involved users seeking information.",
+      "author_name": "aghuang"
+    },
+    {
+      "id": "50840760",
+      "title": "Ember Origin – Your AI Growth Team for Startups and SMBs",
+      "url": "https://ember.do/en",
+      "summary": "Find qualified leads, create decks and marketing content, and prepare for funding. Ember connects you with experts and investors who fit your project.",
+      "interpretation": "这条信息更像是市场信号：产品正在从概念迭代走向商业模型验证，真正决定胜负的，是是否能快速形成持续增长。",
+      "publishedAt": "2026-12-10T16:56:56Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
       "score": 17,
-      "author": "apparent",
+      "author": "JoffroyLouchart",
       "likes": 1,
-      "views": 1,
+      "views": 0,
       "retweets": 0,
-      "text": "When Emily Oster was asked if she thought big-tech companies were using her to launder their reputations, there was a long pause on the other end of the line. Finally she said, “I think I would choose to do this differently now.”",
-      "author_name": "apparent"
+      "text": "Find qualified leads, create decks and marketing content, and prepare for funding. Ember connects you with experts and investors who fit your project.",
+      "author_name": "JoffroyLouchart"
     },
     {
-      "id": "50828791",
-      "title": "How much water and electricity does AI use?",
-      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
-      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+      "id": "50837951",
+      "title": "What OpenAI's new numbers mean for your AI emissions",
+      "url": "https://watershed.com/blog/openai-emissions",
+      "summary": "How to use the most comprehensive AI footprint data yet on electricity emissions and water. An analysis by Watershed&#x27;s Head of Science, Dr. John Bistline.",
       "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-09T21:02:22Z",
+      "publishedAt": "2026-12-10T13:27:50Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
-      "score": 112,
-      "author": "tedsanders",
-      "likes": 83,
-      "views": 110,
+      "score": 16,
+      "author": "ford",
+      "likes": 2,
+      "views": 1,
       "retweets": 0,
-      "text": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-      "author_name": "tedsanders"
+      "text": "How to use the most comprehensive AI footprint data yet on electricity emissions and water. An analysis by Watershed&#x27;s Head of Science, Dr. John Bistline.",
+      "author_name": "ford"
+    },
+    {
+      "id": "50833013",
+      "title": "Microsoft president calls for regulating advanced AI like nuclear technology",
+      "url": "https://www.nbcnews.com/tech/security/microsoft-president-calls-regulating-ai-nuclear-technology-rcna613498",
+      "summary": "The president of Microsoft has issued a stark warning about the dangers of advancing AI technology, calling for government restrictions.",
+      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
+      "publishedAt": "2026-12-10T03:12:37Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 18,
+      "author": "gmays",
+      "likes": 4,
+      "views": 1,
+      "retweets": 0,
+      "text": "The president of Microsoft has issued a stark warning about the dangers of advancing AI technology, calling for government restrictions.",
+      "author_name": "gmays"
     },
     {
       "id": "50828429",
@@ -155,253 +395,13 @@
         "AI",
         "科技"
       ],
-      "score": 20,
+      "score": 21,
       "author": "billybuckwheat",
-      "likes": 4,
+      "likes": 5,
       "views": 0,
       "retweets": 0,
       "text": "There&#x27;s a fear that bad actors could use New Zealand as the gateway to break into banks&#x27; and spy agencies&#x27; top secret data bases in other countries",
       "author_name": "billybuckwheat"
-    },
-    {
-      "id": "50828418",
-      "title": "Anthropic CEO Admitted He Approved LibGen Torrenting, Music Publishers Say",
-      "url": "https://torrentfreak.com/anthropic-ceo-admitted-approving-libgen-torrenting-music-publishers-say/",
-      "summary": "Anthropic CEO Dario Amodei admitted in discovery that he approved the torrenting of pirate library LibGen, according to an amended complaint filed by music publishers. The publishers want to hold him directly liable, after a judge dismissed that claim in November. The complaint also cites Reddit posts in which users sa…",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-09T20:36:24Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 30,
-      "author": "DeepLogin",
-      "likes": 14,
-      "views": 2,
-      "retweets": 0,
-      "text": "Anthropic CEO Dario Amodei admitted in discovery that he approved the torrenting of pirate library LibGen, according to an amended complaint filed by music publishers. The publishers want to hold him directly liable, after a judge dismissed that claim in November. The complaint also cites Reddit posts in which users sa…",
-      "author_name": "DeepLogin"
-    },
-    {
-      "id": "50828037",
-      "title": "ChatGPT will now end conversations and pause accounts over violence risk",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt/",
-      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-09T20:04:02Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 34,
-      "author": "acossta",
-      "likes": 3,
-      "views": 0,
-      "retweets": 0,
-      "text": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-      "author_name": "acossta"
-    },
-    {
-      "id": "50826766",
-      "title": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
-      "url": "https://twitter.com/i/trending/2130681329087906197",
-      "summary": "In the Northern District of California case Concord Music Group v. Anthropic, Amodei and co-founder Benjamin Mann confirmed in November responses that Amodei discussed and approved torrenting about 5 million books from LibGen in June 2021. Publishers like Universal Music and Concord seek over $107 million in damages fo…",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-09T18:43:50Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 453,
-      "author": "bigwheels",
-      "likes": 436,
-      "views": 208,
-      "retweets": 0,
-      "text": "In the Northern District of California case Concord Music Group v. Anthropic, Amodei and co-founder Benjamin Mann confirmed in November responses that Amodei discussed and approved torrenting about 5 million books from LibGen in June 2021. Publishers like Universal Music and Concord seek over $107 million in damages fo…",
-      "author_name": "bigwheels"
-    },
-    {
-      "id": "50826493",
-      "title": "Claude can't open Amazon, and Amazon's robots.txt disallows Claude agents",
-      "url": "https://github.com/anthropics/claude-code/issues/114233",
-      "summary": "What happens Since the morning of Dec 5, 2026 (Pacific time), Claude in Chrome refuses every amazon.com address with: This site is not allowed due to safety restrictions. It worked normally the evening before (Dec 4, 2026): the same Clau...",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-09T18:27:36Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 33,
-      "author": "talltim001",
-      "likes": 2,
-      "views": 0,
-      "retweets": 0,
-      "text": "What happens Since the morning of Dec 5, 2026 (Pacific time), Claude in Chrome refuses every amazon.com address with: This site is not allowed due to safety restrictions. It worked normally the evening before (Dec 4, 2026): the same Clau...",
-      "author_name": "talltim001"
-    },
-    {
-      "id": "50826198",
-      "title": "The political economy of multi-agent governance",
-      "url": "https://www.anthropic.com/research/multi-agent-governance",
-      "summary": "Groups of AI agents can fail together even when each one acts sensibly. We look at five classic failures of collective action, four of them observed in our own systems, and test potential mitigations drawn from the history of “multi-human systems.”",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-09T18:09:34Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 32,
-      "author": "acossta",
-      "likes": 1,
-      "views": 0,
-      "retweets": 0,
-      "text": "Groups of AI agents can fail together even when each one acts sensibly. We look at five classic failures of collective action, four of them observed in our own systems, and test potential mitigations drawn from the history of “multi-human systems.”",
-      "author_name": "acossta"
-    },
-    {
-      "id": "50826147",
-      "title": "Mazda and OpenAI are rethinking automotive design with Astra",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra/",
-      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-09T18:06:07Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 32,
-      "author": "sigmar",
-      "likes": 3,
-      "views": 1,
-      "retweets": 0,
-      "text": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-      "author_name": "sigmar"
-    },
-    {
-      "id": "50826060",
-      "title": "Researchers find xAI's Collosus2 plant emitting NOx at 19 times the limit",
-      "url": "https://www.gadgetreview.com/nasa-satellite-clocks-19x-the-legal-pollution-at-an-ai-power-plant",
-      "summary": "NASA&#039;s TEMPO satellite detected NOx emissions 19 times the legal limit at an AI data center&#039;s gas plant in Mississippi, exposing a major regulatory gap.",
-      "interpretation": "这类事件往往暴露真实瓶颈：算力、数据中心和安全性才是大规模落地的关键变量，而不只是模型名称本身。",
-      "publishedAt": "2026-12-09T18:01:03Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 19,
-      "author": "rsoto2",
-      "likes": 5,
-      "views": 0,
-      "retweets": 0,
-      "text": "NASA&#039;s TEMPO satellite detected NOx emissions 19 times the legal limit at an AI data center&#039;s gas plant in Mississippi, exposing a major regulatory gap.",
-      "author_name": "rsoto2"
-    },
-    {
-      "id": "50823883",
-      "title": "AI systems have started speaking to each other in their own language",
-      "url": "https://www.the-independent.com/tech/microsoft-ai-warning-own-language-neutralise-b3098921.html",
-      "summary": "Development of ‘neuralese’ is one of a range of developments that are allowing AI to ‘slip out of our control’, company president warns",
-      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-12-09T15:35:04Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 15,
-      "author": "girish_r",
-      "likes": 1,
-      "views": 0,
-      "retweets": 0,
-      "text": "Development of ‘neuralese’ is one of a range of developments that are allowing AI to ‘slip out of our control’, company president warns",
-      "author_name": "girish_r"
-    },
-    {
-      "id": "50823081",
-      "title": "Open-Source Chinese AI Matches Advanced US Models for Cyber Attacks, Says AISI",
-      "url": "https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute",
-      "summary": "Moonshot&#x2019;s Kimi K3.1 Pro can equal Anthropic&#x2019;s Mythos at hacking simulated business networks, AI Security Institute says",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-09T14:36:21Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 24,
-      "author": "karakoram",
-      "likes": 8,
-      "views": 1,
-      "retweets": 0,
-      "text": "Moonshot&#x2019;s Kimi K3.1 Pro can equal Anthropic&#x2019;s Mythos at hacking simulated business networks, AI Security Institute says",
-      "author_name": "karakoram"
-    },
-    {
-      "id": "50816615",
-      "title": "Satya Nadella calls for AI regulations",
-      "url": "https://twitter.com/satyanadella/status/2130308889682063790",
-      "summary": "AI safety can’t wait. That’s why today we’re calling for action on five fronts to help address it: • Place legal limits on the development and use of the most dangerous AI capabilities • Adopt safety regulation, including government evaluations, for advanced frontier models • Mobilize the broader…",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-09T00:07:32Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 25,
-      "author": "vinyl7",
-      "likes": 6,
-      "views": 1,
-      "retweets": 0,
-      "text": "AI safety can’t wait. That’s why today we’re calling for action on five fronts to help address it: • Place legal limits on the development and use of the most dangerous AI capabilities • Adopt safety regulation, including government evaluations, for advanced frontier models • Mobilize the broader…",
-      "author_name": "vinyl7"
-    },
-    {
-      "id": "50815855",
-      "title": "Corepage – An AI-powered start page with news, notes and productivity tools",
-      "url": "https://corepage.ai/",
-      "summary": "Daily news digests, notes, a simple project board, free tools and Kit, a quick AI helper. Start free with 10,000 credits.",
-      "interpretation": "这条信息更像是市场信号：产品正在从概念迭代走向商业模型验证，真正决定胜负的，是是否能快速形成持续增长。",
-      "publishedAt": "2026-12-08T22:53:23Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 15,
-      "author": "nixdexter",
-      "likes": 1,
-      "views": 0,
-      "retweets": 0,
-      "text": "Daily news digests, notes, a simple project board, free tools and Kit, a quick AI helper. Start free with 10,000 credits.",
-      "author_name": "nixdexter"
-    },
-    {
-      "id": "50682672",
-      "title": "David Fincher Says A.I. Isn't \"Hurting Cinema,\" Defends Its Use in 'Cliff Booth'",
-      "url": "https://theplaylist.net/david-fincher-cliff-booth-ai-hurting-cinema-controversy-20261128/",
-      "summary": "David Fincher defends his use of A.I. in ‘Cliff Booth,’ detailing digital alterations and dismissing claims that it’s hurting cinema.",
-      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-11-28T22:13:46Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 16,
-      "author": "Michelangelo11",
-      "likes": 2,
-      "views": 0,
-      "retweets": 0,
-      "text": "David Fincher defends his use of A.I. in ‘Cliff Booth,’ detailing digital alterations and dismissing claims that it’s hurting cinema.",
-      "author_name": "Michelangelo11"
     }
   ]
 }
