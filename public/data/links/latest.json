@@ -1,147 +1,387 @@
 {
-  "version": "2026-12-12T23:56:27.060Z",
-  "generatedAt": "2026-12-12T23:56:27.060Z",
+  "version": "2026-12-13T23:39:25.894Z",
+  "generatedAt": "2026-12-13T23:39:25.895Z",
   "source": "hn.algolia",
   "items": [
     {
-      "id": "50871162",
-      "title": "All you need for AI robot controller is Nvidia Jetson",
-      "url": "https://github.com/WIM-Corporation/PLEM",
-      "summary": "Run EtherCAT servo drives from an NVIDIA Jetson: one YAML file per bus, a real-time loop under ros2_control, and a Python client. The open drive layer of PLEM by WIM. - WIM-Corporation/PLEM",
-      "interpretation": "这里的关键不只是技术展示，而是硬件落地能力和供应链执行力——这往往决定一项技术是否能真正形成护城河。",
-      "publishedAt": "2026-12-12T23:52:29Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 30,
-      "author": "william960",
-      "likes": 1,
-      "views": 0,
-      "retweets": 0,
-      "text": "Run EtherCAT servo drives from an NVIDIA Jetson: one YAML file per bus, a real-time loop under ros2_control, and a Python client. The open drive layer of PLEM by WIM. - WIM-Corporation/PLEM",
-      "author_name": "william960"
-    },
-    {
-      "id": "50871092",
-      "title": "OpenAI just released a bunch of new math solutions",
-      "url": "https://www.businessinsider.com/openai-math-solutions-list-2026-12",
-      "summary": "OpenAI&#x27;s said Saturday its models had solved some longstanding math questions, including the extended Riemann Hypothesis and number-theory riddles.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-12T23:40:30Z",
+      "id": "50882796",
+      "title": "AI Comes for Quantum Field Theory, Partial Solving Yang-Mills Millennium Problem",
+      "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
+      "summary": "A pair of dramatic breakthroughs have revived a dormant area of mathematical physics. Now the researchers scrambling to keep up are reinventing the way they work as they go.",
+      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
+      "publishedAt": "2026-12-13T23:22:05Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
       "score": 15,
-      "author": "manveerc",
+      "author": "rbanffy",
       "likes": 1,
       "views": 0,
       "retweets": 0,
-      "text": "OpenAI&#x27;s said Saturday its models had solved some longstanding math questions, including the extended Riemann Hypothesis and number-theory riddles.",
-      "author_name": "manveerc"
+      "text": "A pair of dramatic breakthroughs have revived a dormant area of mathematical physics. Now the researchers scrambling to keep up are reinventing the way they work as they go.",
+      "author_name": "rbanffy"
     },
     {
-      "id": "50871083",
-      "title": "AI #198: Introduction to Cryptography",
-      "url": "https://thezvi.substack.com/p/ai-198-introduction-to-cryptography",
-      "summary": "In case you are wondering why I’m posting every day, or why I’m looking to hire a chief of staff or executive assistant or potentially both, this was a summary of the big news stories from the first nine days, which was accurate for three hours before the",
+      "id": "50882772",
+      "title": "The Revenge of the Slow: Pace Layers and AI Progress",
+      "url": "https://www.dbreunig.com/2026/12/10/the-revenge-of-the-slow-pace-layers-ai-progress.html",
+      "summary": "Money can speed up some layers of the AI stack, but that creates friction with the layers it can’t move. The slowest layer you depend on sets your pace.",
       "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-12-12T23:38:44Z",
+      "publishedAt": "2026-12-13T23:19:30Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
-      "score": 32,
-      "author": "paulpauper",
+      "score": 15,
+      "author": "ibobev",
       "likes": 1,
       "views": 0,
       "retweets": 0,
-      "text": "In case you are wondering why I’m posting every day, or why I’m looking to hire a chief of staff or executive assistant or potentially both, this was a summary of the big news stories from the first nine days, which was accurate for three hours before the",
-      "author_name": "paulpauper"
+      "text": "Money can speed up some layers of the AI stack, but that creates friction with the layers it can’t move. The slowest layer you depend on sets your pace.",
+      "author_name": "ibobev"
     },
     {
-      "id": "50870965",
-      "title": "How small can the LLM be to triage Kubernetes incidents?",
-      "url": "https://opsllama.ai/news/local-models-down-to-8gb-gpus-and-grafana-o11y-1-flash/",
-      "summary": "We ran the opsllama benchmark on Qwen 3.5 and Gemma 4 models down to 2B parameters at a context that fits an 8 GB GPU, and on Grafana&#x27;s new SRE model. qwen3.5:4b found the cause in 14 of 15 core runs, one fewer than the 27B default, and fits on an 8 GB GPU with a 32768-token context.",
+      "id": "50882548",
+      "title": "Ex-OpenAI and Anthropic insiders turn to lawmakers to rein in former employers",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
       "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-12T23:22:39Z",
+      "publishedAt": "2026-12-13T22:54:59Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
-      "score": 19,
-      "author": "thiagogonzagade",
+      "score": 30,
+      "author": "Betelbuddy",
       "likes": 1,
       "views": 0,
       "retweets": 0,
-      "text": "We ran the opsllama benchmark on Qwen 3.5 and Gemma 4 models down to 2B parameters at a context that fits an 8 GB GPU, and on Grafana&#x27;s new SRE model. qwen3.5:4b found the cause in 14 of 15 core runs, one fewer than the 27B default, and fits on an 8 GB GPU with a 32768-token context.",
-      "author_name": "thiagogonzagade"
+      "text": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "author_name": "Betelbuddy"
     },
     {
-      "id": "50870210",
-      "title": "The mass delusion of RSI: Betting AI progress on hill climbing to local optima",
-      "url": "https://twitter.com/kjaved_/status/2131425163702874339",
-      "summary": "We are going through a period of mass delusion and some mass hysteria about AI progress; a naive view has taken hold of a sizeable portion of AI researchers because it sounds convincing, or because there are strong economic incentives to promote this view. This view can be articulated in differen…",
+      "id": "50882542",
+      "title": "Google engineer resigns over 'reckless pace of AI development'",
+      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm&#039;s break with its stance on building AI weapons and its &quot;reckless pace of AI development.&quot;",
       "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-12-12T22:03:58Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 34,
-      "author": "thoughtpeddler",
-      "likes": 17,
-      "views": 3,
-      "retweets": 0,
-      "text": "We are going through a period of mass delusion and some mass hysteria about AI progress; a naive view has taken hold of a sizeable portion of AI researchers because it sounds convincing, or because there are strong economic incentives to promote this view. This view can be articulated in differen…",
-      "author_name": "thoughtpeddler"
-    },
-    {
-      "id": "50869537",
-      "title": "AI's newly minted millionaires want $20M starter homes close to the office",
-      "url": "https://nypost.com/2026/12/11/real-estate/ais-newest-millionaires-hunting-for-20m-starter-pads/",
-      "summary": "Flush from Anthropic’s record IPO, a young crop of tech talent is house hunting across Manhattan as AI firms gobble up office space.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-12T20:59:10Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 18,
-      "author": "lisper",
-      "likes": 2,
-      "views": 0,
-      "retweets": 0,
-      "text": "Flush from Anthropic’s record IPO, a young crop of tech talent is house hunting across Manhattan as AI firms gobble up office space.",
-      "author_name": "lisper"
-    },
-    {
-      "id": "50869044",
-      "title": "OpenPing – self-hosted Slack alternative, SSO/SIEM/compliance included free",
-      "url": "https://github.com/abdullaabdullazade/openping",
-      "summary": "Self-hosted Slack alternative that refuses to paywall SSO, LDAP sync, compliance export, SIEM logging, antivirus and huddles. 100% open source, AGPL-3.0. - abdullaabdullazade/openping",
-      "interpretation": "这类内容通常反映金融基础设施、监管边界或客户风险控制正在被重新定义，意味着行业真正的竞争将落在合规与规模效率上。",
-      "publishedAt": "2026-12-12T20:07:46Z",
+      "publishedAt": "2026-12-13T22:54:11Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
       "score": 31,
-      "author": "abdullaxows",
+      "author": "Betelbuddy",
+      "likes": 2,
+      "views": 1,
+      "retweets": 0,
+      "text": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm&#039;s break with its stance on building AI weapons and its &quot;reckless pace of AI development.&quot;",
+      "author_name": "Betelbuddy"
+    },
+    {
+      "id": "50882468",
+      "title": "Neuralese: Why Microsoft is worried about how AI agents communicate",
+      "url": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html",
+      "summary": "Microsoft&#x27;s recent warning about mounting AI risks included use of a term that describes AI invention of language beyond human comprehension: neuralese.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-13T22:48:27Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 17,
+      "author": "1659447091",
+      "likes": 1,
+      "views": 1,
+      "retweets": 0,
+      "text": "Microsoft&#x27;s recent warning about mounting AI risks included use of a term that describes AI invention of language beyond human comprehension: neuralese.",
+      "author_name": "1659447091"
+    },
+    {
+      "id": "50882458",
+      "title": "Linux 7.4-rc7 released; Torvalds says to ignore LLM noise",
+      "url": "https://www.phoronix.com/news/Linux-7.4-rc7-Released",
+      "summary": "Linux 7.4-rc7 is out today as the latest kernel test release ahead of the stable Linux 7.4 kernel hopefully releasing next Sunday, 20 December.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-13T22:47:21Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 16,
+      "author": "odig",
+      "likes": 1,
+      "views": 0,
+      "retweets": 0,
+      "text": "Linux 7.4-rc7 is out today as the latest kernel test release ahead of the stable Linux 7.4 kernel hopefully releasing next Sunday, 20 December.",
+      "author_name": "odig"
+    },
+    {
+      "id": "50882391",
+      "title": "OSAI Defense: AI Shouldn't Belong to Just a Few",
+      "url": "https://osaidefense.org/",
+      "summary": "OSAI Defense defends open-weight AI, open-source software, fair competition and every American’s ability to build with and benefit from artificial intelligence.",
+      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
+      "publishedAt": "2026-12-13T22:42:00Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 16,
+      "author": "bilsbie",
+      "likes": 2,
+      "views": 0,
+      "retweets": 0,
+      "text": "OSAI Defense defends open-weight AI, open-source software, fair competition and every American’s ability to build with and benefit from artificial intelligence.",
+      "author_name": "bilsbie"
+    },
+    {
+      "id": "50881710",
+      "title": "Anthropic, OpenAI employees want to build 10-20M family compounds",
+      "url": "https://finance.yahoo.com/real-estate/articles/anthropic-openai-employees-want-build-200133744.html",
+      "summary": "Privacy tops the wish lists of AI company founders and early employees who have achieved generational wealth from the AI boom.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-13T21:41:20Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 18,
+      "author": "mgh2",
+      "likes": 4,
+      "views": 1,
+      "retweets": 0,
+      "text": "Privacy tops the wish lists of AI company founders and early employees who have achieved generational wealth from the AI boom.",
+      "author_name": "mgh2"
+    },
+    {
+      "id": "50881344",
+      "title": "F1 Embraces GPUs and Machine Learning in 2028 Under New 125 KW CFD Limit",
+      "url": "https://www.tomshardware.com/tech-industry/f1-racing-ends-its-cpu-only-era-with-the-introduction-of-gpus-and-machine-learning-in-2028-new-125-kw-tdp-limit-for-cfd-makes-cpu-gpu-optimization-a-new-competition",
+      "summary": "FIA is revamping its F1 rules for aerodynamics simulations to allow teams to use GPUs and add regulations for machine-learning simulation techniques.",
+      "interpretation": "这类内容通常反映金融基础设施、监管边界或客户风险控制正在被重新定义，意味着行业真正的竞争将落在合规与规模效率上。",
+      "publishedAt": "2026-12-13T21:12:28Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 16,
+      "author": "gnabgib",
+      "likes": 3,
+      "views": 1,
+      "retweets": 0,
+      "text": "FIA is revamping its F1 rules for aerodynamics simulations to allow teams to use GPUs and add regulations for machine-learning simulation techniques.",
+      "author_name": "gnabgib"
+    },
+    {
+      "id": "50880522",
+      "title": "'Almost all important scientific discoveries to involve AI':Anthropic co-founder",
+      "url": "https://www.nature.com/articles/d41586-026-04061-4",
+      "summary": "Anthropic’s chief scientist Jared Kaplan talks about the company’s focus on biomedical research — and how the firm never planned to ‘solve’ mathematics.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-13T20:08:13Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 18,
+      "author": "bookofjoe",
+      "likes": 4,
+      "views": 1,
+      "retweets": 0,
+      "text": "Anthropic’s chief scientist Jared Kaplan talks about the company’s focus on biomedical research — and how the firm never planned to ‘solve’ mathematics.",
+      "author_name": "bookofjoe"
+    },
+    {
+      "id": "50879674",
+      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+      "url": "https://www.air.security/blog-posts/ai-hulud",
+      "summary": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading Through 385 Repositories, Poisoning Configuration Files Agents Load",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-13T18:47:49Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 103,
+      "author": "Anon84",
+      "likes": 89,
+      "views": 51,
+      "retweets": 0,
+      "text": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading Through 385 Repositories, Poisoning Configuration Files Agents Load",
+      "author_name": "Anon84"
+    },
+    {
+      "id": "50879445",
+      "title": "Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029",
+      "url": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/",
+      "summary": "Anthropic economists and a Stanford professor used an economic model to study the recent acceleration in AI progress. Without targeted measures to slow things down, they found, AI models could far surpass human experts as early as the end of 2028. Even freezing computing power would do little to stop AI development onc…",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-13T18:24:28Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 22,
+      "author": "geox",
+      "likes": 6,
+      "views": 7,
+      "retweets": 0,
+      "text": "Anthropic economists and a Stanford professor used an economic model to study the recent acceleration in AI progress. Without targeted measures to slow things down, they found, AI models could far surpass human experts as early as the end of 2028. Even freezing computing power would do little to stop AI development onc…",
+      "author_name": "geox"
+    },
+    {
+      "id": "50879242",
+      "title": "Fred Hutch researcher accuses GPT-6.3 of passing off synthetic data as real",
+      "url": "https://runtimewire.com/article/fred-hutch-researcher-accuses-openai-s-gpt-6-3-astra-of-passing-off-synthetic",
+      "summary": "A day after OpenAI launched GPT-6.3 Astra with 24-hour persistent mode, Fred Hutch immunologist Aaron Ring accused it of burning rented GPU hours to pass off synthetic data as real.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-13T18:02:26Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 21,
+      "author": "ceejayoz",
+      "likes": 5,
+      "views": 0,
+      "retweets": 0,
+      "text": "A day after OpenAI launched GPT-6.3 Astra with 24-hour persistent mode, Fred Hutch immunologist Aaron Ring accused it of burning rented GPU hours to pass off synthetic data as real.",
+      "author_name": "ceejayoz"
+    },
+    {
+      "id": "50877941",
+      "title": "Sketchy things in the AI training data industry in brokers/sellers",
+      "url": "https://twitter.com/DeepInsightLabs/status/2131698142177542361",
+      "summary": "Sketchy things I&#x27;ve seen in the data industry in just the last 6 weeks from the brokers/sellers 1) Vendors re-selling datasets from other vendors (and also exclusive ones) 2) Passing off synthetic data or a mix of synthetic + real world data as FULL real world data 3) Faking provenance and prov…",
+      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
+      "publishedAt": "2026-12-13T16:02:37Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 19,
+      "author": "nlpnerd",
+      "likes": 2,
+      "views": 0,
+      "retweets": 0,
+      "text": "Sketchy things I&#x27;ve seen in the data industry in just the last 6 weeks from the brokers/sellers 1) Vendors re-selling datasets from other vendors (and also exclusive ones) 2) Passing off synthetic data or a mix of synthetic + real world data as FULL real world data 3) Faking provenance and prov…",
+      "author_name": "nlpnerd"
+    },
+    {
+      "id": "50876188",
+      "title": "Amazon is using AI to rewrite software from Java to Rust as memory chip shortage",
+      "url": "https://twitter.com/theinformation/status/2131871749402755167",
+      "summary": "Amazon is using AI to rewrite software from Java to Rust as a memory chip shortage forces it to make better use of existing hardware. AWS executive Dave Treadwell told The Information that most Amazon services could be rewritten over the next year or two. Read more details: https://t.co/5Mo7XIovD8",
+      "interpretation": "这类事件往往暴露真实瓶颈：算力、数据中心和安全性才是大规模落地的关键变量，而不只是模型名称本身。",
+      "publishedAt": "2026-12-13T13:30:59Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 24,
+      "author": "cwaffles",
+      "likes": 5,
+      "views": 2,
+      "retweets": 0,
+      "text": "Amazon is using AI to rewrite software from Java to Rust as a memory chip shortage forces it to make better use of existing hardware. AWS executive Dave Treadwell told The Information that most Amazon services could be rewritten over the next year or two. Read more details: https://t.co/5Mo7XIovD8",
+      "author_name": "cwaffles"
+    },
+    {
+      "id": "50875976",
+      "title": "Anthropic's Claude Flags Synagogue Massacre Threat, Leading to Texas Arrest",
+      "url": "https://epyhia.com/anthropic-s-claude-flags-synagogue-massacre-threat-leading-to-texas",
+      "summary": "San Antonio police arrested Anthony Daniel Salinas, 25, on Thursday after Anthropic&#x27;s AI chatbot Claude flagged messages in which he allegedly threatened to carry out a mass shooting at a synagogue.…",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-13T13:08:22Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 17,
+      "author": "arbuge",
       "likes": 3,
       "views": 0,
       "retweets": 0,
-      "text": "Self-hosted Slack alternative that refuses to paywall SSO, LDAP sync, compliance export, SIEM logging, antivirus and huddles. 100% open source, AGPL-3.0. - abdullaabdullazade/openping",
-      "author_name": "abdullaxows"
+      "text": "San Antonio police arrested Anthony Daniel Salinas, 25, on Thursday after Anthropic&#x27;s AI chatbot Claude flagged messages in which he allegedly threatened to carry out a mass shooting at a synagogue.…",
+      "author_name": "arbuge"
+    },
+    {
+      "id": "50875538",
+      "title": "How OpenAI beat me to prove pi + e is irrational",
+      "url": "https://kuber.studio/blog/AI/pi-plus-e",
+      "summary": "I spent roughly 40½ model-hours trying to prove π + e is irrational. Then OpenAI published a proof of Schanuel’s conjecture, so I went back through the chats.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-13T12:14:58Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 17,
+      "author": "kuberwastaken",
+      "likes": 3,
+      "views": 0,
+      "retweets": 0,
+      "text": "I spent roughly 40½ model-hours trying to prove π + e is irrational. Then OpenAI published a proof of Schanuel’s conjecture, so I went back through the chats.",
+      "author_name": "kuberwastaken"
+    },
+    {
+      "id": "50873379",
+      "title": "Anthropic Wants to Own the Corporate AI Casino",
+      "url": "https://www.tradingview.com/chart/ANT/UoUK1bQb-ANT-Anthropic-Is-Playing-Chess-While-Wall-Street-Plays-Checker/",
+      "summary": "Anthropic is making serious moves in the AI arms race, and Wall Street is starting to realize this isn&#39;t just another tech company riding the hype train. We&#39;re talking about a potential heavyweight in the next generation of enterprise software. Revenue is exploding, Claude is gaining traction, and partnerships…",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-13T06:37:02Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 21,
+      "author": "moonypto",
+      "likes": 5,
+      "views": 0,
+      "retweets": 0,
+      "text": "Anthropic is making serious moves in the AI arms race, and Wall Street is starting to realize this isn&#39;t just another tech company riding the hype train. We&#39;re talking about a potential heavyweight in the next generation of enterprise software. Revenue is exploding, Claude is gaining traction, and partnerships…",
+      "author_name": "moonypto"
+    },
+    {
+      "id": "50872368",
+      "title": "An AI Firm Found Chinese Code in 22 Security-Vetted US Military SW Packages",
+      "url": "https://www.ibtimes.com/air-force-restricts-platform-one-over-code-dependencies-3810786",
+      "summary": "American Intelligence, an artificial intelligence company specializing in national security, identified software dependencies linked to Alibaba, Huawei, Tencent and Baidu within Platform One.",
+      "interpretation": "这类事件往往暴露真实瓶颈：算力、数据中心和安全性才是大规模落地的关键变量，而不只是模型名称本身。",
+      "publishedAt": "2026-12-13T02:51:49Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 26,
+      "author": "firesteelrain",
+      "likes": 10,
+      "views": 2,
+      "retweets": 0,
+      "text": "American Intelligence, an artificial intelligence company specializing in national security, identified software dependencies linked to Alibaba, Huawei, Tencent and Baidu within Platform One.",
+      "author_name": "firesteelrain"
     },
     {
       "id": "50868301",
@@ -155,253 +395,13 @@
         "AI",
         "科技"
       ],
-      "score": 32,
+      "score": 45,
       "author": "thevilish",
-      "likes": 14,
-      "views": 1,
+      "likes": 27,
+      "views": 5,
       "retweets": 0,
       "text": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks.",
       "author_name": "thevilish"
-    },
-    {
-      "id": "50868285",
-      "title": "Exploration of LLMs, EEG and behavioral data to support attention and sleep",
-      "url": "https://arxiv.org/abs/2408.07822",
-      "summary": "Abstract page for arXiv paper 2408.07822: Exploration of LLMs, EEG, and behavioral data to measure and support attention and sleep",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-12T18:50:54Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 16,
-      "author": "wslh",
-      "likes": 2,
-      "views": 0,
-      "retweets": 0,
-      "text": "Abstract page for arXiv paper 2408.07822: Exploration of LLMs, EEG, and behavioral data to measure and support attention and sleep",
-      "author_name": "wslh"
-    },
-    {
-      "id": "50867991",
-      "title": "Lumen, a small, no-GC, memory-safe systems programming language",
-      "url": "https://github.com/nomad-software/lumen",
-      "summary": "Lumen is a self-hosted, data-race-free systems language engineered for raw performance and zero undefined behavior in safe code. - nomad-software/lumen",
-      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-12-12T18:23:02Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 28,
-      "author": "kalekold",
-      "likes": 2,
-      "views": 0,
-      "retweets": 0,
-      "text": "Lumen is a self-hosted, data-race-free systems language engineered for raw performance and zero undefined behavior in safe code. - nomad-software/lumen",
-      "author_name": "kalekold"
-    },
-    {
-      "id": "50867913",
-      "title": "Employers in California Required to Announce AI-Based Layoffs Starting Jan. 1",
-      "url": "https://gizmodo.com/employers-in-california-required-to-announce-ai-based-layoffs-starting-jan-1-2000852008",
-      "summary": "Companies will soon be required to announce when layoffs are a result of artificial intelligence due to a law signed by outgoing Governor Gavin Newsom in September.",
-      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-12-12T18:14:42Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 17,
-      "author": "aghuang",
-      "likes": 3,
-      "views": 0,
-      "retweets": 0,
-      "text": "Companies will soon be required to announce when layoffs are a result of artificial intelligence due to a law signed by outgoing Governor Gavin Newsom in September.",
-      "author_name": "aghuang"
-    },
-    {
-      "id": "50866944",
-      "title": "Move Fast with Stable Infra: Fintech Engineering in the Age of AI",
-      "url": "https://www.tianjerry.com/blog/move-fast-with-stable-infra-fintech-engineering-ai",
-      "summary": "AI made moving fast a given. In fintech, the edge is stability, security, and data correctness: engineering values built on experience and taste, not speed alone.",
-      "interpretation": "这类内容通常反映金融基础设施、监管边界或客户风险控制正在被重新定义，意味着行业真正的竞争将落在合规与规模效率上。",
-      "publishedAt": "2026-12-12T16:34:54Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 17,
-      "author": "t7y",
-      "likes": 1,
-      "views": 0,
-      "retweets": 0,
-      "text": "AI made moving fast a given. In fintech, the edge is stability, security, and data correctness: engineering values built on experience and taste, not speed alone.",
-      "author_name": "t7y"
-    },
-    {
-      "id": "50866918",
-      "title": "Watch AI Agent Risk Unfold in Real Time",
-      "url": "https://eve.security/blog/watch-ai-agent-risk-unfold-in-real-time",
-      "summary": "A Real-Life Example of Autonomous Drift and Runtime Interrogation When an autonomous AI agent operates in an enterprise environment, the greatest security risk is rarely an external adversary attacking the perimeter. The primary risk is autonomous operational drift: an authorized, well-intentioned agent, attempting to…",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-12T16:31:46Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 19,
-      "author": "mooreds",
-      "likes": 1,
-      "views": 0,
-      "retweets": 0,
-      "text": "A Real-Life Example of Autonomous Drift and Runtime Interrogation When an autonomous AI agent operates in an enterprise environment, the greatest security risk is rarely an external adversary attacking the perimeter. The primary risk is autonomous operational drift: an authorized, well-intentioned agent, attempting to…",
-      "author_name": "mooreds"
-    },
-    {
-      "id": "50866369",
-      "title": "Dario Amodei: I don't think we should train Claude to take away people's agency",
-      "url": "https://www.cbsnews.com/news/anthropics-dario-amodei-claude-60-minutes-preview/",
-      "summary": "Anthropic CEO Dario Amodei spoke about the responsibility of tech giants to slow or stop AI before a model becomes too dangerous, and how much power society should eventually hand over to AI.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-12T15:30:34Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 17,
-      "author": "alex_young",
-      "likes": 3,
-      "views": 1,
-      "retweets": 0,
-      "text": "Anthropic CEO Dario Amodei spoke about the responsibility of tech giants to slow or stop AI before a model becomes too dangerous, and how much power society should eventually hand over to AI.",
-      "author_name": "alex_young"
-    },
-    {
-      "id": "50865808",
-      "title": "Recursive Self-Improvement and the Pace of AI Progress [pdf]",
-      "url": "https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf",
-      "summary": "%PDF-1.5 %���� 28 0 obj > stream xڵYKs��\u0011��W�\u0016 %\"�\u0019 \u001e���؎w�UkKU{�}\u0000A�D�\u0007�\u0000�տ�~ \bRҦ�u\u000e\u0012��W����F����{{\u0015]>C�ĩ���� �\u001f\u0003��U9\u001d��[`�*Xi���\u0000�U�v�.P��\u001e�A����|��V�\u0018|��ɳa�)o��0�sޯ�6�Ÿ��~ L�\u0017�����y�F�\u001fm�;\u0012+À[/��@�8\u0005Q@�$J3\u0016� \u0015�~}�ە�e�� ��eS�\u0007�š\u0011���L;W�J�i���[�#����{�/ Ǟ�:ԥh\u0018��\u001b�z�F��k�(d&���n�h\u0007�8�{��b�V\u001a��B}ea���� 5^V��-P��i%9!8�s…",
-      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-12-12T14:24:21Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 33,
-      "author": "monort",
-      "likes": 2,
-      "views": 0,
-      "retweets": 0,
-      "text": "%PDF-1.5 %���� 28 0 obj > stream xڵYKs��\u0011��W�\u0016 %\"�\u0019 \u001e���؎w�UkKU{�}\u0000A�D�\u0007�\u0000�տ�~ \bRҦ�u\u000e\u0012��W����F����{{\u0015]>C�ĩ���� �\u001f\u0003��U9\u001d��[`�*Xi���\u0000�U�v�.P��\u001e�A����|��V�\u0018|��ɳa�)o��0�sޯ�6�Ÿ��~ L�\u0017�����y�F�\u001fm�;\u0012+À[/��@�8\u0005Q@�$J3\u0016� \u0015�~}�ە�e�� ��eS�\u0007�š\u0011���L;W�J�i���[�#����{�/ Ǟ�:ԥh\u0018��\u001b�z�F��k�(d&���n�h\u0007�8�{��b�V\u001a��B}ea���� 5^V��-P��i%9!8�s…",
-      "author_name": "monort"
-    },
-    {
-      "id": "50865768",
-      "title": "Anthropic's Kaplan: almost all important scientific discoveries will involve AI",
-      "url": "https://www.nature.com/articles/d41586-026-04061-4",
-      "summary": "Anthropic’s chief scientist Jared Kaplan talks about the company’s focus on biomedical research — and how the firm never planned to ‘solve’ mathematics.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-12T14:20:16Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 17,
-      "author": "emrekayalar",
-      "likes": 3,
-      "views": 3,
-      "retweets": 0,
-      "text": "Anthropic’s chief scientist Jared Kaplan talks about the company’s focus on biomedical research — and how the firm never planned to ‘solve’ mathematics.",
-      "author_name": "emrekayalar"
-    },
-    {
-      "id": "50865516",
-      "title": "AI Security Risks Have Created a 'Closing Window of Peril'",
-      "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
-      "summary": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
-      "interpretation": "这类内容通常反映金融基础设施、监管边界或客户风险控制正在被重新定义，意味着行业真正的竞争将落在合规与规模效率上。",
-      "publishedAt": "2026-12-12T13:47:48Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 32,
-      "author": "rbanffy",
-      "likes": 1,
-      "views": 0,
-      "retweets": 0,
-      "text": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
-      "author_name": "rbanffy"
-    },
-    {
-      "id": "50865259",
-      "title": "AI leaders say they want transparency – compute is a metric to start with",
-      "url": "https://ourworldindata.org/ai-leaders-say-they-want-transparency-heres-one-metric-they-could-start-with",
-      "summary": "Understanding what drives AI progress requires data on the computing power going into new models. AI companies already track these numbers — they should have to publish them.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-12T13:02:10Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 16,
-      "author": "alphabetatango",
-      "likes": 2,
-      "views": 0,
-      "retweets": 0,
-      "text": "Understanding what drives AI progress requires data on the computing power going into new models. AI companies already track these numbers — they should have to publish them.",
-      "author_name": "alphabetatango"
-    },
-    {
-      "id": "50863130",
-      "title": "The political economy of multi-agent governance",
-      "url": "https://www.anthropic.com/research/multi-agent-governance",
-      "summary": "Groups of AI agents can fail together even when each one acts sensibly. We look at five classic failures of collective action, four of them observed in our own systems, and test potential mitigations drawn from the history of “multi-human systems.”",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-12T06:25:56Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 34,
-      "author": "jazzdev",
-      "likes": 3,
-      "views": 0,
-      "retweets": 0,
-      "text": "Groups of AI agents can fail together even when each one acts sensibly. We look at five classic failures of collective action, four of them observed in our own systems, and test potential mitigations drawn from the history of “multi-human systems.”",
-      "author_name": "jazzdev"
-    },
-    {
-      "id": "50863113",
-      "title": "Understanding the Acceleration in AI Capabilities",
-      "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
-      "summary": "Under what circumstances should we expect the acceleration in AI progress to continue, and where might it take the world if it does?",
-      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-12-12T06:22:08Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 32,
-      "author": "pmg101",
-      "likes": 3,
-      "views": 0,
-      "retweets": 0,
-      "text": "Under what circumstances should we expect the acceleration in AI progress to continue, and where might it take the world if it does?",
-      "author_name": "pmg101"
     }
   ]
 }
