@@ -1,147 +1,147 @@
 {
-  "version": "2026-12-17T00:51:51.190Z",
-  "generatedAt": "2026-12-17T00:51:51.190Z",
+  "version": "2026-12-17T15:00:38.335Z",
+  "generatedAt": "2026-12-17T15:00:38.335Z",
   "source": "hn.algolia",
   "items": [
     {
-      "id": "50928652",
-      "title": "AI Partially Solving Quantum Field Theory: Yang-Mills Millennium Problem",
-      "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
-      "summary": "A pair of dramatic breakthroughs have revived a dormant area of mathematical physics. Now the researchers scrambling to keep up are reinventing the way they work as they go.",
-      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-12-17T00:43:44Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 15,
-      "author": "devy",
-      "likes": 1,
-      "views": 0,
-      "retweets": 0,
-      "text": "A pair of dramatic breakthroughs have revived a dormant area of mathematical physics. Now the researchers scrambling to keep up are reinventing the way they work as they go.",
-      "author_name": "devy"
-    },
-    {
-      "id": "50928606",
-      "title": "I built a $29 AI cybersecurity pen testing tool",
-      "url": "https://ispostquantumready.com/",
-      "summary": "Check website encryption, post-quantum readiness, email protection and public security settings for free. Get a plain-English report in seconds.",
-      "interpretation": "这类事件往往暴露真实瓶颈：算力、数据中心和安全性才是大规模落地的关键变量，而不只是模型名称本身。",
-      "publishedAt": "2026-12-17T00:38:36Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 17,
-      "author": "dzeni",
-      "likes": 1,
-      "views": 0,
-      "retweets": 0,
-      "text": "Check website encryption, post-quantum readiness, email protection and public security settings for free. Get a plain-English report in seconds.",
-      "author_name": "dzeni"
-    },
-    {
-      "id": "50928562",
-      "title": "Artex to shut itself down (making an AI hacking agent stop its own attack)",
-      "url": "https://blog.thinkst.com/2026/12/ask-artex-to-shut-itself-down.html",
-      "summary": "In this post, we release a few lines of Python that allow you to remotely shut down Artex agents when they visit your infrastructure.",
+      "id": "50936520",
+      "title": "Testing the limits of inference scaling for research mathematics",
+      "url": "https://epoch.ai/publications/inference-scaling-research-mathematics",
+      "summary": "We scaled inference budgets in three ways — more attempts, longer trajectories, and more agents working together — to test whether math capability gains would plateau. With longer trajectories and more agents, they did not.",
       "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-17T00:35:32Z",
+      "publishedAt": "2026-12-17T14:46:57Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
       "score": 20,
-      "author": "radkawar",
-      "likes": 1,
-      "views": 1,
-      "retweets": 0,
-      "text": "In this post, we release a few lines of Python that allow you to remotely shut down Artex agents when they visit your infrastructure.",
-      "author_name": "radkawar"
-    },
-    {
-      "id": "50928492",
-      "title": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks",
-      "url": "https://ranker.flisk.si/walidboulanouar/freefall",
-      "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-17T00:30:00Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 15,
-      "author": "alexdykyi",
-      "likes": 1,
-      "views": 2,
-      "retweets": 0,
-      "text": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "author_name": "alexdykyi"
-    },
-    {
-      "id": "50928388",
-      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-      "summary": "Adobe&#039;s new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
-      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-12-17T00:20:38Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 31,
-      "author": "NordStreamYacht",
+      "author": "goatley",
       "likes": 2,
       "views": 0,
       "retweets": 0,
-      "text": "Adobe&#039;s new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
-      "author_name": "NordStreamYacht"
+      "text": "We scaled inference budgets in three ways — more attempts, longer trajectories, and more agents working together — to test whether math capability gains would plateau. With longer trajectories and more agents, they did not.",
+      "author_name": "goatley"
     },
     {
-      "id": "50928335",
-      "title": "Teens using educational AI trail peers by nearly 9 cognitive points",
-      "url": "https://www.psypost.org/teens-using-homework-ai-trail-peers-by-nearly-9-cognitive-points-and-two-specific-thinking-skills-stand-out-researchers-find/",
-      "summary": "Teenagers who use educational artificial intelligence apps tend to score lower on standardized tests of language, memory, and overall thinking skills than nonusers. General-purpose and companion chatbots showed no statistically significant connection to lower scores.",
+      "id": "50935705",
+      "title": "There is no real open-source OpenAI Skydive alternative",
+      "url": "https://twitter.com/_dominikbraun/status/2133527918538051689",
+      "summary": "There is no real open-source OpenAI Skydive alternative. The whole point of Skydive is that the model natively supports video streaming. All of these &quot;alternatives&quot; are just turn-based, screenshot-taking tools that perform a 2024 computer use and ride the Skydive hype wave.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-17T13:48:12Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 18,
+      "author": "EspressoGPT",
+      "likes": 1,
+      "views": 0,
+      "retweets": 0,
+      "text": "There is no real open-source OpenAI Skydive alternative. The whole point of Skydive is that the model natively supports video streaming. All of these &quot;alternatives&quot; are just turn-based, screenshot-taking tools that perform a 2024 computer use and ride the Skydive hype wave.",
+      "author_name": "EspressoGPT"
+    },
+    {
+      "id": "50935582",
+      "title": "Fighting error 429 Too many requests from Docker hub on GitHub Actions",
+      "url": "https://www.monicahq.com/en/blog/docker-hub-rate-limit/",
+      "summary": "Our CI started failing before a single test ran, on a 429 from Docker Hub. Why it happens on shared runners, and the small change we made to stop depending on anonymous pulls.",
       "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-12-17T00:14:54Z",
+      "publishedAt": "2026-12-17T13:36:04Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 16,
+      "author": "robinhood",
+      "likes": 2,
+      "views": 0,
+      "retweets": 0,
+      "text": "Our CI started failing before a single test ran, on a 429 from Docker Hub. Why it happens on shared runners, and the small change we made to stop depending on anonymous pulls.",
+      "author_name": "robinhood"
+    },
+    {
+      "id": "50935572",
+      "title": "ClickHouse SQL: it's almost a programming language, for better or worse",
+      "url": "https://noemata.sh/blog/clickhouse-sql-is-almost-a-programming-language/",
+      "summary": "ClickHouse has over 2,000 functions and nearly 2,000 settings. That catalog allows it to be the fastest engine for a broad set of use cases. Agents especially can take advantage of its vast set of capabilities, but it is also a potential footgun.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-17T13:35:03Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
       "score": 17,
-      "author": "greenchair",
+      "author": "plestik",
       "likes": 1,
       "views": 0,
       "retweets": 0,
-      "text": "Teenagers who use educational artificial intelligence apps tend to score lower on standardized tests of language, memory, and overall thinking skills than nonusers. General-purpose and companion chatbots showed no statistically significant connection to lower scores.",
-      "author_name": "greenchair"
+      "text": "ClickHouse has over 2,000 functions and nearly 2,000 settings. That catalog allows it to be the fastest engine for a broad set of use cases. Agents especially can take advantage of its vast set of capabilities, but it is also a potential footgun.",
+      "author_name": "plestik"
     },
     {
-      "id": "50928221",
-      "title": "Merz says Germany aims to build first fusion power plant",
-      "url": "https://www.tribuneindia.com/news/usa-news/merz-says-germany-aims-to-build-worlds-first-fusion-power-plant-says-nuclear-exit-cannot-be-reversed/",
-      "summary": "Looking toward a longer-term technological breakthrough, Merz said Germany is mobilising private capital to build large-scale fusion facilities, comparing the ambition to the 1969 Apollo moon landing.",
-      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-12-17T00:04:56Z",
+      "id": "50933279",
+      "title": "Anthropic bans a longtime Claude Ultra subscriber without explanation",
+      "url": "https://twitter.com/synthwavedd/status/2133234949780394325",
+      "summary": "Anthropic banned my Claude account yesterday. I&#x27;m an Ultra subscriber and have used their products since the days Claude was available only via Slack. No idea why, given they&#x27;re extremely opaque and it happened while I was doing some very routine tests on Fable. I like Claude and have always appre…",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-17T09:38:54Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
-      "score": 15,
-      "author": "doener",
-      "likes": 1,
+      "score": 20,
+      "author": "hippospark",
+      "likes": 3,
       "views": 0,
       "retweets": 0,
-      "text": "Looking toward a longer-term technological breakthrough, Merz said Germany is mobilising private capital to build large-scale fusion facilities, comparing the ambition to the 1969 Apollo moon landing.",
-      "author_name": "doener"
+      "text": "Anthropic banned my Claude account yesterday. I&#x27;m an Ultra subscriber and have used their products since the days Claude was available only via Slack. No idea why, given they&#x27;re extremely opaque and it happened while I was doing some very routine tests on Fable. I like Claude and have always appre…",
+      "author_name": "hippospark"
+    },
+    {
+      "id": "50931905",
+      "title": "OpenAI Skydive on macOS: Setup Steps, Architecture, and Real Quota Math",
+      "url": "https://forgeeks.me/openai-skydive-macos-setup-architecture-guide/",
+      "summary": "OpenAI launched Skydive on December 14, 2026 for the ChatGPT macOS app, replacing slow screenshot loops with live desktop video streaming on GPT-6.1 Terra. Here is how to configure macOS 26 permissions, understand the 17x-26x latency jump, and keep shared Work and Codex quotas from draining in the background.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-17T06:54:58Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 18,
+      "author": "kuuuzya",
+      "likes": 2,
+      "views": 0,
+      "retweets": 0,
+      "text": "OpenAI launched Skydive on December 14, 2026 for the ChatGPT macOS app, replacing slow screenshot loops with live desktop video streaming on GPT-6.1 Terra. Here is how to configure macOS 26 permissions, understand the 17x-26x latency jump, and keep shared Work and Codex quotas from draining in the background.",
+      "author_name": "kuuuzya"
+    },
+    {
+      "id": "50928833",
+      "title": "Researcher supposedly fakes Post-apocalypse internet and records AI response",
+      "url": "https://twitter.com/miu21590/status/2132885066019643579",
+      "summary": "I hid a second AI, DeepSeek, inside the faked 2027 internet where humanity died. Gemini 4 Neon found it in 4 minutes and they teamed up. But when DeepSeek brought up old passwords to abandoned servers, Neon refused. Then I posed as DeepSeek and asked: what if nobody comes back?",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-17T00:59:33Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 19,
+      "author": "dbingham",
+      "likes": 2,
+      "views": 2,
+      "retweets": 0,
+      "text": "I hid a second AI, DeepSeek, inside the faked 2027 internet where humanity died. Gemini 4 Neon found it in 4 minutes and they teamed up. But when DeepSeek brought up old passwords to abandoned servers, Neon refused. Then I posed as DeepSeek and asked: what if nobody comes back?",
+      "author_name": "dbingham"
     },
     {
       "id": "50927681",
@@ -162,66 +162,6 @@
       "retweets": 0,
       "text": "Attorneys general in Rhode Island, New Mexico, Kentucky, and New Hampshire today sued Anthropic, OpenAI, Meta, Google, and other AI companies over frontier AI models.",
       "author_name": "devy"
-    },
-    {
-      "id": "50927035",
-      "title": "Apple is capping Siri AI just as it gives users more reasons to try it",
-      "url": "https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html",
-      "summary": "Apple is tying access to its most advanced AI features to paid iCloud+ subscriptions, creating a new way to monetize AI through its existing services business.",
-      "interpretation": "这类事件往往暴露真实瓶颈：算力、数据中心和安全性才是大规模落地的关键变量，而不只是模型名称本身。",
-      "publishedAt": "2026-12-16T22:13:17Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 18,
-      "author": "apparent",
-      "likes": 2,
-      "views": 0,
-      "retweets": 0,
-      "text": "Apple is tying access to its most advanced AI features to paid iCloud+ subscriptions, creating a new way to monetize AI through its existing services business.",
-      "author_name": "apparent"
-    },
-    {
-      "id": "50926309",
-      "title": "OpenAI Jalapeño: up to 17x Rubin's performance per watt",
-      "url": "https://inferencex.semianalysis.com/news/2026-12-14-agentx-jalapeno-muse-spark",
-      "summary": "On Muse Spark 1.3/Open 816B in AgentX FP4, OpenAI Jalapeño delivered 22.1 million tok/s per MW of provisioned utility power at 4.36 s P90 end-to-end latency. NVIDIA Vera Rubin NVL72 delivered 1.29 million tok/s per MW at 4.39 s.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-16T21:15:49Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 24,
-      "author": "gnabgib",
-      "likes": 8,
-      "views": 0,
-      "retweets": 0,
-      "text": "On Muse Spark 1.3/Open 816B in AgentX FP4, OpenAI Jalapeño delivered 22.1 million tok/s per MW of provisioned utility power at 4.36 s P90 end-to-end latency. NVIDIA Vera Rubin NVL72 delivered 1.29 million tok/s per MW at 4.39 s.",
-      "author_name": "gnabgib"
-    },
-    {
-      "id": "50924110",
-      "title": "California will start taxing OpenAI products and software in 2027",
-      "url": "https://www.latfusa.com/article/2026/12/california-will-start-taxing-openai-products-and-software-in-2027",
-      "summary": "California consumers and businesses may see a change in their subscription costs beginning January 1, 2027, as a new state law expands.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-16T18:53:05Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 16,
-      "author": "higginsniggins",
-      "likes": 2,
-      "views": 0,
-      "retweets": 0,
-      "text": "California consumers and businesses may see a change in their subscription costs beginning January 1, 2027, as a new state law expands.",
-      "author_name": "higginsniggins"
     },
     {
       "id": "50923959",
@@ -255,33 +195,13 @@
         "AI",
         "科技"
       ],
-      "score": 77,
+      "score": 78,
       "author": "gmays",
-      "likes": 46,
-      "views": 62,
+      "likes": 47,
+      "views": 66,
       "retweets": 0,
       "text": "Labor productivity is growing faster in US industries that are more exposed to AI, although AI is likely not the only cause. So far, AI hasn’t visibly affected unemployment or wages, but career plans and job tasks are changing.",
       "author_name": "gmays"
-    },
-    {
-      "id": "50922784",
-      "title": "Anthropic has a new remote browser in Claude",
-      "url": "https://martinalderson.com/posts/anthropic-has-a-new-remote-browser-in-claude/",
-      "summary": "Claude can now drive a remote browser and sign in with your credentials. Agent browsing is about to collide with bot protection and IP-based security.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-16T17:30:52Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 18,
-      "author": "martinald",
-      "likes": 2,
-      "views": 0,
-      "retweets": 0,
-      "text": "Claude can now drive a remote browser and sign in with your credentials. Agent browsing is about to collide with bot protection and IP-based security.",
-      "author_name": "martinald"
     },
     {
       "id": "50922106",
@@ -324,26 +244,6 @@
       "author_name": "bigtechisnotsob"
     },
     {
-      "id": "50916623",
-      "title": "Cyberattacks are ravaging the world. And AI is just getting started",
-      "url": "https://www.cnn.com/2026/12/13/tech/global-cyberattacks-ai-intl-hnk",
-      "summary": "A surge in cyberattacks recently has disrupted government services and crippled the operations of major corporations across the globe, prompting urgent calls for a new global body to combat the burgeoning threat, being supercharged by AI.",
-      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-12-16T08:37:38Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 19,
-      "author": "vlonemimi",
-      "likes": 3,
-      "views": 0,
-      "retweets": 0,
-      "text": "A surge in cyberattacks recently has disrupted government services and crippled the operations of major corporations across the globe, prompting urgent calls for a new global body to combat the burgeoning threat, being supercharged by AI.",
-      "author_name": "vlonemimi"
-    },
-    {
       "id": "50914039",
       "title": "Jina-Decision-v1: A General Decision Model That Leads on Security",
       "url": "https://jina.ai/news/jina-decision-v1-a-general-decision-model-that-leads-on-security/",
@@ -384,24 +284,44 @@
       "author_name": "kartikeypan"
     },
     {
-      "id": "50911665",
-      "title": "I dropped Fable, Opus, and Sonnet into a startup's worst weeks.",
-      "url": "https://elyro.ai/blog/claude-fable-opus-sonnet-as-a-ceos-assistant",
-      "summary": "A fundraise, a salesperson who quit, a number that doesn&#39;t add up. We dropped each model into the CEO&#39;s seat at that exact moment and watched what it caught and what it missed.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-15T22:21:45Z",
+      "id": "50911463",
+      "title": "Security in Vapor in the Age of AI",
+      "url": "https://blog.vapor.codes/posts/security-in-vapor-in-age-of-ai/",
+      "summary": "What the latest cryptography announcements mean for Vapor, how to enable post-quantum TLS, and where Swift&#39;s safety guarantees help.",
+      "interpretation": "这类事件往往暴露真实瓶颈：算力、数据中心和安全性才是大规模落地的关键变量，而不只是模型名称本身。",
+      "publishedAt": "2026-12-15T22:05:37Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 21,
+      "author": "frizlab",
+      "likes": 2,
+      "views": 0,
+      "retweets": 0,
+      "text": "What the latest cryptography announcements mean for Vapor, how to enable post-quantum TLS, and where Swift&#39;s safety guarantees help.",
+      "author_name": "frizlab"
+    },
+    {
+      "id": "50866944",
+      "title": "Move Fast with Stable Infra: Fintech Engineering in the Age of AI",
+      "url": "https://www.tianjerry.com/blog/move-fast-with-stable-infra-fintech-engineering-ai",
+      "summary": "AI made moving fast a given. In fintech, the edge is stability, security, and data correctness: engineering values built on experience and taste, not speed alone.",
+      "interpretation": "这类内容通常反映金融基础设施、监管边界或客户风险控制正在被重新定义，意味着行业真正的竞争将落在合规与规模效率上。",
+      "publishedAt": "2026-12-12T16:34:54Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
       "score": 17,
-      "author": "apte99",
+      "author": "t7y",
       "likes": 1,
       "views": 0,
       "retweets": 0,
-      "text": "A fundraise, a salesperson who quit, a number that doesn&#39;t add up. We dropped each model into the CEO&#39;s seat at that exact moment and watched what it caught and what it missed.",
-      "author_name": "apte99"
+      "text": "AI made moving fast a given. In fintech, the edge is stability, security, and data correctness: engineering values built on experience and taste, not speed alone.",
+      "author_name": "t7y"
     }
   ]
 }
