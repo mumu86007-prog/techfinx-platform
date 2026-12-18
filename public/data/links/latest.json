@@ -1,127 +1,247 @@
 {
-  "version": "2026-12-17T22:44:19.911Z",
-  "generatedAt": "2026-12-17T22:44:19.912Z",
+  "version": "2026-12-18T14:50:55.179Z",
+  "generatedAt": "2026-12-18T14:50:55.179Z",
   "source": "hn.algolia",
   "items": [
     {
-      "id": "50943652",
-      "title": "Possible unverbalized collusion in confession monitors",
-      "url": "https://openai.com/safety-alignment/misalignment-reports/possible-unverbalized-collusion-in-confession-monitors/",
-      "summary": "In experiments with prompted confession monitors, we found signs that models reviewing their own work might downplay misconduct to protect themselves. The evidence is preliminary.",
+      "id": "50952086",
+      "title": "OpenAI won't sell Skydive in Europe. Of course GitHub cloned it",
+      "url": "https://shovelssignals.beehiiv.com/p/openai-charges-100-month-for-skydive-and-won-t-sell-it-in-europe-of-course-github-cloned-it",
+      "summary": "Three open-source clones, 33,000 stars in 48 hours, and four catches nobody&#x27;s quoting. Numbers checked Dec 17, 21:25 Toronto time.",
       "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-17T22:13:45Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 31,
-      "author": "jkells",
-      "likes": 2,
-      "views": 0,
-      "retweets": 0,
-      "text": "In experiments with prompted confession monitors, we found signs that models reviewing their own work might downplay misconduct to protect themselves. The evidence is preliminary.",
-      "author_name": "jkells"
-    },
-    {
-      "id": "50943616",
-      "title": "Google Workspace will force outside AI agents onto its MCP servers on Feb 1,2027",
-      "url": "https://opentools.ai/news/google-workspace-mcp-requirement-february-2027-ai-agents-gmail-drive-30-day-rule-guide",
-      "summary": "From Feb 1, 2027, third-party AI agents must reach Gmail, Drive and Calendar via Google Workspace MCP servers or CLI, keep derived data 30 days max.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-17T22:12:06Z",
+      "publishedAt": "2026-12-18T14:39:30Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
       "score": 15,
-      "author": "petethomas",
+      "author": "rocky_yorkspark",
       "likes": 1,
       "views": 0,
       "retweets": 0,
-      "text": "From Feb 1, 2027, third-party AI agents must reach Gmail, Drive and Calendar via Google Workspace MCP servers or CLI, keep derived data 30 days max.",
-      "author_name": "petethomas"
+      "text": "Three open-source clones, 33,000 stars in 48 hours, and four catches nobody&#x27;s quoting. Numbers checked Dec 17, 21:25 Toronto time.",
+      "author_name": "rocky_yorkspark"
     },
     {
-      "id": "50943391",
-      "title": "Photographic negative phenomenon and the declassification crisis for the IC",
-      "url": "https://jack-clark.net/2025/02/03/import-ai-398-deepmind-makes-distributed-training-better-ai-versus-the-intelligence-community-and-another-chinese-reasoning-model/",
-      "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on lattes, ramen, and feedback from readers. If you’d like to support this, please subscribe. Subscribe now DeepMind figures out a way to make it 100X more bandwidth-efficient to train models in a distributed way:…New research further reduces the need…",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-17T21:57:34Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 17,
-      "author": "gojomo",
-      "likes": 1,
-      "views": 1,
-      "retweets": 0,
-      "text": "Welcome to Import AI, a newsletter about AI research. Import AI runs on lattes, ramen, and feedback from readers. If you’d like to support this, please subscribe. Subscribe now DeepMind figures out a way to make it 100X more bandwidth-efficient to train models in a distributed way:…New research further reduces the need…",
-      "author_name": "gojomo"
-    },
-    {
-      "id": "50943333",
-      "title": "AI cyberattacks will be good for software engineers",
-      "url": "https://www.seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/",
-      "summary": "The 1500s was a good time to be a stonemason. The advent of gunpowder artillery in Europe meant that existing fortifications had to be completely redesigned and…",
+      "id": "50951943",
+      "title": "Exposing the student behind a global AI scam [video]",
+      "url": "https://www.youtube.com/watch?v=o4F8j8a364g",
+      "summary": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
       "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-12-17T21:53:32Z",
+      "publishedAt": "2026-12-18T14:28:26Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
       "score": 16,
-      "author": "MaxMussio",
+      "author": "neom",
       "likes": 2,
-      "views": 0,
+      "views": 1,
       "retweets": 0,
-      "text": "The 1500s was a good time to be a stonemason. The advent of gunpowder artillery in Europe meant that existing fortifications had to be completely redesigned and…",
-      "author_name": "MaxMussio"
+      "text": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+      "author_name": "neom"
     },
     {
-      "id": "50942662",
-      "title": "Bare Metal Brawl- Deterministic 16bit robot arena where your LLM designs the bot",
-      "url": "https://baremetalbrawl.co.uk/",
-      "summary": "Pit your local LLMs in automated robot combat. Build, test, and destroy. Deterministic replays and per-match fair-play cards.",
+      "id": "50951781",
+      "title": "IDE-agnostic projects and parallel processing update for AI delegation scheme",
+      "url": "https://twitter.com/boogiefromzk/status/2133928076513890662",
+      "summary": "A large update for performance, cost optimization and readability is available on delegation-rules GitHub. * Parallel processing and numerous optimizations made requests complete faster and cheaper. * Status and request log allow switching IDE and continue (Claude code solo and with Grok for agent…",
       "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-17T21:02:53Z",
+      "publishedAt": "2026-12-18T14:16:47Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 18,
+      "author": "boogiefromzk",
+      "likes": 1,
+      "views": 1,
+      "retweets": 0,
+      "text": "A large update for performance, cost optimization and readability is available on delegation-rules GitHub. * Parallel processing and numerous optimizations made requests complete faster and cheaper. * Status and request log allow switching IDE and continue (Claude code solo and with Grok for agent…",
+      "author_name": "boogiefromzk"
+    },
+    {
+      "id": "50951729",
+      "title": "Zen 6c sustains 54 cache misses in flight at 29.5 GiB/s, vs. Intel's 22",
+      "url": "https://lemire.me/blog/2026/12/18/with-zen-6-amd-remains-the-memory-level-parallelism-champion/",
+      "summary": "Our processor loads memory from RAM in units of cache lines. On Intel and AMD systems, the cache lines are 64 bytes. To go faster, a processor core can send many memory requests at once. Maybe dozens. In July I measured how many cache lines one core can keep in flight. AMD was the king. &hellip; Continue reading With Z…",
+      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
+      "publishedAt": "2026-12-18T14:12:23Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 17,
+      "author": "wondersky",
+      "likes": 1,
+      "views": 0,
+      "retweets": 0,
+      "text": "Our processor loads memory from RAM in units of cache lines. On Intel and AMD systems, the cache lines are 64 bytes. To go faster, a processor core can send many memory requests at once. Maybe dozens. In July I measured how many cache lines one core can keep in flight. AMD was the king. &hellip; Continue reading With Z…",
+      "author_name": "wondersky"
+    },
+    {
+      "id": "50951710",
+      "title": "Reaching 92.2% on LoCoMo with zero retrieval LLM calls on PostgreSQL",
+      "url": "https://memnos.net/blog-v0211-benchmarks.html",
+      "summary": "Inside the five retrieval pillars powering Memnos v0.2.11 — reaching 92.2% (gpt-4.1) and 87.3% (gpt-4o-mini) on full 10-conversation LoCoMo with zero query-time LLM calls and 164 ms local recall.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-18T14:10:45Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
       "score": 15,
-      "author": "philpcgsoft",
+      "author": "thameema",
       "likes": 1,
       "views": 0,
       "retweets": 0,
-      "text": "Pit your local LLMs in automated robot combat. Build, test, and destroy. Deterministic replays and per-match fair-play cards.",
-      "author_name": "philpcgsoft"
+      "text": "Inside the five retrieval pillars powering Memnos v0.2.11 — reaching 92.2% (gpt-4.1) and 87.3% (gpt-4o-mini) on full 10-conversation LoCoMo with zero query-time LLM calls and 164 ms local recall.",
+      "author_name": "thameema"
     },
     {
-      "id": "50941607",
-      "title": "AI can make you 1k ads, but not the connection to your customer",
-      "url": "https://twitter.com/ecombreaker/status/2133408846182060323",
-      "summary": "tinder gave men free access to message 10,000 women from their couch, and male virginity tripled in 10 years ai is doing the exact same thing to ecom right now, and 95% of people are on the wrong side of it NPCs only think 1 move ahead. they see that anyone can make an ad with ai in 5 minutes for…",
+      "id": "50951135",
+      "title": "Eric Raymond on AI Usage in Open Source",
+      "url": "https://twitter.com/esrtweet/status/2133715280073244967",
+      "summary": "I have a message for all the open-source projects who are refusing to allow use of AI for development and debugging. And for just this once, I&#x27;m going to speak fully wielding whatever authority I may have as the father of open source - the guy who wrote down the theory, chose the brand, and then t…",
       "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-12-17T19:56:56Z",
+      "publishedAt": "2026-12-18T13:25:04Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 20,
+      "author": "Malcx",
+      "likes": 3,
+      "views": 2,
+      "retweets": 0,
+      "text": "I have a message for all the open-source projects who are refusing to allow use of AI for development and debugging. And for just this once, I&#x27;m going to speak fully wielding whatever authority I may have as the father of open source - the guy who wrote down the theory, chose the brand, and then t…",
+      "author_name": "Malcx"
+    },
+    {
+      "id": "50950497",
+      "title": "The 10-year Stripe Atlas census: How AI is reshaping startups",
+      "url": "https://stripe.com/en-pl/blog/atlas-10-year-census",
+      "summary": "We asked more than 1,000 Stripe Atlas founders who started companies over the past decade how AI has affected their decisions across hiring, fundraising, and spending. The data shows how much the work of starting and running a company has changed.",
+      "interpretation": "这条信息更像是市场信号：产品正在从概念迭代走向商业模型验证，真正决定胜负的，是是否能快速形成持续增长。",
+      "publishedAt": "2026-12-18T12:27:47Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
       "score": 19,
-      "author": "thimabi",
+      "author": "gregnavis",
+      "likes": 1,
+      "views": 0,
+      "retweets": 0,
+      "text": "We asked more than 1,000 Stripe Atlas founders who started companies over the past decade how AI has affected their decisions across hiring, fundraising, and spending. The data shows how much the work of starting and running a company has changed.",
+      "author_name": "gregnavis"
+    },
+    {
+      "id": "50949637",
+      "title": "I Split My Personal AI Stack Instead of Using OpenAI Dots",
+      "url": "https://languageops.com/blog/splitting-my-personal-ai-stack-with-pi-durable/",
+      "summary": "Why I built a local Pi Durable setup orchestrated by Bonsai Ternary 2 to keep my files private and split context across providers instead of using OpenAI Dots.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-18T10:46:12Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 15,
+      "author": "luxpir",
+      "likes": 1,
+      "views": 1,
+      "retweets": 0,
+      "text": "Why I built a local Pi Durable setup orchestrated by Bonsai Ternary 2 to keep my files private and split context across providers instead of using OpenAI Dots.",
+      "author_name": "luxpir"
+    },
+    {
+      "id": "50949503",
+      "title": "Freefall: Native Linux, Windows, and Android Client for OpenAI Skydive",
+      "url": "https://github.com/colonelpanic8/freefall",
+      "summary": "Use OpenAI Skydive on Linux (Wayland/X11), Windows and Android. Ask by voice or text, draw click-through hints over apps and control them in real time. Unofficial open-source client built with Rust, Kotlin and WebRTC. - colonelpanic8/freefall",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-18T10:30:42Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 33,
+      "author": "civilchaos",
       "likes": 2,
       "views": 0,
       "retweets": 0,
-      "text": "tinder gave men free access to message 10,000 women from their couch, and male virginity tripled in 10 years ai is doing the exact same thing to ecom right now, and 95% of people are on the wrong side of it NPCs only think 1 move ahead. they see that anyone can make an ad with ai in 5 minutes for…",
-      "author_name": "thimabi"
+      "text": "Use OpenAI Skydive on Linux (Wayland/X11), Windows and Android. Ask by voice or text, draw click-through hints over apps and control them in real time. Unofficial open-source client built with Rust, Kotlin and WebRTC. - colonelpanic8/freefall",
+      "author_name": "civilchaos"
+    },
+    {
+      "id": "50949241",
+      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "summary": "Can OpenAI’s flagship model be used to recover shredded documents, guess passwords, and read people’s lips? Our results were mixed but concerning.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-18T09:54:59Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 33,
+      "author": "ColinWright",
+      "likes": 4,
+      "views": 2,
+      "retweets": 0,
+      "text": "Can OpenAI’s flagship model be used to recover shredded documents, guess passwords, and read people’s lips? Our results were mixed but concerning.",
+      "author_name": "ColinWright"
+    },
+    {
+      "id": "50948814",
+      "title": "Gmail connector withholds ALL mail from anthropic.com (incl. support replies)",
+      "url": "https://github.com/anthropics/claude-ai-mcp/issues/1346",
+      "summary": "Summary Consumer gmail.com account, built-in Gmail connector on claude.ai (cloud session). Since some time after 2026-10-23, every email from the anthropic.com domain is withheld from Claude with: &quot;N e-mails were left out of these result...",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-18T09:04:55Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 35,
+      "author": "taubek",
+      "likes": 2,
+      "views": 0,
+      "retweets": 0,
+      "text": "Summary Consumer gmail.com account, built-in Gmail connector on claude.ai (cloud session). Since some time after 2026-10-23, every email from the anthropic.com domain is withheld from Claude with: &quot;N e-mails were left out of these result...",
+      "author_name": "taubek"
+    },
+    {
+      "id": "50948232",
+      "title": "There is no real open-source OpenAI Skydive alternative",
+      "url": "https://twitter.com/_dominikbraun/status/2133527918538051689",
+      "summary": "There is no real open-source OpenAI Skydive alternative. The whole point of Skydive is that the model natively supports video streaming. All of these &quot;alternatives&quot; are just turn-based, screenshot-taking tools that perform a 2024 computer use and ride the Skydive hype wave.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-18T07:49:42Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 19,
+      "author": "EspressoGPT",
+      "likes": 2,
+      "views": 0,
+      "retweets": 0,
+      "text": "There is no real open-source OpenAI Skydive alternative. The whole point of Skydive is that the model natively supports video streaming. All of these &quot;alternatives&quot; are just turn-based, screenshot-taking tools that perform a 2024 computer use and ride the Skydive hype wave.",
+      "author_name": "EspressoGPT"
     },
     {
       "id": "50941501",
@@ -135,33 +255,13 @@
         "AI",
         "科技"
       ],
-      "score": 21,
+      "score": 23,
       "author": "TheWiggles",
-      "likes": 5,
+      "likes": 7,
       "views": 2,
       "retweets": 0,
       "text": "Open models pose a threat to the business models of leading closed AI companies, which are now lobbying for tough regulation. An important first bill, TRACE, has been drafted in the US.",
       "author_name": "TheWiggles"
-    },
-    {
-      "id": "50939108",
-      "title": "Arm and Anthropic join forces to connect AI agents to the physical world",
-      "url": "https://newsroom.arm.com/news/arm-anthropic-model-hardware-standard",
-      "summary": "Arm and Anthropic advance the Model Hardware Standard (MHS), enabling AI agents to securely connect with systems in the physical world.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-17T17:21:46Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 16,
-      "author": "mooreds",
-      "likes": 2,
-      "views": 0,
-      "retweets": 0,
-      "text": "Arm and Anthropic advance the Model Hardware Standard (MHS), enabling AI agents to securely connect with systems in the physical world.",
-      "author_name": "mooreds"
     },
     {
       "id": "50938915",
@@ -182,46 +282,6 @@
       "retweets": 0,
       "text": "Replit built its own billing. What its migration, real-time balances and pricing architecture reveal about build versus buy and fintech defensibility.",
       "author_name": "jdenquin"
-    },
-    {
-      "id": "50936725",
-      "title": "SkyDive Duo – which is similar to architecture proposed by OpenAI",
-      "url": "https://arxiv.org/abs/2612.27098",
-      "summary": "Abstract page for arXiv paper 2612.27098: Skydive Duo: Bridge, Don&#39;t Swallow -- A Differentiable Latent Harness for Frozen-LM Multimodality and Full-Duplex Speech",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-17T14:59:15Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 15,
-      "author": "kurianbenoy",
-      "likes": 1,
-      "views": 1,
-      "retweets": 0,
-      "text": "Abstract page for arXiv paper 2612.27098: Skydive Duo: Bridge, Don&#39;t Swallow -- A Differentiable Latent Harness for Frozen-LM Multimodality and Full-Duplex Speech",
-      "author_name": "kurianbenoy"
-    },
-    {
-      "id": "50935705",
-      "title": "There is no real open-source OpenAI Skydive alternative",
-      "url": "https://twitter.com/_dominikbraun/status/2133527918538051689",
-      "summary": "There is no real open-source OpenAI Skydive alternative. The whole point of Skydive is that the model natively supports video streaming. All of these &quot;alternatives&quot; are just turn-based, screenshot-taking tools that perform a 2024 computer use and ride the Skydive hype wave.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-17T13:48:12Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 18,
-      "author": "EspressoGPT",
-      "likes": 1,
-      "views": 0,
-      "retweets": 0,
-      "text": "There is no real open-source OpenAI Skydive alternative. The whole point of Skydive is that the model natively supports video streaming. All of these &quot;alternatives&quot; are just turn-based, screenshot-taking tools that perform a 2024 computer use and ride the Skydive hype wave.",
-      "author_name": "EspressoGPT"
     },
     {
       "id": "50923959",
@@ -264,26 +324,6 @@
       "author_name": "ChrisArchitect"
     },
     {
-      "id": "50922039",
-      "title": "LG admits RTINGS-named TV code, then dodges the test that broke its fix",
-      "url": "https://www.notebookcheck.net/LG-admits-Rtings-named-TV-code-but-its-explanation-skips-the-finding-that-matters-most.1480918.0.html",
-      "summary": "LG has responded to Rtings&#039; firmware probe. The company says its TV code wasn&#039;t built just for Rtings&#039; tests. Yet its statement doesn&#039;t explain why the judder fix vanished on a dark-gray test background, or why white balance improves only near 10% windows.",
-      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-12-16T16:40:01Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 18,
-      "author": "bigtechisnotsob",
-      "likes": 2,
-      "views": 1,
-      "retweets": 0,
-      "text": "LG has responded to Rtings&#039; firmware probe. The company says its TV code wasn&#039;t built just for Rtings&#039; tests. Yet its statement doesn&#039;t explain why the judder fix vanished on a dark-gray test background, or why white balance improves only near 10% windows.",
-      "author_name": "bigtechisnotsob"
-    },
-    {
       "id": "50914039",
       "title": "Jina-Decision-v1: A General Decision Model That Leads on Security",
       "url": "https://jina.ai/news/jina-decision-v1-a-general-decision-model-that-leads-on-security/",
@@ -322,26 +362,6 @@
       "retweets": 0,
       "text": "Eventbrite - Packt Publishing Limited presents Mastering AI-Powered Endpoint Management with Microsoft Intune and Security - Saturday, December 19, 2026 - Find event and ticket information.",
       "author_name": "kartikeypan"
-    },
-    {
-      "id": "50911463",
-      "title": "Security in Vapor in the Age of AI",
-      "url": "https://blog.vapor.codes/posts/security-in-vapor-in-age-of-ai/",
-      "summary": "What the latest cryptography announcements mean for Vapor, how to enable post-quantum TLS, and where Swift&#39;s safety guarantees help.",
-      "interpretation": "这类事件往往暴露真实瓶颈：算力、数据中心和安全性才是大规模落地的关键变量，而不只是模型名称本身。",
-      "publishedAt": "2026-12-15T22:05:37Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 21,
-      "author": "frizlab",
-      "likes": 2,
-      "views": 0,
-      "retweets": 0,
-      "text": "What the latest cryptography announcements mean for Vapor, how to enable post-quantum TLS, and where Swift&#39;s safety guarantees help.",
-      "author_name": "frizlab"
     },
     {
       "id": "50866944",
