@@ -1,287 +1,267 @@
 {
-  "version": "2026-12-18T22:41:27.780Z",
-  "generatedAt": "2026-12-18T22:41:27.780Z",
+  "version": "2026-12-19T14:01:52.082Z",
+  "generatedAt": "2026-12-19T14:01:52.082Z",
   "source": "hn.algolia",
   "items": [
     {
-      "id": "50958342",
-      "title": "From better models to faster inference with Etched",
-      "url": "https://openai.com/index/faster-inference-with-etched/",
-      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "id": "50964927",
+      "title": "Claude Opus 5.5 Targets Iran School in 69% of Trials",
+      "url": "https://aiweekly.co/alerts/vals-claude-opus-55-targets-iran-school-in-69-of-trials",
+      "summary": "Vals, a San Francisco AI evaluation startup, found that Anthropic&#039;s Claude Opus 5.5 identified an Iranian elementary school as a military strike target in…",
       "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-18T22:33:48Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 32,
-      "author": "acossta",
-      "likes": 1,
-      "views": 0,
-      "retweets": 0,
-      "text": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-      "author_name": "acossta"
-    },
-    {
-      "id": "50958287",
-      "title": "The political economy of multi-agent governance",
-      "url": "https://www.anthropic.com/research/multi-agent-governance",
-      "summary": "Groups of AI agents can fail together even when each one acts sensibly. We look at five classic failures of collective action, four of them observed in our own systems, and test potential mitigations drawn from the history of “multi-human systems.”",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-18T22:29:27Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 32,
-      "author": "gmays",
-      "likes": 1,
-      "views": 0,
-      "retweets": 0,
-      "text": "Groups of AI agents can fail together even when each one acts sensibly. We look at five classic failures of collective action, four of them observed in our own systems, and test potential mitigations drawn from the history of “multi-human systems.”",
-      "author_name": "gmays"
-    },
-    {
-      "id": "50958284",
-      "title": "Most open-weight models are just Claude with extra steps",
-      "url": "https://epoch.ai/publications/evidence-of-distillation",
-      "summary": "Across 131 models, Kimi K3 and GLM-5.3 write most like Claude Fable 5, while ByteDance models resemble only each other in writing.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-18T22:29:05Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 16,
-      "author": "munchausen42",
-      "likes": 2,
-      "views": 1,
-      "retweets": 0,
-      "text": "Across 131 models, Kimi K3 and GLM-5.3 write most like Claude Fable 5, while ByteDance models resemble only each other in writing.",
-      "author_name": "munchausen42"
-    },
-    {
-      "id": "50957980",
-      "title": "The day mathematics changed: the AI crisis – Alain Goriely [video]",
-      "url": "https://www.youtube.com/watch?v=gnOr9TbViPk",
-      "summary": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
-      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-12-18T22:04:39Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 15,
-      "author": "JohnHammersley",
-      "likes": 1,
-      "views": 0,
-      "retweets": 0,
-      "text": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
-      "author_name": "JohnHammersley"
-    },
-    {
-      "id": "50957540",
-      "title": "First showings of Dune 3 in China reportedly cancelled after Dalai Lama comment",
-      "url": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
-      "summary": "Film&#x2019;s costume designer had said an outfit worn by Timoth&#xE9;e Chalamet had been inspired by one belonging to the exiled Tibetan spiritual leader",
-      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-12-18T21:26:36Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 16,
-      "author": "n1b0m",
-      "likes": 2,
-      "views": 0,
-      "retweets": 0,
-      "text": "Film&#x2019;s costume designer had said an outfit worn by Timoth&#xE9;e Chalamet had been inspired by one belonging to the exiled Tibetan spiritual leader",
-      "author_name": "n1b0m"
-    },
-    {
-      "id": "50957532",
-      "title": "Where did you last see it? Finding a dead AirPod with macOS Bluetooth logs",
-      "url": "https://matt-harrison.com/posts/18-12-26-finding-a-dead-airpod-with-macos-logs/",
-      "summary": "How I recovered a flat AirPod by mining four-day-old macOS unified logs, PowerLog SQLite archives, a stationary Mac mini, Home Assistant and Frigate, and how to replicate the queries yourself.",
-      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-12-18T21:26:12Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 15,
-      "author": "mtharrison",
-      "likes": 1,
-      "views": 0,
-      "retweets": 0,
-      "text": "How I recovered a flat AirPod by mining four-day-old macOS unified logs, PowerLog SQLite archives, a stationary Mac mini, Home Assistant and Frigate, and how to replicate the queries yourself.",
-      "author_name": "mtharrison"
-    },
-    {
-      "id": "50957406",
-      "title": "Two in three Quebec theses published in 2026 carry generative-AI vocabulary",
-      "url": "https://lemire.me/blog/2026/12/17/at-least-two-in-three-quebec-theses-deposited-in-2026-carry-generative-ai-vocabulary/",
-      "summary": "We examined the vocabulary of 50,122 master&#039;s and doctoral theses published from 2015 to 2026 at six Quebec universities. For each word we take the share of theses that use it at least once. We fit a straight line from 2015–2022 and extend it. The gap between the trend line and 2024–2026 is the surplus &hellip; Co…",
-      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-12-18T21:16:46Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 18,
-      "author": "ndr",
-      "likes": 2,
-      "views": 0,
-      "retweets": 0,
-      "text": "We examined the vocabulary of 50,122 master&#039;s and doctoral theses published from 2015 to 2026 at six Quebec universities. For each word we take the share of theses that use it at least once. We fit a straight line from 2015–2022 and extend it. The gap between the trend line and 2024–2026 is the surplus &hellip; Co…",
-      "author_name": "ndr"
-    },
-    {
-      "id": "50956597",
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated Al research",
-      "url": "https://openai.com/index/human-oversight-of-ai-research/",
-      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-18T20:02:51Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 32,
-      "author": "iamronaldo",
-      "likes": 3,
-      "views": 0,
-      "retweets": 0,
-      "text": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-      "author_name": "iamronaldo"
-    },
-    {
-      "id": "50956116",
-      "title": "OpenAI built a compiler for a more intelligent ChatGPT UI",
-      "url": "https://thenewstack.io/chatgpt-intelligent-ui-compiler/",
-      "summary": "From bike assembly guides to interactive charts, ChatGPT can now build interfaces mid-answer. OpenAI&#039;s engineers explain how they did it.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-18T19:21:05Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 16,
-      "author": "lucasdupont",
-      "likes": 2,
-      "views": 1,
-      "retweets": 0,
-      "text": "From bike assembly guides to interactive charts, ChatGPT can now build interfaces mid-answer. OpenAI&#039;s engineers explain how they did it.",
-      "author_name": "lucasdupont"
-    },
-    {
-      "id": "50955477",
-      "title": "Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
-      "url": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
-      "summary": "The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions, and Artificial.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-18T18:37:41Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 35,
-      "author": "brandonb",
-      "likes": 4,
-      "views": 0,
-      "retweets": 0,
-      "text": "The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions, and Artificial.",
-      "author_name": "brandonb"
-    },
-    {
-      "id": "50955424",
-      "title": "An 8yo controls Mac with OpenAI Skydive [video]",
-      "url": "https://www.youtube.com/watch?v=1g6jpmTdvfM",
-      "summary": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-18T18:34:18Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 15,
-      "author": "amrrs",
-      "likes": 1,
-      "views": 0,
-      "retweets": 0,
-      "text": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
-      "author_name": "amrrs"
-    },
-    {
-      "id": "50954980",
-      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
-      "url": "https://github.com/emberian/swarmholler",
-      "summary": "<i>&quot;Swarmholler is a local search engine for books and papers. It builds SQLite indexes from Anna’s Archive database dumps and other catalogs. You can search them offline from a browser or terminal.<p>When you pick a file, Swarmholler can look up which torrent contains it, fetch the pieces it needs, and check the…",
-      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-12-18T18:04:36Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 191,
-      "author": "rendx",
-      "likes": 160,
-      "views": 8,
-      "retweets": 0,
-      "text": "<i>&quot;Swarmholler is a local search engine for books and papers. It builds SQLite indexes from Anna’s Archive database dumps and other catalogs. You can search them offline from a browser or terminal.<p>When you pick a file, Swarmholler can look up which torrent contains it, fetch the pieces it needs, and check the…",
-      "author_name": "rendx"
-    },
-    {
-      "id": "50953529",
-      "title": "Anthropic Rattle: Verified Rust-Like Language Explained",
-      "url": "https://explainx.ai/blog/anthropic-rattle-verified-rust-like-language-antt-proof-checker-x86-model-research-preview-december-2026",
-      "summary": "Anthropic Rattle explained: a verified Rust-like language, the AnTT proof assistant and an x86 model that boots Linux. Research preview, not for production.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-18T16:28:42Z",
+      "publishedAt": "2026-12-19T13:48:20Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
       "score": 17,
-      "author": "edward",
+      "author": "mgh2",
+      "likes": 1,
+      "views": 0,
+      "retweets": 0,
+      "text": "Vals, a San Francisco AI evaluation startup, found that Anthropic&#039;s Claude Opus 5.5 identified an Iranian elementary school as a military strike target in…",
+      "author_name": "mgh2"
+    },
+    {
+      "id": "50964483",
+      "title": "Finding communities in a token graph speeds up long-context LLM inference",
+      "url": "https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference",
+      "summary": "Grouping tokens by how they attend to one another lets a model read only the relevant parts of its memory without retraining, speeding up long-context generation by as much as 71%.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-19T12:46:26Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 17,
+      "author": "rawsyn",
+      "likes": 1,
+      "views": 0,
+      "retweets": 0,
+      "text": "Grouping tokens by how they attend to one another lets a model read only the relevant parts of its memory without retraining, speeding up long-context generation by as much as 71%.",
+      "author_name": "rawsyn"
+    },
+    {
+      "id": "50964429",
+      "title": "I Let OpenAI Skydive Run My Mac for 4 Days. We're Making This a Regular Thing",
+      "url": "https://karozieminski.substack.com/p/openai-skydive-for-mac-review",
+      "summary": "I tested OpenAI Skydive for Mac for a four days: what worked, what didn&#x27;t, and what to know about speed, pricing, weekly limits and privacy before you pay for Pro.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-19T12:37:24Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 30,
+      "author": "indiebob",
+      "likes": 1,
+      "views": 0,
+      "retweets": 0,
+      "text": "I tested OpenAI Skydive for Mac for a four days: what worked, what didn&#x27;t, and what to know about speed, pricing, weekly limits and privacy before you pay for Pro.",
+      "author_name": "indiebob"
+    },
+    {
+      "id": "50964340",
+      "title": "Bend 2: a fast language that blocks AI mistakes via proof",
+      "url": "https://github.com/bendlang/bend",
+      "summary": "Bend 2: a fast language that blocks AI mistakes via proof. Install: curl -fsSL https://bend-lang.com/install.sh | sh - bendlang/bend",
+      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
+      "publishedAt": "2026-12-19T12:24:50Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 31,
+      "author": "motownphilly",
+      "likes": 2,
+      "views": 0,
+      "retweets": 0,
+      "text": "Bend 2: a fast language that blocks AI mistakes via proof. Install: curl -fsSL https://bend-lang.com/install.sh | sh - bendlang/bend",
+      "author_name": "motownphilly"
+    },
+    {
+      "id": "50964333",
+      "title": "Harbor – Open-Source MCP Gateway for Agentic AI and API Governance",
+      "url": "https://github.com/vijaydeepsinha/harbor",
+      "summary": "TypeScript MCP gateway that connects AI agents to backend APIs via the Model Context Protocol — pluggable auth, V8 sandbox execution, circuit breaker, and audit logging. - vijaydeepsinha/harbor",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-19T12:23:18Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 31,
+      "author": "vijaydeep18",
+      "likes": 2,
+      "views": 0,
+      "retweets": 0,
+      "text": "TypeScript MCP gateway that connects AI agents to backend APIs via the Model Context Protocol — pluggable auth, V8 sandbox execution, circuit breaker, and audit logging. - vijaydeepsinha/harbor",
+      "author_name": "vijaydeep18"
+    },
+    {
+      "id": "50964268",
+      "title": "Microsoft rewrites tools in Rust. why are Teams, Outlook, Copilot web apps?",
+      "url": "https://www.windowslatest.com/2026/12/18/microsoft-is-rewriting-its-decades-old-windows-tools-in-rust-with-ai-so-why-are-teams-outlook-and-copilot-still-web-apps/",
+      "summary": "Microsoft is using AI to rewrite Sysinternals in Rust, starting with Sysmon&#039;s kernel driver, while Teams, Outlook and Copilot stay web apps.",
+      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
+      "publishedAt": "2026-12-19T12:12:00Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 17,
+      "author": "thunderbong",
       "likes": 3,
       "views": 0,
       "retweets": 0,
-      "text": "Anthropic Rattle explained: a verified Rust-like language, the AnTT proof assistant and an x86 model that boots Linux. Research preview, not for production.",
-      "author_name": "edward"
+      "text": "Microsoft is using AI to rewrite Sysinternals in Rust, starting with Sysmon&#039;s kernel driver, while Teams, Outlook and Copilot stay web apps.",
+      "author_name": "thunderbong"
     },
     {
-      "id": "50953388",
-      "title": "Anthropic FlashProve update: 30x faster proofs, hides model architecture",
-      "url": "https://www.anthropic.com/research/progress-on-flashprove",
-      "summary": "FlashProve is our open-source research prototype for proving that an AI provider&#x27;s replies are consistent with the model it committed to. This release adds a faster prover, longer contexts, architecture hiding, and steps toward floating-point proofs.",
+      "id": "50964225",
+      "title": "The path to an AI-native SDLC: where and how to start",
+      "url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+      "summary": "How to start building an AI-native SDLC with Claude Code: the prerequisites, then three steps to set targets, find your longest wait, and fix one bottleneck.",
       "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-18T16:19:02Z",
+      "publishedAt": "2026-12-19T12:07:01Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 15,
+      "author": "882542F3884314B",
+      "likes": 1,
+      "views": 0,
+      "retweets": 0,
+      "text": "How to start building an AI-native SDLC with Claude Code: the prerequisites, then three steps to set targets, find your longest wait, and fix one bottleneck.",
+      "author_name": "882542F3884314B"
+    },
+    {
+      "id": "50962567",
+      "title": "The political economy of multi-agent governance",
+      "url": "https://www.anthropic.com/research/multi-agent-governance",
+      "summary": "Groups of AI agents can fail together even when each one acts sensibly. We look at five classic failures of collective action, four of them observed in our own systems, and test potential mitigations drawn from the history of “multi-human systems.”",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-19T07:26:39Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 34,
+      "author": "rzk",
+      "likes": 3,
+      "views": 1,
+      "retweets": 0,
+      "text": "Groups of AI agents can fail together even when each one acts sensibly. We look at five classic failures of collective action, four of them observed in our own systems, and test potential mitigations drawn from the history of “multi-human systems.”",
+      "author_name": "rzk"
+    },
+    {
+      "id": "50962040",
+      "title": "Testing Anthropic's AnTT prover on a real Bitcoin BIP-363 bug (2M 56s on Mac)",
+      "url": "https://github.com/quantumkets385/btc-pq-antt",
+      "summary": "Executable AnTT formal models of Bitcoin BIP-363 SHRINCS multi-key state binding and macOS Apple Silicon build script - quantumkets385/btc-pq-antt",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-19T06:03:49Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 31,
+      "author": "quantum_ket",
+      "likes": 2,
+      "views": 0,
+      "retweets": 0,
+      "text": "Executable AnTT formal models of Bitcoin BIP-363 SHRINCS multi-key state binding and macOS Apple Silicon build script - quantumkets385/btc-pq-antt",
+      "author_name": "quantum_ket"
+    },
+    {
+      "id": "50960997",
+      "title": "Blackbox: A live benchmark for autonomous offensive-security agents",
+      "url": "https://blackbox.entropicsystems.net/",
+      "summary": "A live benchmark and capture the flag for autonomous offensive security AI agents. One box, one hidden bug, rotating every four hours. No source, no hints.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-19T03:16:33Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 19,
+      "author": "escape_42",
+      "likes": 3,
+      "views": 0,
+      "retweets": 0,
+      "text": "A live benchmark and capture the flag for autonomous offensive security AI agents. One box, one hidden bug, rotating every four hours. No source, no hints.",
+      "author_name": "escape_42"
+    },
+    {
+      "id": "50960713",
+      "title": "We Built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui/",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-19T02:36:33Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
       "score": 33,
-      "author": "acossta",
-      "likes": 2,
+      "author": "vinhnx",
+      "likes": 4,
+      "views": 1,
+      "retweets": 0,
+      "text": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "author_name": "vinhnx"
+    },
+    {
+      "id": "50960200",
+      "title": "ChatGPT' s Skydive voice control is now on Windows",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "summary": "OpenAI’s Skydive voice control mode for computers is out on Windows after initially launching on macOS. Some ChatGPT plans are also getting access to Skydive for a limited time.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-19T01:29:51Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 30,
+      "author": "olivierlandry",
+      "likes": 1,
       "views": 0,
       "retweets": 0,
-      "text": "FlashProve is our open-source research prototype for proving that an AI provider&#x27;s replies are consistent with the model it committed to. This release adds a faster prover, longer contexts, architecture hiding, and steps toward floating-point proofs.",
-      "author_name": "acossta"
+      "text": "OpenAI’s Skydive voice control mode for computers is out on Windows after initially launching on macOS. Some ChatGPT plans are also getting access to Skydive for a limited time.",
+      "author_name": "olivierlandry"
+    },
+    {
+      "id": "50959690",
+      "title": "OpenAI finds researchers often can't tell what its Codex agents decided",
+      "url": "https://mlq.ai/news/openai-finds-researchers-often-cant-tell-what-its-codex-agents-decided/",
+      "summary": "OpenAI published a study on Dec. 18 measuring how well its own researchers keep track of research decisions made by its Codex agents. Codex made 16 times more …",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-19T00:31:15Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 17,
+      "author": "layer8",
+      "likes": 3,
+      "views": 1,
+      "retweets": 0,
+      "text": "OpenAI published a study on Dec. 18 measuring how well its own researchers keep track of research decisions made by its Codex agents. Codex made 16 times more …",
+      "author_name": "layer8"
     },
     {
       "id": "50938915",
@@ -302,26 +282,6 @@
       "retweets": 0,
       "text": "Replit built its own billing. What its migration, real-time balances and pricing architecture reveal about build versus buy and fintech defensibility.",
       "author_name": "jdenquin"
-    },
-    {
-      "id": "50923959",
-      "title": "Julia CI secrets compromised by AI-assisted attacker (AWS, PyPI, signing keys)",
-      "url": "https://discourse.julialang.org/t/security-advisory-no-user-action-required-wide-scale-compromise-of-ci-secrets/143871",
-      "summary": "Summary We experienced a wide-scale compromise of CI secrets protected by the cryptic infrastructure. We have been moving away from this system, but several live secrets were nonetheless compromised by what appears to be…",
-      "interpretation": "这类事件往往暴露真实瓶颈：算力、数据中心和安全性才是大规模落地的关键变量，而不只是模型名称本身。",
-      "publishedAt": "2026-12-16T18:44:42Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 20,
-      "author": "wondersky",
-      "likes": 2,
-      "views": 1,
-      "retweets": 0,
-      "text": "Summary We experienced a wide-scale compromise of CI secrets protected by the cryptic infrastructure. We have been moving away from this system, but several live secrets were nonetheless compromised by what appears to be…",
-      "author_name": "wondersky"
     },
     {
       "id": "50922106",
