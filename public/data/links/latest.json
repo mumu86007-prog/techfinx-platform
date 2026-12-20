@@ -1,147 +1,167 @@
 {
-  "version": "2026-12-19T21:59:49.267Z",
-  "generatedAt": "2026-12-19T21:59:49.267Z",
+  "version": "2026-12-20T14:14:48.265Z",
+  "generatedAt": "2026-12-20T14:14:48.265Z",
   "source": "hn.algolia",
   "items": [
     {
-      "id": "50970628",
-      "title": "Don't let Anthropic's fear drive us into a government-enforced AI oligopoly",
-      "url": "https://jacob.gold/posts/dont-let-fear-drive-us-into-a-government-enforced-ai-oligopoly/",
-      "summary": "Yesterday Anthropic co-founder Sam McCandlish announced that starting with the next version of Opus, Anthropic will block people from using it to do LLM pretraining research. One thing getting almost no attention in this debate is Anthropic&rsquo;s own admission that they can&rsquo;t reliably protect their model weight…",
+      "id": "50977096",
+      "title": "Anthropic's guardrails against open science will rapidly increase AI risk",
+      "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+      "summary": "Dear Anthropic: Knowledge in your hands isn’t safer than knowledge in ours. Safety is a problem you cannot solve on your own.",
       "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-19T21:58:28Z",
+      "publishedAt": "2026-12-20T14:08:28Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
       "score": 17,
-      "author": "jacobgold",
+      "author": "7777777phil",
       "likes": 1,
       "views": 0,
       "retweets": 0,
-      "text": "Yesterday Anthropic co-founder Sam McCandlish announced that starting with the next version of Opus, Anthropic will block people from using it to do LLM pretraining research. One thing getting almost no attention in this debate is Anthropic&rsquo;s own admission that they can&rsquo;t reliably protect their model weight…",
-      "author_name": "jacobgold"
+      "text": "Dear Anthropic: Knowledge in your hands isn’t safer than knowledge in ours. Safety is a problem you cannot solve on your own.",
+      "author_name": "7777777phil"
     },
     {
-      "id": "50970379",
-      "title": "Cancel Claude and Keep AI Research Open",
-      "url": "https://dumpclaude.com/",
-      "summary": "See why we oppose Anthropic’s limits on AI research. Follow the sources, cancel your Claude subscription, and add a self-reported cancellation to the ledger.",
+      "id": "50976706",
+      "title": "Lost in Ghost Trails: Seasonal Architecture After AI Software Factories",
+      "url": "https://grupavii.eu/blog/lost-in-ghost-trails-seasonal-architecture/",
+      "summary": "Why AI software factories leave abandoned code behind, and a 4-state lifecycle model (Trails, Outposts, Bases, Seed Packs) matching rigor to maturity.",
       "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-19T21:29:21Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 31,
-      "author": "xains",
-      "likes": 17,
-      "views": 1,
-      "retweets": 0,
-      "text": "See why we oppose Anthropic’s limits on AI research. Follow the sources, cancel your Claude subscription, and add a self-reported cancellation to the ledger.",
-      "author_name": "xains"
-    },
-    {
-      "id": "50970243",
-      "title": "The Electron excuse shouldn't stay around in the LLMs era",
-      "url": "https://lr0.org/blog/p/electron/",
-      "summary": "Theo is wrong about git. But he is more importantly wrong about electron, which I want to elaborate on (partly to explain a remark I made last month about why I think LLMs might kill Electron sooner than I expected). I …",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-19T21:13:53Z",
+      "publishedAt": "2026-12-20T13:28:54Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
       "score": 15,
-      "author": "DeepLogin",
+      "author": "szymonkaczorows",
       "likes": 1,
       "views": 0,
       "retweets": 0,
-      "text": "Theo is wrong about git. But he is more importantly wrong about electron, which I want to elaborate on (partly to explain a remark I made last month about why I think LLMs might kill Electron sooner than I expected). I …",
-      "author_name": "DeepLogin"
+      "text": "Why AI software factories leave abandoned code behind, and a 4-state lifecycle model (Trails, Outposts, Bases, Seed Packs) matching rigor to maturity.",
+      "author_name": "szymonkaczorows"
     },
     {
-      "id": "50969812",
-      "title": "Scaling LLM Context Up to 10M Tokens with Latent Sparse Attention",
-      "url": "https://github.com/Prefrontal-AI/latent-sparse-attention",
-      "summary": "Code for Latent Sparse Attention: Towards Subquadratic Ultra-Long Context Attention - Prefrontal-AI/latent-sparse-attention",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-19T20:32:13Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 31,
-      "author": "vegax87",
-      "likes": 2,
-      "views": 0,
-      "retweets": 0,
-      "text": "Code for Latent Sparse Attention: Towards Subquadratic Ultra-Long Context Attention - Prefrontal-AI/latent-sparse-attention",
-      "author_name": "vegax87"
-    },
-    {
-      "id": "50969712",
-      "title": "UW Nobel laureate David Baker apologizes as AI review flags papers",
-      "url": "https://www.seattletimes.com/seattle-news/uw-nobel-laureate-david-baker-apologizes-as-ai-review-flags-papers/",
-      "summary": "JavaScript is disabled In order to continue, we need to verify that you're not a robot. This requires JavaScript. Enable JavaScript and then reload the page.",
-      "interpretation": "这里的关键不只是技术展示，而是硬件落地能力和供应链执行力——这往往决定一项技术是否能真正形成护城河。",
-      "publishedAt": "2026-12-19T20:24:35Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 17,
-      "author": "petethomas",
-      "likes": 3,
-      "views": 0,
-      "retweets": 0,
-      "text": "JavaScript is disabled In order to continue, we need to verify that you're not a robot. This requires JavaScript. Enable JavaScript and then reload the page.",
-      "author_name": "petethomas"
-    },
-    {
-      "id": "50968270",
-      "title": "Anthropic billionaire cofounder warns people to 'get some sleep over Christmas'",
-      "url": "https://fortune.com/2026/12/17/anthropic-billionaire-cofounder-warns-people-to-get-some-sleep-over-christmas-because-2027-will-be-10-times-harder-thanks-to-ai/",
-      "summary": "If AI-fueled productivity demands and layoffs left you winded this year, buckle up. Anthropic cofounder Jack Clark says it’s about to get 10X worse.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-19T18:22:49Z",
+      "id": "50976529",
+      "title": "Progress reports in de-slopification efforts for AI-generated proofs",
+      "url": "https://mathoverflow.net/questions/519844/progress-reports-in-de-slopification-efforts-for-ai-generated-proofs",
+      "summary": "Context and motivation: It would be an understatement to say that there has been, these past six months, a spate of AI-generated proofs of results hitherto considered to be major open questions in ...",
+      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
+      "publishedAt": "2026-12-20T13:10:50Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
       "score": 16,
-      "author": "atombender",
+      "author": "jjgreen",
       "likes": 2,
       "views": 0,
       "retweets": 0,
-      "text": "If AI-fueled productivity demands and layoffs left you winded this year, buckle up. Anthropic cofounder Jack Clark says it’s about to get 10X worse.",
-      "author_name": "atombender"
+      "text": "Context and motivation: It would be an understatement to say that there has been, these past six months, a spate of AI-generated proofs of results hitherto considered to be major open questions in ...",
+      "author_name": "jjgreen"
     },
     {
-      "id": "50967884",
-      "title": "Anthropic's guardrails against open science will rapidly increase AI risk",
-      "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
-      "summary": "Dear Anthropic: Knowledge in your hands isn’t safer than knowledge in ours. Safety is a problem you cannot solve on your own.",
+      "id": "50975925",
+      "title": "Anthropic cofounder: get some sleep over Christmas, '27 will be 10 times as hard",
+      "url": "https://fortune.com/2026/12/17/anthropic-billionaire-cofounder-warns-people-to-get-some-sleep-over-christmas-because-2027-will-be-10-times-harder-thanks-to-ai/",
+      "summary": "If AI-fueled productivity demands and layoffs left you winded this year, buckle up. Anthropic cofounder Jack Clark says it’s about to get 10X worse.",
       "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-19T17:50:54Z",
+      "publishedAt": "2026-12-20T11:57:53Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
-      "score": 20,
-      "author": "pretext",
-      "likes": 4,
+      "score": 22,
+      "author": "SanderMak",
+      "likes": 8,
+      "views": 1,
+      "retweets": 0,
+      "text": "If AI-fueled productivity demands and layoffs left you winded this year, buckle up. Anthropic cofounder Jack Clark says it’s about to get 10X worse.",
+      "author_name": "SanderMak"
+    },
+    {
+      "id": "50975651",
+      "title": "Open-Weight LLMs in December 2026",
+      "url": "https://hitl.systems/articles/open-weight-llm-gap-december-2026/",
+      "summary": "Open-weight LLMs trail the frontier by about 4 months. What a task really costs, why host and harness move the score, and what fits on your hardware.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-20T11:16:22Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 15,
+      "author": "gamebit07",
+      "likes": 1,
       "views": 0,
       "retweets": 0,
-      "text": "Dear Anthropic: Knowledge in your hands isn’t safer than knowledge in ours. Safety is a problem you cannot solve on your own.",
-      "author_name": "pretext"
+      "text": "Open-weight LLMs trail the frontier by about 4 months. What a task really costs, why host and harness move the score, and what fits on your hardware.",
+      "author_name": "gamebit07"
+    },
+    {
+      "id": "50975635",
+      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+      "summary": "����\u0000C\u0000\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0002\u0002\u0001\u0001\u0002\u0001\u0001\u0001\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0001\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002��\u0000C\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0002\u0001\u0001\u0001\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002��\u0000\u0011\b\u0003�\u0003�\u0003\u0001\"\u0000\u0002\u0011\u0001\u0003\u0011\u0001��\u0000\u001e\u0000\u0001\u0000\u0001\u0004\u0003\u0001\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0001\u0002\u0003\u0004\u0007\u0005\u0006\b ��\u0000k\u0010\u0000\u0000\u0005\u0003\u0002\u0004\u0003\u0002\b\u0006 \b\u0006\u0006\u0001\u0015\u0001\u0002\u0003\u0004\u0005\u0000\u0006\u0011\u0007\u0012\b\u0013\u0014!\"1A\u0015q \u0016#2Qa��\u00173BSr�$4Xx���������\u0018&)Fbe��\u00198R���%5C���� u��(79DW�6Hswy��������\u0000\u001e\u0001\u0001\u0001\u0000\u0002\u0003\u0001\u0001\u0001\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000…",
+      "interpretation": "这类事件往往暴露真实瓶颈：算力、数据中心和安全性才是大规模落地的关键变量，而不只是模型名称本身。",
+      "publishedAt": "2026-12-20T11:13:15Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 203,
+      "author": "ferfumarma",
+      "likes": 188,
+      "views": 115,
+      "retweets": 0,
+      "text": "����\u0000C\u0000\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0002\u0002\u0001\u0001\u0002\u0001\u0001\u0001\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0001\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002��\u0000C\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0002\u0001\u0001\u0001\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002\u0002��\u0000\u0011\b\u0003�\u0003�\u0003\u0001\"\u0000\u0002\u0011\u0001\u0003\u0011\u0001��\u0000\u001e\u0000\u0001\u0000\u0001\u0004\u0003\u0001\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0001\u0002\u0003\u0004\u0007\u0005\u0006\b ��\u0000k\u0010\u0000\u0000\u0005\u0003\u0002\u0004\u0003\u0002\b\u0006 \b\u0006\u0006\u0001\u0015\u0001\u0002\u0003\u0004\u0005\u0000\u0006\u0011\u0007\u0012\b\u0013\u0014!\"1A\u0015q \u0016#2Qa��\u00173BSr�$4Xx���������\u0018&)Fbe��\u00198R���%5C���� u��(79DW�6Hswy��������\u0000\u001e\u0001\u0001\u0001\u0000\u0002\u0003\u0001\u0001\u0001\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000…",
+      "author_name": "ferfumarma"
+    },
+    {
+      "id": "50974161",
+      "title": "SiteShield: Free 19-point website security and AI visibility scanner",
+      "url": "https://siteshield-check.app.workbuddy.host/?sharecode=S4MI6KGS7T",
+      "summary": "Free passive security + AI-search (GEO/AEO) checker for AI-built websites. Test HSTS, CSP, CORS, secrets, llms.txt, JSON-LD. No signup. Unlock a full AI-ready fix report with USDT - no KYC.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-20T06:59:10Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 17,
+      "author": "siteshieldcheck",
+      "likes": 1,
+      "views": 0,
+      "retweets": 0,
+      "text": "Free passive security + AI-search (GEO/AEO) checker for AI-built websites. Test HSTS, CSP, CORS, secrets, llms.txt, JSON-LD. No signup. Unlock a full AI-ready fix report with USDT - no KYC.",
+      "author_name": "siteshieldcheck"
+    },
+    {
+      "id": "50972208",
+      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "summary": "<a href=\"https:&#x2F;&#x2F;github.com&#x2F;openai&#x2F;math&#x2F;tree&#x2F;82134501e62799757b9ca899d24403885c3dd1bf&#x2F;preprints&#x2F;The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;openai&#x2F;math&#x2F;tree&#x2F;82134501e…",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-20T00:59:15Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 325,
+      "author": "aghuang",
+      "likes": 309,
+      "views": 243,
+      "retweets": 0,
+      "text": "<a href=\"https:&#x2F;&#x2F;github.com&#x2F;openai&#x2F;math&#x2F;tree&#x2F;82134501e62799757b9ca899d24403885c3dd1bf&#x2F;preprints&#x2F;The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;openai&#x2F;math&#x2F;tree&#x2F;82134501e…",
+      "author_name": "aghuang"
     },
     {
       "id": "50967788",
@@ -155,93 +175,13 @@
         "AI",
         "科技"
       ],
-      "score": 59,
+      "score": 99,
       "author": "taubek",
-      "likes": 45,
-      "views": 3,
+      "likes": 85,
+      "views": 9,
       "retweets": 0,
       "text": "Chicane uses decoys to slow down AI-powered attacks on websites and APIs. See what agents try to read or change with Manifold’s free, open-source tool.",
       "author_name": "taubek"
-    },
-    {
-      "id": "50967590",
-      "title": "ChatGPT outgrew Markdown, and HTML was too slow. So OpenAI built a compiler",
-      "url": "https://thenewstack.io/chatgpt-intelligent-ui-compiler/",
-      "summary": "From bike assembly guides to interactive charts, ChatGPT can now build interfaces mid-answer. OpenAI&#039;s engineers explain how they did it.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-19T17:27:38Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 19,
-      "author": "tosh",
-      "likes": 5,
-      "views": 0,
-      "retweets": 0,
-      "text": "From bike assembly guides to interactive charts, ChatGPT can now build interfaces mid-answer. OpenAI&#039;s engineers explain how they did it.",
-      "author_name": "tosh"
-    },
-    {
-      "id": "50967225",
-      "title": "Fake Fixes in OpenAI Codex, Claude Code GitHub Issues Push Malware",
-      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
-      "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI&#039;s Codex and Anthropic&#039;s Claude Code repositories, among dozens of other projects.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-19T17:03:05Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 19,
-      "author": "Betelbuddy",
-      "likes": 3,
-      "views": 0,
-      "retweets": 0,
-      "text": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI&#039;s Codex and Anthropic&#039;s Claude Code repositories, among dozens of other projects.",
-      "author_name": "Betelbuddy"
-    },
-    {
-      "id": "50966873",
-      "title": "From better models to faster inference with Etched",
-      "url": "https://openai.com/index/faster-inference-with-etched/",
-      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-19T16:39:08Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 32,
-      "author": "preethamrangu",
-      "likes": 1,
-      "views": 0,
-      "retweets": 0,
-      "text": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-      "author_name": "preethamrangu"
-    },
-    {
-      "id": "50950497",
-      "title": "The 10-year Stripe Atlas census: How AI is reshaping startups",
-      "url": "https://stripe.com/en-pl/blog/atlas-10-year-census",
-      "summary": "We asked more than 1,000 Stripe Atlas founders who started companies over the past decade how AI has affected their decisions across hiring, fundraising, and spending. The data shows how much the work of starting and running a company has changed.",
-      "interpretation": "这条信息更像是市场信号：产品正在从概念迭代走向商业模型验证，真正决定胜负的，是是否能快速形成持续增长。",
-      "publishedAt": "2026-12-18T12:27:47Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 19,
-      "author": "gregnavis",
-      "likes": 1,
-      "views": 0,
-      "retweets": 0,
-      "text": "We asked more than 1,000 Stripe Atlas founders who started companies over the past decade how AI has affected their decisions across hiring, fundraising, and spending. The data shows how much the work of starting and running a company has changed.",
-      "author_name": "gregnavis"
     },
     {
       "id": "50938915",
@@ -282,26 +222,6 @@
       "retweets": 0,
       "text": "Klarna, a major provider of buy now, pay later plans, will pay $16 million to settle Federal Trade Commission allegations that the company deceived consumers by falsely claiming that it provides bu",
       "author_name": "ChrisArchitect"
-    },
-    {
-      "id": "50911665",
-      "title": "I dropped Fable, Opus, and Sonnet into a startup's worst weeks.",
-      "url": "https://elyro.ai/blog/claude-fable-opus-sonnet-as-a-ceos-assistant",
-      "summary": "A fundraise, a salesperson who quit, a number that doesn&#39;t add up. We dropped each model into the CEO&#39;s seat at that exact moment and watched what it caught and what it missed.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-15T22:21:45Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 17,
-      "author": "apte99",
-      "likes": 1,
-      "views": 0,
-      "retweets": 0,
-      "text": "A fundraise, a salesperson who quit, a number that doesn&#39;t add up. We dropped each model into the CEO&#39;s seat at that exact moment and watched what it caught and what it missed.",
-      "author_name": "apte99"
     },
     {
       "id": "50866944",
