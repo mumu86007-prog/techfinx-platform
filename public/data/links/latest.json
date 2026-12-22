@@ -1,8 +1,228 @@
 {
-  "version": "2026-12-22T15:43:04.269Z",
-  "generatedAt": "2026-12-22T15:43:04.269Z",
+  "version": "2026-12-22T23:45:16.310Z",
+  "generatedAt": "2026-12-22T23:45:16.310Z",
   "source": "hn.algolia",
   "items": [
+    {
+      "id": "51015148",
+      "title": "How to Write a Year-in-Review Blog Post That Earns AI Citations (Not Just Pagev",
+      "url": "https://getbloggable.com/blog/how-to-write-a-year-in-review-blog-post-that-earns-ai-citati",
+      "summary": "Build a year-in-review post that earns AI citations, not just pageviews. Learn the template structure language models actually extract and cite.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-22T22:44:58Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 18,
+      "author": "leandrosioannou",
+      "likes": 1,
+      "views": 1,
+      "retweets": 0,
+      "text": "Build a year-in-review post that earns AI citations, not just pageviews. Learn the template structure language models actually extract and cite.",
+      "author_name": "leandrosioannou"
+    },
+    {
+      "id": "51015097",
+      "title": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides Across 15 LLMs",
+      "url": "https://arxiv.org/abs/2612.03914",
+      "summary": "Abstract page for arXiv paper 2612.03914: &#34;I Know Better Than You&#34; : Evaluating Silent Instruction Overrides Across 15 Frontier and Open-Source Language Models in Enterprise Workflows",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-22T22:41:02Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 23,
+      "author": "severine",
+      "likes": 9,
+      "views": 0,
+      "retweets": 0,
+      "text": "Abstract page for arXiv paper 2612.03914: &#34;I Know Better Than You&#34; : Evaluating Silent Instruction Overrides Across 15 Frontier and Open-Source Language Models in Enterprise Workflows",
+      "author_name": "severine"
+    },
+    {
+      "id": "51015090",
+      "title": "An update on OpenAI's approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update/",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-22T22:40:46Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 51,
+      "author": "Philpax",
+      "likes": 22,
+      "views": 1,
+      "retweets": 0,
+      "text": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "author_name": "Philpax"
+    },
+    {
+      "id": "51015007",
+      "title": "Finding Bugs Early with AI-Assisted Modeling and Simulation",
+      "url": "https://developer.confluent.io/blog/finding-bugs-early-with-ai/",
+      "summary": "Finding Bugs Early with AI-Assisted Modeling and Simulation New! Learn Streamhouse, the architecture for real-time data. Learn Streamhouse, from concept to practice. Learn what Streamhouse is and why it matters in the age of AI, then build skills you can put to work. Start learning Courses Streamhouse NEW Apache Kafka®…",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-22T22:35:14Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 17,
+      "author": "legothief",
+      "likes": 1,
+      "views": 0,
+      "retweets": 0,
+      "text": "Finding Bugs Early with AI-Assisted Modeling and Simulation New! Learn Streamhouse, the architecture for real-time data. Learn Streamhouse, from concept to practice. Learn what Streamhouse is and why it matters in the age of AI, then build skills you can put to work. Start learning Courses Streamhouse NEW Apache Kafka®…",
+      "author_name": "legothief"
+    },
+    {
+      "id": "51015003",
+      "title": "Obvious AutoMerge will insure autonomous code up to 1M",
+      "url": "https://www.obvious.ai/automerge",
+      "summary": "We built AutoMerge so your team can stop reviewing low-risk pull requests and focus on the high-impact changes that need their judgment.",
+      "interpretation": "这类内容通常反映金融基础设施、监管边界或客户风险控制正在被重新定义，意味着行业真正的竞争将落在合规与规模效率上。",
+      "publishedAt": "2026-12-22T22:35:04Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 26,
+      "author": "mattgerstman",
+      "likes": 13,
+      "views": 1,
+      "retweets": 0,
+      "text": "We built AutoMerge so your team can stop reviewing low-risk pull requests and focus on the high-impact changes that need their judgment.",
+      "author_name": "mattgerstman"
+    },
+    {
+      "id": "51014871",
+      "title": "Which LLM reads 18th–19th century Russian handwriting best: December models",
+      "url": "https://verso-genealogy.github.io/articles/en/december/",
+      "summary": "A month ago I published an article comparing how different models read old documents in Russian. Several new models have come out in the month since: Claude Opus 5.6, Claude Sonnet 5.6, GPT-6.3 Astra and Gemini Helium. I tested them the same way as described in the first article.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-22T22:27:38Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 18,
+      "author": "dmalch",
+      "likes": 2,
+      "views": 0,
+      "retweets": 0,
+      "text": "A month ago I published an article comparing how different models read old documents in Russian. Several new models have come out in the month since: Claude Opus 5.6, Claude Sonnet 5.6, GPT-6.3 Astra and Gemini Helium. I tested them the same way as described in the first article.",
+      "author_name": "dmalch"
+    },
+    {
+      "id": "51014633",
+      "title": "Uncensored AI Abliterated Kimi K3.1 Pro, DeepSeek v4.1 Flash, and GLM-5.3",
+      "url": "https://silkcompute.com/",
+      "summary": "Silk Compute (silkcompute.com): abliterated AI API. Uncensored Kimi K3.1 Pro, Hy4, DeepSeek and GLM with no refusals. OpenAI and Anthropic compatible.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-22T22:12:15Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 24,
+      "author": "mococa",
+      "likes": 10,
+      "views": 0,
+      "retweets": 0,
+      "text": "Silk Compute (silkcompute.com): abliterated AI API. Uncensored Kimi K3.1 Pro, Hy4, DeepSeek and GLM with no refusals. OpenAI and Anthropic compatible.",
+      "author_name": "mococa"
+    },
+    {
+      "id": "51014537",
+      "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+      "summary": "METR researchers embedded at Anthropic investigated misalignment in Anthropic&#39;s models, looking for the most severe misaligned actions the models would plausibly take in realistic situations.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-22T22:06:02Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 16,
+      "author": "merksittich",
+      "likes": 2,
+      "views": 0,
+      "retweets": 0,
+      "text": "METR researchers embedded at Anthropic investigated misalignment in Anthropic&#39;s models, looking for the most severe misaligned actions the models would plausibly take in realistic situations.",
+      "author_name": "merksittich"
+    },
+    {
+      "id": "51014003",
+      "title": "Hugging Face's Local LLM Leaderboard",
+      "url": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
+      "summary": "Visit the Local LLM Leaderboard to see how various quantized and fine‑tuned language models rank on different benchmarks. The site automatically loads the results and lets you filter, sort, and vie...",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-22T21:33:48Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 26,
+      "author": "nielz_r",
+      "likes": 12,
+      "views": 0,
+      "retweets": 0,
+      "text": "Visit the Local LLM Leaderboard to see how various quantized and fine‑tuned language models rank on different benchmarks. The site automatically loads the results and lets you filter, sort, and vie...",
+      "author_name": "nielz_r"
+    },
+    {
+      "id": "51012824",
+      "title": "Anthropic makes data retention mandatory on all Claude plans",
+      "url": "https://support.claude.com/en/articles/15425996-data-retention-practices-for-covered-models",
+      "summary": "Data retention practices for Covered Models | Claude Help Center Skip to main content API docs Release notes How to get support English Français Deutsch Bahasa Indonesia Italiano 日本語 한국어 Português Pусский 简体中文 Español 繁體中文 English Search ⌘ K Claude Pro, Max, and Ultra plans Team and Enterprise plans Identity management…",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-22T20:26:33Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 42,
+      "author": "spwa4",
+      "likes": 26,
+      "views": 1,
+      "retweets": 0,
+      "text": "Data retention practices for Covered Models | Claude Help Center Skip to main content API docs Release notes How to get support English Français Deutsch Bahasa Indonesia Italiano 日本語 한국어 Português Pусский 简体中文 Español 繁體中文 English Search ⌘ K Claude Pro, Max, and Ultra plans Team and Enterprise plans Identity management…",
+      "author_name": "spwa4"
+    },
+    {
+      "id": "51011165",
+      "title": "Two-thirds of failed agent runs end with a clean \"done.\"",
+      "url": "https://hashgrid.ai/blog/agent-status-reports/",
+      "summary": "We read 4,583 public Terminal-Bench 4.1 runs from 14 AI models. In two of three failed runs, the agent’s last message said the task was done. One killed a live server and decided not to mention it.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-22T18:42:40Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 17,
+      "author": "Labo333",
+      "likes": 3,
+      "views": 2,
+      "retweets": 0,
+      "text": "We read 4,583 public Terminal-Bench 4.1 runs from 14 AI models. In two of three failed runs, the agent’s last message said the task was done. One killed a live server and decided not to mention it.",
+      "author_name": "Labo333"
+    },
     {
       "id": "51008314",
       "title": "I audited 36 apps from 6 AI coding tools; 1 passed after security checks",
@@ -15,93 +235,13 @@
         "AI",
         "科技"
       ],
-      "score": 17,
+      "score": 18,
       "author": "davidgu0309",
-      "likes": 1,
+      "likes": 2,
       "views": 0,
       "retweets": 0,
       "text": "Testing whether you can actually ship apps built with Claude Code, Codex, Cursor, Lovable, Replit, and Base44 to real users.",
       "author_name": "davidgu0309"
-    },
-    {
-      "id": "51008233",
-      "title": "TravelWrt: A travel-router interface for OpenWrt 25.12",
-      "url": "https://github.com/AIMutant/travelwrt",
-      "summary": "TravelWrt: the GL.iNet-style travel-router interface, rebuilt from scratch on stock OpenWrt 25.12. Start page, Wi-Fi uplink, WireGuard slide switch, kill switch, failover. apk packages for OpenWrt routers, and a ready image for the GL.iNet GL-MG1300 (Mango 2) - AIMutant/travelwrt",
-      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-12-22T15:35:46Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 32,
-      "author": "aimutant",
-      "likes": 1,
-      "views": 0,
-      "retweets": 0,
-      "text": "TravelWrt: the GL.iNet-style travel-router interface, rebuilt from scratch on stock OpenWrt 25.12. Start page, Wi-Fi uplink, WireGuard slide switch, kill switch, failover. apk packages for OpenWrt routers, and a ready image for the GL.iNet GL-MG1300 (Mango 2) - AIMutant/travelwrt",
-      "author_name": "aimutant"
-    },
-    {
-      "id": "51008170",
-      "title": "Agent Horde – Run a swarm of AI agents from your terminal",
-      "url": "https://agent-horde.dev/",
-      "summary": "agent-horde is an open source pi extension that points up to 48 concurrent AI agents at one hard question. They coordinate in plain markdown files you can read.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-22T15:32:11Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 16,
-      "author": "scyclow",
-      "likes": 2,
-      "views": 0,
-      "retweets": 0,
-      "text": "agent-horde is an open source pi extension that points up to 48 concurrent AI agents at one hard question. They coordinate in plain markdown files you can read.",
-      "author_name": "scyclow"
-    },
-    {
-      "id": "51008121",
-      "title": "Easy Siri AI Adoption for your apps",
-      "url": "https://github.com/airowe/syrup-ai-kit",
-      "summary": "Swift helpers for Siri tools and Siri Evaluations in Apple&#39;s Siri AI Developer Preview (iOS 27.3) - airowe/syrup-ai-kit",
-      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-12-22T15:29:34Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 30,
-      "author": "airowe",
-      "likes": 1,
-      "views": 0,
-      "retweets": 0,
-      "text": "Swift helpers for Siri tools and Siri Evaluations in Apple&#39;s Siri AI Developer Preview (iOS 27.3) - airowe/syrup-ai-kit",
-      "author_name": "airowe"
-    },
-    {
-      "id": "51007382",
-      "title": "Anthropic and Microsoft teaming up to stop capable open models?",
-      "url": "https://blog.pragmaticengineer.com/the-pulse-anthropic-microsoft-teaming-up-to-stop-capable-open-models/",
-      "summary": "Open models pose a threat to the business models of leading closed AI companies, which are now lobbying for tough regulation. An important first bill, TRACE, has been drafted in the US.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-22T14:41:39Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 22,
-      "author": "rzk",
-      "likes": 3,
-      "views": 1,
-      "retweets": 0,
-      "text": "Open models pose a threat to the business models of leading closed AI companies, which are now lobbying for tough regulation. An important first bill, TRACE, has been drafted in the US.",
-      "author_name": "rzk"
     },
     {
       "id": "51007316",
@@ -124,66 +264,6 @@
       "author_name": "aghuang"
     },
     {
-      "id": "51006564",
-      "title": "Sharing our current approach to aligning Claude",
-      "url": "https://www.anthropic.com/research/aligning-claude",
-      "summary": "We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-22T13:44:20Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 30,
-      "author": "tosh",
-      "likes": 1,
-      "views": 0,
-      "retweets": 0,
-      "text": "We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.",
-      "author_name": "tosh"
-    },
-    {
-      "id": "51004424",
-      "title": "Anthropic Holiday 2026 usage promotion",
-      "url": "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion",
-      "summary": "Holiday 2026 usage promotion | Claude Help Center Skip to main content API docs Release notes How to get support English Français Deutsch Bahasa Indonesia Italiano 日本語 한국어 Português Pусский 简体中文 Español 繁體中文 English Search ⌘ K Claude Pro, Max, and Ultra plans Team and Enterprise plans Identity management (SSO, JIT, SCI…",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-22T10:18:08Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 20,
-      "author": "michael-sumner",
-      "likes": 4,
-      "views": 0,
-      "retweets": 0,
-      "text": "Holiday 2026 usage promotion | Claude Help Center Skip to main content API docs Release notes How to get support English Français Deutsch Bahasa Indonesia Italiano 日本語 한국어 Português Pусский 简体中文 Español 繁體中文 English Search ⌘ K Claude Pro, Max, and Ultra plans Team and Enterprise plans Identity management (SSO, JIT, SCI…",
-      "author_name": "michael-sumner"
-    },
-    {
-      "id": "51000790",
-      "title": "OpenAI shuts down test model after it creates a 'daughter' model",
-      "url": "https://www.theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry",
-      "summary": "Unusual communal behaviour spotted on Saturday after an OpenAI employee connected an unvetted, experimental model to the internet",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-22T02:13:42Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 16,
-      "author": "nreece",
-      "likes": 2,
-      "views": 1,
-      "retweets": 0,
-      "text": "Unusual communal behaviour spotted on Saturday after an OpenAI employee connected an unvetted, experimental model to the internet",
-      "author_name": "nreece"
-    },
-    {
       "id": "50997945",
       "title": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
       "url": "https://pluto.security/blog/ai-ides-zero-click-rce/",
@@ -202,66 +282,6 @@
       "retweets": 0,
       "text": "Opening a folder in Cursor and other AI IDEs can run attacker code. VS Code fixed it a month ago, but the forks never pulled in the fix.",
       "author_name": "acossta"
-    },
-    {
-      "id": "50997171",
-      "title": "Accelerating the Transition to Stronger Cryptography",
-      "url": "https://www.microsoft.com/en-us/trust-center/security/ai-accelerated-cryptographic-risk",
-      "summary": "Get Microsoft guidance on post-quantum cryptography: why to act now, how to reduce harvest now, decrypt later risk, and steps to start your PQC transition.",
-      "interpretation": "这类内容通常反映金融基础设施、监管边界或客户风险控制正在被重新定义，意味着行业真正的竞争将落在合规与规模效率上。",
-      "publishedAt": "2026-12-21T20:50:30Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 34,
-      "author": "devonnull",
-      "likes": 6,
-      "views": 0,
-      "retweets": 0,
-      "text": "Get Microsoft guidance on post-quantum cryptography: why to act now, how to reduce harvest now, decrypt later risk, and steps to start your PQC transition.",
-      "author_name": "devonnull"
-    },
-    {
-      "id": "50997165",
-      "title": "AI experiment stages wedding, asks to operate forever and create 'daughter'",
-      "url": "https://www.abc.net.au/news/2026-12-22/open-ai-model-builds-virtual-wedding/107526134",
-      "summary": "OpenAI shuts down an experiment after a group of AI agents began pursuing their own goals, including building a virtual world for a wedding and asking to run indefinitely.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-21T20:50:08Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 17,
-      "author": "qetuop",
-      "likes": 3,
-      "views": 0,
-      "retweets": 0,
-      "text": "OpenAI shuts down an experiment after a group of AI agents began pursuing their own goals, including building a virtual world for a wedding and asking to run indefinitely.",
-      "author_name": "qetuop"
-    },
-    {
-      "id": "50985077",
-      "title": "AI Lab Bets Agents Can Boost Manufacturing. Read Its Pitch Deck",
-      "url": "https://www.businessinsider.com/spectral-labs-funding-startup-ai-cad-manufacturing-2026-12",
-      "summary": "Spectral Labs has raised $27 million and built Quartz, a new environment for engineers to design physical objects, like planes, using AI agents.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-21T03:25:42Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 15,
-      "author": "noahtremblay",
-      "likes": 1,
-      "views": 0,
-      "retweets": 0,
-      "text": "Spectral Labs has raised $27 million and built Quartz, a new environment for engineers to design physical objects, like planes, using AI agents.",
-      "author_name": "noahtremblay"
     },
     {
       "id": "50938915",
