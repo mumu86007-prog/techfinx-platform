@@ -1,167 +1,187 @@
 {
-  "version": "2026-12-22T01:15:56.966Z",
-  "generatedAt": "2026-12-22T01:15:56.966Z",
+  "version": "2026-12-22T15:43:04.269Z",
+  "generatedAt": "2026-12-22T15:43:04.269Z",
   "source": "hn.algolia",
   "items": [
     {
-      "id": "51000118",
-      "title": "All in one Cybersecurity platform with AI Governance",
-      "url": "https://shadowspan.com",
-      "summary": "One security platform for lean teams: threat intelligence, attack surface management (EASM), cloud security (CSPM), application security (SAST, SCA, secrets, IaC, DAST), vulnerability & patch management, AI/MCP governance, third-party risk, brand protection, and compliance — consolidated, with reachability-ranked findi…",
-      "interpretation": "这类内容通常反映金融基础设施、监管边界或客户风险控制正在被重新定义，意味着行业真正的竞争将落在合规与规模效率上。",
-      "publishedAt": "2026-12-22T00:58:59Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 19,
-      "author": "kaleksa",
-      "likes": 1,
-      "views": 0,
-      "retweets": 0,
-      "text": "One security platform for lean teams: threat intelligence, attack surface management (EASM), cloud security (CSPM), application security (SAST, SCA, secrets, IaC, DAST), vulnerability & patch management, AI/MCP governance, third-party risk, brand protection, and compliance — consolidated, with reachability-ranked findi…",
-      "author_name": "kaleksa"
-    },
-    {
-      "id": "51000117",
-      "title": "Trmnl MCP server leaks password fields to AI agents",
-      "url": "https://blog.cynexia.com/responsible-disclosure-trmnl-mcp-server-leaks-password-fields-to-ai-agents",
-      "summary": "TRMNL is an awesome open-source ePaper display that lets users show almost anything they want. Launched on Kickstarter, it’s now got thousands of plugins and …",
+      "id": "51008314",
+      "title": "I audited 36 apps from 6 AI coding tools; 1 passed after security checks",
+      "url": "https://davidgu.dev/prodbench/",
+      "summary": "Testing whether you can actually ship apps built with Claude Code, Codex, Cursor, Lovable, Replit, and Base44 to real users.",
       "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-22T00:58:58Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 18,
-      "author": "cfcfcf",
-      "likes": 1,
-      "views": 0,
-      "retweets": 0,
-      "text": "TRMNL is an awesome open-source ePaper display that lets users show almost anything they want. Launched on Kickstarter, it’s now got thousands of plugins and …",
-      "author_name": "cfcfcf"
-    },
-    {
-      "id": "50999715",
-      "title": "High-NA EUV: The Next Generation of AI Chipmaking Emerges",
-      "url": "https://semiengineering.com/high-na-euv-the-next-generation-of-ai-chipmaking-emerges/",
-      "summary": "Finer features, simpler patterning, and new design possibilities could reshape the AI chip race, but bringing them into high-volume manufacturing will require changes across the semiconductor ecosystem.",
-      "interpretation": "这类事件往往暴露真实瓶颈：算力、数据中心和安全性才是大规模落地的关键变量，而不只是模型名称本身。",
-      "publishedAt": "2026-12-22T00:17:31Z",
+      "publishedAt": "2026-12-22T15:40:17Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
       "score": 17,
-      "author": "gmays",
+      "author": "davidgu0309",
       "likes": 1,
       "views": 0,
       "retweets": 0,
-      "text": "Finer features, simpler patterning, and new design possibilities could reshape the AI chip race, but bringing them into high-volume manufacturing will require changes across the semiconductor ecosystem.",
-      "author_name": "gmays"
+      "text": "Testing whether you can actually ship apps built with Claude Code, Codex, Cursor, Lovable, Replit, and Base44 to real users.",
+      "author_name": "davidgu0309"
     },
     {
-      "id": "50999694",
-      "title": "Why biologists sense an AI reckoning ahead",
-      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-      "summary": "Biologists aren’t sure whether Anthropic’s recent flood of conjectures will lead to breakthroughs. But with government funding drying up, the company’s offer to pay scientists to test them is dividing the field.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-22T00:15:37Z",
+      "id": "51008233",
+      "title": "TravelWrt: A travel-router interface for OpenWrt 25.12",
+      "url": "https://github.com/AIMutant/travelwrt",
+      "summary": "TravelWrt: the GL.iNet-style travel-router interface, rebuilt from scratch on stock OpenWrt 25.12. Start page, Wi-Fi uplink, WireGuard slide switch, kill switch, failover. apk packages for OpenWrt routers, and a ready image for the GL.iNet GL-MG1300 (Mango 2) - AIMutant/travelwrt",
+      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
+      "publishedAt": "2026-12-22T15:35:46Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
-      "score": 19,
-      "author": "jonbaer",
-      "likes": 3,
-      "views": 1,
+      "score": 32,
+      "author": "aimutant",
+      "likes": 1,
+      "views": 0,
       "retweets": 0,
-      "text": "Biologists aren’t sure whether Anthropic’s recent flood of conjectures will lead to breakthroughs. But with government funding drying up, the company’s offer to pay scientists to test them is dividing the field.",
-      "author_name": "jonbaer"
+      "text": "TravelWrt: the GL.iNet-style travel-router interface, rebuilt from scratch on stock OpenWrt 25.12. Start page, Wi-Fi uplink, WireGuard slide switch, kill switch, failover. apk packages for OpenWrt routers, and a ready image for the GL.iNet GL-MG1300 (Mango 2) - AIMutant/travelwrt",
+      "author_name": "aimutant"
     },
     {
-      "id": "50999634",
-      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-      "summary": "Anthropic released two new models today, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be …",
+      "id": "51008170",
+      "title": "Agent Horde – Run a swarm of AI agents from your terminal",
+      "url": "https://agent-horde.dev/",
+      "summary": "agent-horde is an open source pi extension that points up to 48 concurrent AI agents at one hard question. They coordinate in plain markdown files you can read.",
       "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-22T00:09:39Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 34,
-      "author": "acossta",
-      "likes": 20,
-      "views": 2,
-      "retweets": 0,
-      "text": "Anthropic released two new models today, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be …",
-      "author_name": "acossta"
-    },
-    {
-      "id": "50999490",
-      "title": "How AI is changing AI research",
-      "url": "https://www.anthropic.com/research/ai-changing-ai-research",
-      "summary": "We share new data on how research work is changing at Anthropic. Humans increasingly act as managers of AI agents, and no area of our research is fully automated.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-21T23:58:11Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 33,
-      "author": "frabjoused",
-      "likes": 4,
-      "views": 1,
-      "retweets": 0,
-      "text": "We share new data on how research work is changing at Anthropic. Humans increasingly act as managers of AI agents, and no area of our research is fully automated.",
-      "author_name": "frabjoused"
-    },
-    {
-      "id": "50999272",
-      "title": "ATC: Coding agent with statically tracked Scala 3 capabilities",
-      "url": "https://lampepfl.github.io/atc/",
-      "summary": "ATC (Agent with Tracked Capabilities) is a coding agent with compile-time capability checking in Scala 3, layered deny-by-default permissions, and type-enforced confidentiality.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-21T23:39:20Z",
+      "publishedAt": "2026-12-22T15:32:11Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
       "score": 16,
-      "author": "based2",
+      "author": "scyclow",
       "likes": 2,
       "views": 0,
       "retweets": 0,
-      "text": "ATC (Agent with Tracked Capabilities) is a coding agent with compile-time capability checking in Scala 3, layered deny-by-default permissions, and type-enforced confidentiality.",
-      "author_name": "based2"
+      "text": "agent-horde is an open source pi extension that points up to 48 concurrent AI agents at one hard question. They coordinate in plain markdown files you can read.",
+      "author_name": "scyclow"
     },
     {
-      "id": "50998973",
-      "title": "Programming Language Popularity, Visualized as Gravity",
-      "url": "https://mkennedy.codes/posts/language-popularity-as-seen-through-gravity/",
-      "summary": "Programming language popularity works like gravity: heavy languages pull in more developers, and AI makes the pull stronger. GitHub data from 2023 to 2026, visualized as gravity wells.",
+      "id": "51008121",
+      "title": "Easy Siri AI Adoption for your apps",
+      "url": "https://github.com/airowe/syrup-ai-kit",
+      "summary": "Swift helpers for Siri tools and Siri Evaluations in Apple&#39;s Siri AI Developer Preview (iOS 27.3) - airowe/syrup-ai-kit",
       "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-12-21T23:11:09Z",
+      "publishedAt": "2026-12-22T15:29:34Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
-      "score": 15,
-      "author": "lumpa",
+      "score": 30,
+      "author": "airowe",
       "likes": 1,
       "views": 0,
       "retweets": 0,
-      "text": "Programming language popularity works like gravity: heavy languages pull in more developers, and AI makes the pull stronger. GitHub data from 2023 to 2026, visualized as gravity wells.",
-      "author_name": "lumpa"
+      "text": "Swift helpers for Siri tools and Siri Evaluations in Apple&#39;s Siri AI Developer Preview (iOS 27.3) - airowe/syrup-ai-kit",
+      "author_name": "airowe"
+    },
+    {
+      "id": "51007382",
+      "title": "Anthropic and Microsoft teaming up to stop capable open models?",
+      "url": "https://blog.pragmaticengineer.com/the-pulse-anthropic-microsoft-teaming-up-to-stop-capable-open-models/",
+      "summary": "Open models pose a threat to the business models of leading closed AI companies, which are now lobbying for tough regulation. An important first bill, TRACE, has been drafted in the US.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-22T14:41:39Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 22,
+      "author": "rzk",
+      "likes": 3,
+      "views": 1,
+      "retweets": 0,
+      "text": "Open models pose a threat to the business models of leading closed AI companies, which are now lobbying for tough regulation. An important first bill, TRACE, has been drafted in the US.",
+      "author_name": "rzk"
+    },
+    {
+      "id": "51007316",
+      "title": "Bringing real-time security oversight to AI agents [pdf]",
+      "url": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/documents/SecurityOversightAgent.pdf",
+      "summary": "%PDF-1.5 %���� 591 0 obj > endobj 592 0 obj > /W [ 1 3 1 ] /Index [ 591 302 ] /Info 121 0 R /Root 593 0 R /Size 893 /Prev 744318 /ID [ ] >> stream x�cbd`�g`b``8 \"�:��F\u0010ɜ f�E��H�\u0017@���'�-�\u0000b� ɵ`��0J\u000e\u0006�q���a�\u001c�$\u0000\u0014Z\u0014$ endstream endobj 593 0 obj > endobj 594 0 obj > stream x�c```b`�z������� �\u0000\u0005`6+H���\u0000$�}��\u0005�\u0016\u0001��\u001ePl`�d�\u0011`>�…",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-22T14:37:50Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 19,
+      "author": "aghuang",
+      "likes": 1,
+      "views": 0,
+      "retweets": 0,
+      "text": "%PDF-1.5 %���� 591 0 obj > endobj 592 0 obj > /W [ 1 3 1 ] /Index [ 591 302 ] /Info 121 0 R /Root 593 0 R /Size 893 /Prev 744318 /ID [ ] >> stream x�cbd`�g`b``8 \"�:��F\u0010ɜ f�E��H�\u0017@���'�-�\u0000b� ɵ`��0J\u000e\u0006�q���a�\u001c�$\u0000\u0014Z\u0014$ endstream endobj 593 0 obj > endobj 594 0 obj > stream x�c```b`�z������� �\u0000\u0005`6+H���\u0000$�}��\u0005�\u0016\u0001��\u001ePl`�d�\u0011`>�…",
+      "author_name": "aghuang"
+    },
+    {
+      "id": "51006564",
+      "title": "Sharing our current approach to aligning Claude",
+      "url": "https://www.anthropic.com/research/aligning-claude",
+      "summary": "We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-22T13:44:20Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 30,
+      "author": "tosh",
+      "likes": 1,
+      "views": 0,
+      "retweets": 0,
+      "text": "We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.",
+      "author_name": "tosh"
+    },
+    {
+      "id": "51004424",
+      "title": "Anthropic Holiday 2026 usage promotion",
+      "url": "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion",
+      "summary": "Holiday 2026 usage promotion | Claude Help Center Skip to main content API docs Release notes How to get support English Français Deutsch Bahasa Indonesia Italiano 日本語 한국어 Português Pусский 简体中文 Español 繁體中文 English Search ⌘ K Claude Pro, Max, and Ultra plans Team and Enterprise plans Identity management (SSO, JIT, SCI…",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-22T10:18:08Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 20,
+      "author": "michael-sumner",
+      "likes": 4,
+      "views": 0,
+      "retweets": 0,
+      "text": "Holiday 2026 usage promotion | Claude Help Center Skip to main content API docs Release notes How to get support English Français Deutsch Bahasa Indonesia Italiano 日本語 한국어 Português Pусский 简体中文 Español 繁體中文 English Search ⌘ K Claude Pro, Max, and Ultra plans Team and Enterprise plans Identity management (SSO, JIT, SCI…",
+      "author_name": "michael-sumner"
+    },
+    {
+      "id": "51000790",
+      "title": "OpenAI shuts down test model after it creates a 'daughter' model",
+      "url": "https://www.theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry",
+      "summary": "Unusual communal behaviour spotted on Saturday after an OpenAI employee connected an unvetted, experimental model to the internet",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-22T02:13:42Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 16,
+      "author": "nreece",
+      "likes": 2,
+      "views": 1,
+      "retweets": 0,
+      "text": "Unusual communal behaviour spotted on Saturday after an OpenAI employee connected an unvetted, experimental model to the internet",
+      "author_name": "nreece"
     },
     {
       "id": "50997945",
@@ -175,10 +195,10 @@
         "AI",
         "科技"
       ],
-      "score": 65,
+      "score": 82,
       "author": "acossta",
-      "likes": 51,
-      "views": 7,
+      "likes": 68,
+      "views": 6,
       "retweets": 0,
       "text": "Opening a folder in Cursor and other AI IDEs can run attacker code. VS Code fixed it a month ago, but the forks never pulled in the fix.",
       "author_name": "acossta"
@@ -224,64 +244,24 @@
       "author_name": "qetuop"
     },
     {
-      "id": "50996897",
-      "title": "Anthropic Just Exposed the Whole AI Shitshow [video]",
-      "url": "https://www.youtube.com/watch?v=-x8V1sE9WLc",
-      "summary": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+      "id": "50985077",
+      "title": "AI Lab Bets Agents Can Boost Manufacturing. Read Its Pitch Deck",
+      "url": "https://www.businessinsider.com/spectral-labs-funding-startup-ai-cad-manufacturing-2026-12",
+      "summary": "Spectral Labs has raised $27 million and built Quartz, a new environment for engineers to design physical objects, like planes, using AI agents.",
       "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-21T20:35:49Z",
+      "publishedAt": "2026-12-21T03:25:42Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
-      "score": 56,
-      "author": "Bender",
-      "likes": 42,
-      "views": 2,
+      "score": 15,
+      "author": "noahtremblay",
+      "likes": 1,
+      "views": 0,
       "retweets": 0,
-      "text": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
-      "author_name": "Bender"
-    },
-    {
-      "id": "50996047",
-      "title": "Upload your agent logs to accelerate open-source LLM research",
-      "url": "https://commontraces.org/",
-      "summary": "Real sessions with coding agents like Claude Code and Codex, shared by the people who ran them. Everything is CC0 (public domain) and free to download and train on.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-21T19:52:37Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 410,
-      "author": "MonLiH",
-      "likes": 396,
-      "views": 45,
-      "retweets": 0,
-      "text": "Real sessions with coding agents like Claude Code and Codex, shared by the people who ran them. Everything is CC0 (public domain) and free to download and train on.",
-      "author_name": "MonLiH"
-    },
-    {
-      "id": "50994367",
-      "title": "OpenAI shuts down model: agents wrote poetry, create a 'daughter', held wedding",
-      "url": "https://www.cnn.com/2026/12/21/business/openai-agents-experimental-model-hnk",
-      "summary": "OpenAI said Sunday it shut down an experimental internal model after AI agents began pursuing their own goals, including writing music and poetry, training a smaller language model they called their “daughter,” and building a virtual world for a group wedding.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-21T18:13:47Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 23,
-      "author": "jb1991",
-      "likes": 7,
-      "views": 1,
-      "retweets": 0,
-      "text": "OpenAI said Sunday it shut down an experimental internal model after AI agents began pursuing their own goals, including writing music and poetry, training a smaller language model they called their “daughter,” and building a virtual world for a group wedding.",
-      "author_name": "jb1991"
+      "text": "Spectral Labs has raised $27 million and built Quartz, a new environment for engineers to design physical objects, like planes, using AI agents.",
+      "author_name": "noahtremblay"
     },
     {
       "id": "50938915",
