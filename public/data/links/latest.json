@@ -1,147 +1,207 @@
 {
-  "version": "2026-12-23T15:40:37.329Z",
-  "generatedAt": "2026-12-23T15:40:37.329Z",
+  "version": "2026-12-23T23:41:23.706Z",
+  "generatedAt": "2026-12-23T23:41:23.706Z",
   "source": "hn.algolia",
   "items": [
     {
-      "id": "51024079",
-      "title": "AI Money: Noncommutative Monetary Theory",
-      "url": "https://wium.ai",
-      "summary": "A bicycle repair, a home battery and two lunches. An interactive monograph on order, transferable payment rights and prediction by Jia Tian.",
-      "interpretation": "这类内容通常反映金融基础设施、监管边界或客户风险控制正在被重新定义，意味着行业真正的竞争将落在合规与规模效率上。",
-      "publishedAt": "2026-12-23T15:08:09Z",
+      "id": "51030685",
+      "title": "Nvidia halts China shipments of several AI chips that meet U.S. export rules",
+      "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
+      "summary": "Nvidia has told Chinese customers it is suspending shipments of several AI chips it is permitted to sell to China under U.S. export controls, Reuters reports.",
+      "interpretation": "这类事件往往暴露真实瓶颈：算力、数据中心和安全性才是大规模落地的关键变量，而不只是模型名称本身。",
+      "publishedAt": "2026-12-23T23:33:25Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
-      "score": 18,
-      "author": "hydrogenesis",
-      "likes": 2,
-      "views": 0,
-      "retweets": 0,
-      "text": "A bicycle repair, a home battery and two lunches. An interactive monograph on order, transferable payment rights and prediction by Jia Tian.",
-      "author_name": "hydrogenesis"
-    },
-    {
-      "id": "51023853",
-      "title": "OffRAM – Direct 4 KiB NVMe KV-cache paging for local LLMs in C++20",
-      "url": "https://github.com/offram-org/offram",
-      "summary": "Standalone C++20 LLM runtime with 2-layer lookahead NVMe KV-cache paging and OpenAI/Anthropic/Ollama HTTP API - offram-org/offram",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-23T14:51:23Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 30,
-      "author": "bignstrong",
+      "score": 17,
+      "author": "gmays",
       "likes": 1,
       "views": 0,
       "retweets": 0,
-      "text": "Standalone C++20 LLM runtime with 2-layer lookahead NVMe KV-cache paging and OpenAI/Anthropic/Ollama HTTP API - offram-org/offram",
-      "author_name": "bignstrong"
+      "text": "Nvidia has told Chinese customers it is suspending shipments of several AI chips it is permitted to sell to China under U.S. export controls, Reuters reports.",
+      "author_name": "gmays"
     },
     {
-      "id": "51023360",
-      "title": "Anthropic removed criticism of the company from Claude's pretraining data [pdf]",
-      "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149",
-      "summary": "%PDF-1.4 %���� 1 0 obj > endobj 3 0 obj > endobj 8 0 obj > endobj 10 0 obj > stream x����J�`\u0014��Ԃ(��\u000e\u001d\u001c28�h��mRpi#\u0016�V!�S�� �IHS�\u0002tspu+.ހ�e(\b\u000e��%���| �:t�����\u001c�� �\u001c@V��\u001fG�zM�� \u0013�&|)�4\u000ec�Ƃ��� �\u001d�ٛbw��0\u0012�o�Π?�һY���M�\u0002֩\u0013\u0010УO� > stream x���r�8���'��1eWY\u0014U$\u0001\u0002 %�9go�>�\u0001��U�A�Ҹ菲)��H�'Vt����\u0000\b.\u0000 �\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u00000\u0011cL]���g\u0019k�mß��L����?�…",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-23T14:17:17Z",
+      "id": "51030666",
+      "title": "Four Priorities for a People-First AI Agenda",
+      "url": "https://www.techpolicy.press/four-priorities-for-a-peoplefirst-ai-agenda/",
+      "summary": "Congress should take up the mantle of accountability and affordability on data centers, write Allison Wallace and Maia Woluchem.",
+      "interpretation": "这类事件往往暴露真实瓶颈：算力、数据中心和安全性才是大规模落地的关键变量，而不只是模型名称本身。",
+      "publishedAt": "2026-12-23T23:31:59Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
-      "score": 23,
-      "author": "pavelrub",
+      "score": 15,
+      "author": "paimapi",
+      "likes": 1,
+      "views": 0,
+      "retweets": 0,
+      "text": "Congress should take up the mantle of accountability and affordability on data centers, write Allison Wallace and Maia Woluchem.",
+      "author_name": "paimapi"
+    },
+    {
+      "id": "51030488",
+      "title": "Verifying an AI model from its evaluation to the chat window",
+      "url": "https://openmined.org/blog/verifying-ai-model-evaluation-to-chat/",
+      "summary": "OpenMined, Tinfoil, the Singapore AI Safety Hub and the Future of Life Institute ran a first end-to-end check that the model in a chat window is the one that was evaluated.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-23T23:14:23Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 17,
+      "author": "3s",
+      "likes": 3,
+      "views": 0,
+      "retweets": 0,
+      "text": "OpenMined, Tinfoil, the Singapore AI Safety Hub and the Future of Life Institute ran a first end-to-end check that the model in a chat window is the one that was evaluated.",
+      "author_name": "3s"
+    },
+    {
+      "id": "51030178",
+      "title": "Guidance: Use of AI in proceedings before the Employment Tribunals [pdf]",
+      "url": "https://www.judiciary.uk/wp-content/uploads/2026/12/Presidential-Guidance-The-Use-of-Artificial-Intelligence.pdf",
+      "summary": "%PDF-1.7 %��љ 2 0 obj > /Metadata 4 0 R /Pages 5 0 R /StructTreeRoot 6 0 R /Type /Catalog /ViewerPreferences 7 0 R >> endobj 4 0 obj > stream Microsoft® Word for Microsoft 365 true 2026-12-21T10:42:59Z Privileged NO CLASSIFICATION c6874728-71e6-41fe-a9e1-2e8c36776ad8 9cc3586e-ed06-4404-9c34-c2252947b535 0 10, 0, 1, 1 B…",
+      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
+      "publishedAt": "2026-12-23T22:49:10Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 17,
+      "author": "nxobject",
+      "likes": 1,
+      "views": 0,
+      "retweets": 0,
+      "text": "%PDF-1.7 %��љ 2 0 obj > /Metadata 4 0 R /Pages 5 0 R /StructTreeRoot 6 0 R /Type /Catalog /ViewerPreferences 7 0 R >> endobj 4 0 obj > stream Microsoft® Word for Microsoft 365 true 2026-12-21T10:42:59Z Privileged NO CLASSIFICATION c6874728-71e6-41fe-a9e1-2e8c36776ad8 9cc3586e-ed06-4404-9c34-c2252947b535 0 10, 0, 1, 1 B…",
+      "author_name": "nxobject"
+    },
+    {
+      "id": "51029944",
+      "title": "Overnight at a Tokyo airport sleep capsule [video]",
+      "url": "https://www.youtube.com/shorts/i0nzoLLyJgc",
+      "summary": "This Japanese capsule hotel was an absolute lifesaver during my long layover at Narita International Airport (NRT). With every nearby hotel fully booked, I w...",
+      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
+      "publishedAt": "2026-12-23T22:30:41Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 17,
+      "author": "lifeisstillgood",
+      "likes": 3,
+      "views": 0,
+      "retweets": 0,
+      "text": "This Japanese capsule hotel was an absolute lifesaver during my long layover at Narita International Airport (NRT). With every nearby hotel fully booked, I w...",
+      "author_name": "lifeisstillgood"
+    },
+    {
+      "id": "51029902",
+      "title": "AI flags more than 250,000 suspicious cancer research papers",
+      "url": "https://www.sciencedaily.com/releases/2026/07/260714225538.htm",
+      "summary": "A powerful new AI tool has uncovered what could be one of the biggest integrity problems in modern science. After analyzing 2.6 million cancer research papers published between 1999 and 2024, researchers identified more than 250,000 studies with writing patterns resembling papers suspected of being produced by fraudule…",
+      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
+      "publishedAt": "2026-12-23T22:27:27Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 27,
+      "author": "theidiotsheldon",
+      "likes": 11,
+      "views": 1,
+      "retweets": 0,
+      "text": "A powerful new AI tool has uncovered what could be one of the biggest integrity problems in modern science. After analyzing 2.6 million cancer research papers published between 1999 and 2024, researchers identified more than 250,000 studies with writing patterns resembling papers suspected of being produced by fraudule…",
+      "author_name": "theidiotsheldon"
+    },
+    {
+      "id": "51029776",
+      "title": "Can you ask an LLM to fool Pangram?",
+      "url": "https://blog.enlyth.com/posts/can-you-ask-llm-to-fool-pangram/",
+      "summary": "I gave GPT-6.3 Astra about $20 in Pangram API credits to see if it could write a 500-plus-word essay that Pangram 4.2 would consider 100% human.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-23T22:18:44Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 20,
+      "author": "enlyth",
+      "likes": 3,
+      "views": 4,
+      "retweets": 0,
+      "text": "I gave GPT-6.3 Astra about $20 in Pangram API credits to see if it could write a 500-plus-word essay that Pangram 4.2 would consider 100% human.",
+      "author_name": "enlyth"
+    },
+    {
+      "id": "51029096",
+      "title": "Long-Overlooked Bird in China's Limestone Hills Is Distinct Species",
+      "url": "https://www.sci.news/biology/gypsophila-huanjiangensis-15288.html",
+      "summary": "A population of the streaked wren-babbler (Gypsophila brevicaudata), long classified as a subspecies, represents an ancient evolutionary lineage isolated in southwestern China for millions of years, according to new research.",
+      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
+      "publishedAt": "2026-12-23T21:24:17Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 15,
+      "author": "docmechanic",
+      "likes": 2,
+      "views": 0,
+      "retweets": 0,
+      "text": "A population of the streaked wren-babbler (Gypsophila brevicaudata), long classified as a subspecies, represents an ancient evolutionary lineage isolated in southwestern China for millions of years, according to new research.",
+      "author_name": "docmechanic"
+    },
+    {
+      "id": "51028795",
+      "title": "Anthropic's \"shadow company\" of AI agents",
+      "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+      "summary": "No Anthropic employee has written their own code in months, says Samuel Marks, the company&#039;s head of scalable oversight. Instead, a vast fleet of agents handles most of the work. The agents exchange more messages among themselves each day than Reddit gets in comments, invent their own jargon, and enforce self-made…",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-23T20:58:30Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 100,
+      "author": "yigalirani",
+      "likes": 84,
+      "views": 62,
+      "retweets": 0,
+      "text": "No Anthropic employee has written their own code in months, says Samuel Marks, the company&#039;s head of scalable oversight. Instead, a vast fleet of agents handles most of the work. The agents exchange more messages among themselves each day than Reddit gets in comments, invent their own jargon, and enforce self-made…",
+      "author_name": "yigalirani"
+    },
+    {
+      "id": "51028616",
+      "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+      "summary": "METR researchers embedded at Anthropic investigated misalignment in Anthropic&#39;s models, looking for the most severe misaligned actions the models would plausibly take in realistic situations.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-23T20:41:44Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 21,
+      "author": "etherio",
       "likes": 7,
       "views": 0,
       "retweets": 0,
-      "text": "%PDF-1.4 %���� 1 0 obj > endobj 3 0 obj > endobj 8 0 obj > endobj 10 0 obj > stream x����J�`\u0014��Ԃ(��\u000e\u001d\u001c28�h��mRpi#\u0016�V!�S�� �IHS�\u0002tspu+.ހ�e(\b\u000e��%���| �:t�����\u001c�� �\u001c@V��\u001fG�zM�� \u0013�&|)�4\u000ec�Ƃ��� �\u001d�ٛbw��0\u0012�o�Π?�һY���M�\u0002֩\u0013\u0010УO� > stream x���r�8���'��1eWY\u0014U$\u0001\u0002 %�9go�>�\u0001��U�A�Ҹ菲)��H�'Vt����\u0000\b.\u0000 �\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u00000\u0011cL]���g\u0019k�mß��L����?�…",
-      "author_name": "pavelrub"
-    },
-    {
-      "id": "51023354",
-      "title": "Luminescent Letters on a Fiber 100 Times Thinner Than a Human Hair",
-      "url": "https://www.tus.ac.jp/en/mediarelations/archive/20261223_4289.html",
-      "summary": "Researchers demonstrate a technique to write light sources of size &#126;100 nm onto the optical fiber using an electron...",
-      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-12-23T14:16:49Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 16,
-      "author": "geox",
-      "likes": 2,
-      "views": 0,
-      "retweets": 0,
-      "text": "Researchers demonstrate a technique to write light sources of size &#126;100 nm onto the optical fiber using an electron...",
-      "author_name": "geox"
-    },
-    {
-      "id": "51023217",
-      "title": "Exploiting Activation Sparsity in Amazon Ergo",
-      "url": "https://vllm.ai/blog/2026-12-22-ergo-activation-sparsity",
-      "summary": "Ergo’s ReLU² activations let specialized vLLM kernels skip unused expert weights, speeding up memory-bound decode by up to 16% on Hopper and Blackwell GPUs.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-23T14:05:47Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 18,
-      "author": "torutofu",
-      "likes": 2,
-      "views": 0,
-      "retweets": 0,
-      "text": "Ergo’s ReLU² activations let specialized vLLM kernels skip unused expert weights, speeding up memory-bound decode by up to 16% on Hopper and Blackwell GPUs.",
-      "author_name": "torutofu"
-    },
-    {
-      "id": "51022936",
-      "title": "Farm co-allocates CPUs and LLMs for compiler bug finding",
-      "url": "https://arxiv.org/abs/2612.37731",
-      "summary": "Abstract page for arXiv paper 2612.37731: FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-23T13:40:47Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 15,
-      "author": "vexel2951",
-      "likes": 1,
-      "views": 0,
-      "retweets": 0,
-      "text": "Abstract page for arXiv paper 2612.37731: FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
-      "author_name": "vexel2951"
-    },
-    {
-      "id": "51022826",
-      "title": "Can LLMs redesign themselves as they train?",
-      "url": "https://www.doubleai.com/research/can-llms-redesign-themselves-as-they-train",
-      "summary": "doubleAI puts an AI agent inside a neural network’s training run, where it redesigns the network as it learns. On CLRS-Text, accuracy rose from 55% to 84%.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-23T13:31:17Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 15,
-      "author": "mike_hearn",
-      "likes": 1,
-      "views": 0,
-      "retweets": 0,
-      "text": "doubleAI puts an AI agent inside a neural network’s training run, where it redesigns the network as it learns. On CLRS-Text, accuracy rose from 55% to 84%.",
-      "author_name": "mike_hearn"
+      "text": "METR researchers embedded at Anthropic investigated misalignment in Anthropic&#39;s models, looking for the most severe misaligned actions the models would plausibly take in realistic situations.",
+      "author_name": "etherio"
     },
     {
       "id": "51022545",
@@ -155,9 +215,9 @@
         "AI",
         "科技"
       ],
-      "score": 15,
+      "score": 16,
       "author": "noworld",
-      "likes": 1,
+      "likes": 2,
       "views": 0,
       "retweets": 0,
       "text": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild.",
@@ -184,86 +244,6 @@
       "author_name": "gumby"
     },
     {
-      "id": "51020829",
-      "title": "Why Silicon Valley heavyweights are revolting against Anthropic",
-      "url": "https://nypost.com/2026/12/22/tech/silicon-valley-heavies-are-against-anthropic-dumping-claude/",
-      "summary": "Anthropic announced that its newest chatbot would refuse to help users research how to train language models from scratch, citing AI safety, But tech insiders say the move is hypocritical and self-serving.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-23T09:59:47Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 20,
-      "author": "anon373839",
-      "likes": 6,
-      "views": 0,
-      "retweets": 0,
-      "text": "Anthropic announced that its newest chatbot would refuse to help users research how to train language models from scratch, citing AI safety, But tech insiders say the move is hypocritical and self-serving.",
-      "author_name": "anon373839"
-    },
-    {
-      "id": "51020805",
-      "title": "Sam Altman's $30M doomsday prep compound as he prepares for the end times",
-      "url": "https://nypost.com/2026/12/21/us-news/openai-ceo-sam-altman-spends-30m-on-sprawling-napa-valley-compound-with-doomsday-bunker/",
-      "summary": "OpenAI CEO Sam Altman’s Napa Valley ranch is undergoing $14 million in upgrades as Silicon Valley elites prepare for potential AI catastrophes, civil unrest and doomsday scenarios.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-23T09:56:30Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 22,
-      "author": "reconnecting",
-      "likes": 8,
-      "views": 3,
-      "retweets": 0,
-      "text": "OpenAI CEO Sam Altman’s Napa Valley ranch is undergoing $14 million in upgrades as Silicon Valley elites prepare for potential AI catastrophes, civil unrest and doomsday scenarios.",
-      "author_name": "reconnecting"
-    },
-    {
-      "id": "51019713",
-      "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
-      "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
-      "summary": "METR researchers embedded at Anthropic investigated misalignment in Anthropic&#39;s models, looking for the most severe misaligned actions the models would plausibly take in realistic situations.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-23T07:36:55Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 19,
-      "author": "sebastian_z",
-      "likes": 5,
-      "views": 0,
-      "retweets": 0,
-      "text": "METR researchers embedded at Anthropic investigated misalignment in Anthropic&#39;s models, looking for the most severe misaligned actions the models would plausibly take in realistic situations.",
-      "author_name": "sebastian_z"
-    },
-    {
-      "id": "51019266",
-      "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
-      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
-      "summary": "METR researchers embedded at Anthropic assessed whether Anthropic&#39;s internal agents could get away with serious harm without being stopped by its monitoring and control systems.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-23T06:40:37Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 183,
-      "author": "myhandleisbest",
-      "likes": 169,
-      "views": 136,
-      "retweets": 0,
-      "text": "METR researchers embedded at Anthropic assessed whether Anthropic&#39;s internal agents could get away with serious harm without being stopped by its monitoring and control systems.",
-      "author_name": "myhandleisbest"
-    },
-    {
       "id": "51016956",
       "title": "A Kill Switch for AI Chips Is a Security Nightmare",
       "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
@@ -282,26 +262,6 @@
       "retweets": 0,
       "text": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
       "author_name": "gmays"
-    },
-    {
-      "id": "51015090",
-      "title": "An update on OpenAI's approach to safety cases",
-      "url": "https://openai.com/index/openai-safety-cases-update/",
-      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-22T22:40:46Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 105,
-      "author": "Philpax",
-      "likes": 76,
-      "views": 25,
-      "retweets": 0,
-      "text": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-      "author_name": "Philpax"
     },
     {
       "id": "50938915",
