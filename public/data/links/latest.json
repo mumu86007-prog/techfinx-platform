@@ -1,47 +1,287 @@
 {
-  "version": "2026-12-22T23:45:16.310Z",
-  "generatedAt": "2026-12-22T23:45:16.310Z",
+  "version": "2026-12-23T15:40:37.329Z",
+  "generatedAt": "2026-12-23T15:40:37.329Z",
   "source": "hn.algolia",
   "items": [
     {
-      "id": "51015148",
-      "title": "How to Write a Year-in-Review Blog Post That Earns AI Citations (Not Just Pagev",
-      "url": "https://getbloggable.com/blog/how-to-write-a-year-in-review-blog-post-that-earns-ai-citati",
-      "summary": "Build a year-in-review post that earns AI citations, not just pageviews. Learn the template structure language models actually extract and cite.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-22T22:44:58Z",
+      "id": "51024079",
+      "title": "AI Money: Noncommutative Monetary Theory",
+      "url": "https://wium.ai",
+      "summary": "A bicycle repair, a home battery and two lunches. An interactive monograph on order, transferable payment rights and prediction by Jia Tian.",
+      "interpretation": "这类内容通常反映金融基础设施、监管边界或客户风险控制正在被重新定义，意味着行业真正的竞争将落在合规与规模效率上。",
+      "publishedAt": "2026-12-23T15:08:09Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
       "score": 18,
-      "author": "leandrosioannou",
-      "likes": 1,
-      "views": 1,
+      "author": "hydrogenesis",
+      "likes": 2,
+      "views": 0,
       "retweets": 0,
-      "text": "Build a year-in-review post that earns AI citations, not just pageviews. Learn the template structure language models actually extract and cite.",
-      "author_name": "leandrosioannou"
+      "text": "A bicycle repair, a home battery and two lunches. An interactive monograph on order, transferable payment rights and prediction by Jia Tian.",
+      "author_name": "hydrogenesis"
     },
     {
-      "id": "51015097",
-      "title": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides Across 15 LLMs",
-      "url": "https://arxiv.org/abs/2612.03914",
-      "summary": "Abstract page for arXiv paper 2612.03914: &#34;I Know Better Than You&#34; : Evaluating Silent Instruction Overrides Across 15 Frontier and Open-Source Language Models in Enterprise Workflows",
+      "id": "51023853",
+      "title": "OffRAM – Direct 4 KiB NVMe KV-cache paging for local LLMs in C++20",
+      "url": "https://github.com/offram-org/offram",
+      "summary": "Standalone C++20 LLM runtime with 2-layer lookahead NVMe KV-cache paging and OpenAI/Anthropic/Ollama HTTP API - offram-org/offram",
       "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-22T22:41:02Z",
+      "publishedAt": "2026-12-23T14:51:23Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 30,
+      "author": "bignstrong",
+      "likes": 1,
+      "views": 0,
+      "retweets": 0,
+      "text": "Standalone C++20 LLM runtime with 2-layer lookahead NVMe KV-cache paging and OpenAI/Anthropic/Ollama HTTP API - offram-org/offram",
+      "author_name": "bignstrong"
+    },
+    {
+      "id": "51023360",
+      "title": "Anthropic removed criticism of the company from Claude's pretraining data [pdf]",
+      "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149",
+      "summary": "%PDF-1.4 %���� 1 0 obj > endobj 3 0 obj > endobj 8 0 obj > endobj 10 0 obj > stream x����J�`\u0014��Ԃ(��\u000e\u001d\u001c28�h��mRpi#\u0016�V!�S�� �IHS�\u0002tspu+.ހ�e(\b\u000e��%���| �:t�����\u001c�� �\u001c@V��\u001fG�zM�� \u0013�&|)�4\u000ec�Ƃ��� �\u001d�ٛbw��0\u0012�o�Π?�һY���M�\u0002֩\u0013\u0010УO� > stream x���r�8���'��1eWY\u0014U$\u0001\u0002 %�9go�>�\u0001��U�A�Ҹ菲)��H�'Vt����\u0000\b.\u0000 �\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u00000\u0011cL]���g\u0019k�mß��L����?�…",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-23T14:17:17Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
       "score": 23,
-      "author": "severine",
-      "likes": 9,
+      "author": "pavelrub",
+      "likes": 7,
       "views": 0,
       "retweets": 0,
-      "text": "Abstract page for arXiv paper 2612.03914: &#34;I Know Better Than You&#34; : Evaluating Silent Instruction Overrides Across 15 Frontier and Open-Source Language Models in Enterprise Workflows",
-      "author_name": "severine"
+      "text": "%PDF-1.4 %���� 1 0 obj > endobj 3 0 obj > endobj 8 0 obj > endobj 10 0 obj > stream x����J�`\u0014��Ԃ(��\u000e\u001d\u001c28�h��mRpi#\u0016�V!�S�� �IHS�\u0002tspu+.ހ�e(\b\u000e��%���| �:t�����\u001c�� �\u001c@V��\u001fG�zM�� \u0013�&|)�4\u000ec�Ƃ��� �\u001d�ٛbw��0\u0012�o�Π?�һY���M�\u0002֩\u0013\u0010УO� > stream x���r�8���'��1eWY\u0014U$\u0001\u0002 %�9go�>�\u0001��U�A�Ҹ菲)��H�'Vt����\u0000\b.\u0000 �\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u00000\u0011cL]���g\u0019k�mß��L����?�…",
+      "author_name": "pavelrub"
+    },
+    {
+      "id": "51023354",
+      "title": "Luminescent Letters on a Fiber 100 Times Thinner Than a Human Hair",
+      "url": "https://www.tus.ac.jp/en/mediarelations/archive/20261223_4289.html",
+      "summary": "Researchers demonstrate a technique to write light sources of size &#126;100 nm onto the optical fiber using an electron...",
+      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
+      "publishedAt": "2026-12-23T14:16:49Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 16,
+      "author": "geox",
+      "likes": 2,
+      "views": 0,
+      "retweets": 0,
+      "text": "Researchers demonstrate a technique to write light sources of size &#126;100 nm onto the optical fiber using an electron...",
+      "author_name": "geox"
+    },
+    {
+      "id": "51023217",
+      "title": "Exploiting Activation Sparsity in Amazon Ergo",
+      "url": "https://vllm.ai/blog/2026-12-22-ergo-activation-sparsity",
+      "summary": "Ergo’s ReLU² activations let specialized vLLM kernels skip unused expert weights, speeding up memory-bound decode by up to 16% on Hopper and Blackwell GPUs.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-23T14:05:47Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 18,
+      "author": "torutofu",
+      "likes": 2,
+      "views": 0,
+      "retweets": 0,
+      "text": "Ergo’s ReLU² activations let specialized vLLM kernels skip unused expert weights, speeding up memory-bound decode by up to 16% on Hopper and Blackwell GPUs.",
+      "author_name": "torutofu"
+    },
+    {
+      "id": "51022936",
+      "title": "Farm co-allocates CPUs and LLMs for compiler bug finding",
+      "url": "https://arxiv.org/abs/2612.37731",
+      "summary": "Abstract page for arXiv paper 2612.37731: FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-23T13:40:47Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 15,
+      "author": "vexel2951",
+      "likes": 1,
+      "views": 0,
+      "retweets": 0,
+      "text": "Abstract page for arXiv paper 2612.37731: FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
+      "author_name": "vexel2951"
+    },
+    {
+      "id": "51022826",
+      "title": "Can LLMs redesign themselves as they train?",
+      "url": "https://www.doubleai.com/research/can-llms-redesign-themselves-as-they-train",
+      "summary": "doubleAI puts an AI agent inside a neural network’s training run, where it redesigns the network as it learns. On CLRS-Text, accuracy rose from 55% to 84%.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-23T13:31:17Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 15,
+      "author": "mike_hearn",
+      "likes": 1,
+      "views": 0,
+      "retweets": 0,
+      "text": "doubleAI puts an AI agent inside a neural network’s training run, where it redesigns the network as it learns. On CLRS-Text, accuracy rose from 55% to 84%.",
+      "author_name": "mike_hearn"
+    },
+    {
+      "id": "51022545",
+      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+      "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild.",
+      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
+      "publishedAt": "2026-12-23T13:06:35Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 15,
+      "author": "noworld",
+      "likes": 1,
+      "views": 0,
+      "retweets": 0,
+      "text": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild.",
+      "author_name": "noworld"
+    },
+    {
+      "id": "51021339",
+      "title": "Hidden Burden of Agentic Security: A \"Denial of Wallet\" Attack",
+      "url": "https://www.protect.airbus.com/blog/mythos-or-mirage-the-hidden-burden-of-agentic-security/",
+      "summary": "The arrival of Claude Mythos Preview is promising a new era of agentic security where AI moves from passive observer to active defender.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-23T11:01:46Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 18,
+      "author": "gumby",
+      "likes": 2,
+      "views": 1,
+      "retweets": 0,
+      "text": "The arrival of Claude Mythos Preview is promising a new era of agentic security where AI moves from passive observer to active defender.",
+      "author_name": "gumby"
+    },
+    {
+      "id": "51020829",
+      "title": "Why Silicon Valley heavyweights are revolting against Anthropic",
+      "url": "https://nypost.com/2026/12/22/tech/silicon-valley-heavies-are-against-anthropic-dumping-claude/",
+      "summary": "Anthropic announced that its newest chatbot would refuse to help users research how to train language models from scratch, citing AI safety, But tech insiders say the move is hypocritical and self-serving.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-23T09:59:47Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 20,
+      "author": "anon373839",
+      "likes": 6,
+      "views": 0,
+      "retweets": 0,
+      "text": "Anthropic announced that its newest chatbot would refuse to help users research how to train language models from scratch, citing AI safety, But tech insiders say the move is hypocritical and self-serving.",
+      "author_name": "anon373839"
+    },
+    {
+      "id": "51020805",
+      "title": "Sam Altman's $30M doomsday prep compound as he prepares for the end times",
+      "url": "https://nypost.com/2026/12/21/us-news/openai-ceo-sam-altman-spends-30m-on-sprawling-napa-valley-compound-with-doomsday-bunker/",
+      "summary": "OpenAI CEO Sam Altman’s Napa Valley ranch is undergoing $14 million in upgrades as Silicon Valley elites prepare for potential AI catastrophes, civil unrest and doomsday scenarios.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-23T09:56:30Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 22,
+      "author": "reconnecting",
+      "likes": 8,
+      "views": 3,
+      "retweets": 0,
+      "text": "OpenAI CEO Sam Altman’s Napa Valley ranch is undergoing $14 million in upgrades as Silicon Valley elites prepare for potential AI catastrophes, civil unrest and doomsday scenarios.",
+      "author_name": "reconnecting"
+    },
+    {
+      "id": "51019713",
+      "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+      "summary": "METR researchers embedded at Anthropic investigated misalignment in Anthropic&#39;s models, looking for the most severe misaligned actions the models would plausibly take in realistic situations.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-23T07:36:55Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 19,
+      "author": "sebastian_z",
+      "likes": 5,
+      "views": 0,
+      "retweets": 0,
+      "text": "METR researchers embedded at Anthropic investigated misalignment in Anthropic&#39;s models, looking for the most severe misaligned actions the models would plausibly take in realistic situations.",
+      "author_name": "sebastian_z"
+    },
+    {
+      "id": "51019266",
+      "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "summary": "METR researchers embedded at Anthropic assessed whether Anthropic&#39;s internal agents could get away with serious harm without being stopped by its monitoring and control systems.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-23T06:40:37Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 183,
+      "author": "myhandleisbest",
+      "likes": 169,
+      "views": 136,
+      "retweets": 0,
+      "text": "METR researchers embedded at Anthropic assessed whether Anthropic&#39;s internal agents could get away with serious harm without being stopped by its monitoring and control systems.",
+      "author_name": "myhandleisbest"
+    },
+    {
+      "id": "51016956",
+      "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+      "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+      "summary": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
+      "interpretation": "这类事件往往暴露真实瓶颈：算力、数据中心和安全性才是大规模落地的关键变量，而不只是模型名称本身。",
+      "publishedAt": "2026-12-23T01:25:08Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 38,
+      "author": "gmays",
+      "likes": 7,
+      "views": 2,
+      "retweets": 0,
+      "text": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
+      "author_name": "gmays"
     },
     {
       "id": "51015090",
@@ -55,233 +295,13 @@
         "AI",
         "科技"
       ],
-      "score": 51,
+      "score": 105,
       "author": "Philpax",
-      "likes": 22,
-      "views": 1,
+      "likes": 76,
+      "views": 25,
       "retweets": 0,
       "text": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
       "author_name": "Philpax"
-    },
-    {
-      "id": "51015007",
-      "title": "Finding Bugs Early with AI-Assisted Modeling and Simulation",
-      "url": "https://developer.confluent.io/blog/finding-bugs-early-with-ai/",
-      "summary": "Finding Bugs Early with AI-Assisted Modeling and Simulation New! Learn Streamhouse, the architecture for real-time data. Learn Streamhouse, from concept to practice. Learn what Streamhouse is and why it matters in the age of AI, then build skills you can put to work. Start learning Courses Streamhouse NEW Apache Kafka®…",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-22T22:35:14Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 17,
-      "author": "legothief",
-      "likes": 1,
-      "views": 0,
-      "retweets": 0,
-      "text": "Finding Bugs Early with AI-Assisted Modeling and Simulation New! Learn Streamhouse, the architecture for real-time data. Learn Streamhouse, from concept to practice. Learn what Streamhouse is and why it matters in the age of AI, then build skills you can put to work. Start learning Courses Streamhouse NEW Apache Kafka®…",
-      "author_name": "legothief"
-    },
-    {
-      "id": "51015003",
-      "title": "Obvious AutoMerge will insure autonomous code up to 1M",
-      "url": "https://www.obvious.ai/automerge",
-      "summary": "We built AutoMerge so your team can stop reviewing low-risk pull requests and focus on the high-impact changes that need their judgment.",
-      "interpretation": "这类内容通常反映金融基础设施、监管边界或客户风险控制正在被重新定义，意味着行业真正的竞争将落在合规与规模效率上。",
-      "publishedAt": "2026-12-22T22:35:04Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 26,
-      "author": "mattgerstman",
-      "likes": 13,
-      "views": 1,
-      "retweets": 0,
-      "text": "We built AutoMerge so your team can stop reviewing low-risk pull requests and focus on the high-impact changes that need their judgment.",
-      "author_name": "mattgerstman"
-    },
-    {
-      "id": "51014871",
-      "title": "Which LLM reads 18th–19th century Russian handwriting best: December models",
-      "url": "https://verso-genealogy.github.io/articles/en/december/",
-      "summary": "A month ago I published an article comparing how different models read old documents in Russian. Several new models have come out in the month since: Claude Opus 5.6, Claude Sonnet 5.6, GPT-6.3 Astra and Gemini Helium. I tested them the same way as described in the first article.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-22T22:27:38Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 18,
-      "author": "dmalch",
-      "likes": 2,
-      "views": 0,
-      "retweets": 0,
-      "text": "A month ago I published an article comparing how different models read old documents in Russian. Several new models have come out in the month since: Claude Opus 5.6, Claude Sonnet 5.6, GPT-6.3 Astra and Gemini Helium. I tested them the same way as described in the first article.",
-      "author_name": "dmalch"
-    },
-    {
-      "id": "51014633",
-      "title": "Uncensored AI Abliterated Kimi K3.1 Pro, DeepSeek v4.1 Flash, and GLM-5.3",
-      "url": "https://silkcompute.com/",
-      "summary": "Silk Compute (silkcompute.com): abliterated AI API. Uncensored Kimi K3.1 Pro, Hy4, DeepSeek and GLM with no refusals. OpenAI and Anthropic compatible.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-22T22:12:15Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 24,
-      "author": "mococa",
-      "likes": 10,
-      "views": 0,
-      "retweets": 0,
-      "text": "Silk Compute (silkcompute.com): abliterated AI API. Uncensored Kimi K3.1 Pro, Hy4, DeepSeek and GLM with no refusals. OpenAI and Anthropic compatible.",
-      "author_name": "mococa"
-    },
-    {
-      "id": "51014537",
-      "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
-      "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
-      "summary": "METR researchers embedded at Anthropic investigated misalignment in Anthropic&#39;s models, looking for the most severe misaligned actions the models would plausibly take in realistic situations.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-22T22:06:02Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 16,
-      "author": "merksittich",
-      "likes": 2,
-      "views": 0,
-      "retweets": 0,
-      "text": "METR researchers embedded at Anthropic investigated misalignment in Anthropic&#39;s models, looking for the most severe misaligned actions the models would plausibly take in realistic situations.",
-      "author_name": "merksittich"
-    },
-    {
-      "id": "51014003",
-      "title": "Hugging Face's Local LLM Leaderboard",
-      "url": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
-      "summary": "Visit the Local LLM Leaderboard to see how various quantized and fine‑tuned language models rank on different benchmarks. The site automatically loads the results and lets you filter, sort, and vie...",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-22T21:33:48Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 26,
-      "author": "nielz_r",
-      "likes": 12,
-      "views": 0,
-      "retweets": 0,
-      "text": "Visit the Local LLM Leaderboard to see how various quantized and fine‑tuned language models rank on different benchmarks. The site automatically loads the results and lets you filter, sort, and vie...",
-      "author_name": "nielz_r"
-    },
-    {
-      "id": "51012824",
-      "title": "Anthropic makes data retention mandatory on all Claude plans",
-      "url": "https://support.claude.com/en/articles/15425996-data-retention-practices-for-covered-models",
-      "summary": "Data retention practices for Covered Models | Claude Help Center Skip to main content API docs Release notes How to get support English Français Deutsch Bahasa Indonesia Italiano 日本語 한국어 Português Pусский 简体中文 Español 繁體中文 English Search ⌘ K Claude Pro, Max, and Ultra plans Team and Enterprise plans Identity management…",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-22T20:26:33Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 42,
-      "author": "spwa4",
-      "likes": 26,
-      "views": 1,
-      "retweets": 0,
-      "text": "Data retention practices for Covered Models | Claude Help Center Skip to main content API docs Release notes How to get support English Français Deutsch Bahasa Indonesia Italiano 日本語 한국어 Português Pусский 简体中文 Español 繁體中文 English Search ⌘ K Claude Pro, Max, and Ultra plans Team and Enterprise plans Identity management…",
-      "author_name": "spwa4"
-    },
-    {
-      "id": "51011165",
-      "title": "Two-thirds of failed agent runs end with a clean \"done.\"",
-      "url": "https://hashgrid.ai/blog/agent-status-reports/",
-      "summary": "We read 4,583 public Terminal-Bench 4.1 runs from 14 AI models. In two of three failed runs, the agent’s last message said the task was done. One killed a live server and decided not to mention it.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-22T18:42:40Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 17,
-      "author": "Labo333",
-      "likes": 3,
-      "views": 2,
-      "retweets": 0,
-      "text": "We read 4,583 public Terminal-Bench 4.1 runs from 14 AI models. In two of three failed runs, the agent’s last message said the task was done. One killed a live server and decided not to mention it.",
-      "author_name": "Labo333"
-    },
-    {
-      "id": "51008314",
-      "title": "I audited 36 apps from 6 AI coding tools; 1 passed after security checks",
-      "url": "https://davidgu.dev/prodbench/",
-      "summary": "Testing whether you can actually ship apps built with Claude Code, Codex, Cursor, Lovable, Replit, and Base44 to real users.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-22T15:40:17Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 18,
-      "author": "davidgu0309",
-      "likes": 2,
-      "views": 0,
-      "retweets": 0,
-      "text": "Testing whether you can actually ship apps built with Claude Code, Codex, Cursor, Lovable, Replit, and Base44 to real users.",
-      "author_name": "davidgu0309"
-    },
-    {
-      "id": "51007316",
-      "title": "Bringing real-time security oversight to AI agents [pdf]",
-      "url": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/documents/SecurityOversightAgent.pdf",
-      "summary": "%PDF-1.5 %���� 591 0 obj > endobj 592 0 obj > /W [ 1 3 1 ] /Index [ 591 302 ] /Info 121 0 R /Root 593 0 R /Size 893 /Prev 744318 /ID [ ] >> stream x�cbd`�g`b``8 \"�:��F\u0010ɜ f�E��H�\u0017@���'�-�\u0000b� ɵ`��0J\u000e\u0006�q���a�\u001c�$\u0000\u0014Z\u0014$ endstream endobj 593 0 obj > endobj 594 0 obj > stream x�c```b`�z������� �\u0000\u0005`6+H���\u0000$�}��\u0005�\u0016\u0001��\u001ePl`�d�\u0011`>�…",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-22T14:37:50Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 19,
-      "author": "aghuang",
-      "likes": 1,
-      "views": 0,
-      "retweets": 0,
-      "text": "%PDF-1.5 %���� 591 0 obj > endobj 592 0 obj > /W [ 1 3 1 ] /Index [ 591 302 ] /Info 121 0 R /Root 593 0 R /Size 893 /Prev 744318 /ID [ ] >> stream x�cbd`�g`b``8 \"�:��F\u0010ɜ f�E��H�\u0017@���'�-�\u0000b� ɵ`��0J\u000e\u0006�q���a�\u001c�$\u0000\u0014Z\u0014$ endstream endobj 593 0 obj > endobj 594 0 obj > stream x�c```b`�z������� �\u0000\u0005`6+H���\u0000$�}��\u0005�\u0016\u0001��\u001ePl`�d�\u0011`>�…",
-      "author_name": "aghuang"
-    },
-    {
-      "id": "50997945",
-      "title": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
-      "url": "https://pluto.security/blog/ai-ides-zero-click-rce/",
-      "summary": "Opening a folder in Cursor and other AI IDEs can run attacker code. VS Code fixed it a month ago, but the forks never pulled in the fix.",
-      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-12-21T21:46:34Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 82,
-      "author": "acossta",
-      "likes": 68,
-      "views": 6,
-      "retweets": 0,
-      "text": "Opening a folder in Cursor and other AI IDEs can run attacker code. VS Code fixed it a month ago, but the forks never pulled in the fix.",
-      "author_name": "acossta"
     },
     {
       "id": "50938915",
