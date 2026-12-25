@@ -1,67 +1,167 @@
 {
-  "version": "2026-12-25T15:40:04.767Z",
-  "generatedAt": "2026-12-25T15:40:04.767Z",
+  "version": "2026-12-25T23:26:39.242Z",
+  "generatedAt": "2026-12-25T23:26:39.242Z",
   "source": "hn.algolia",
   "items": [
     {
-      "id": "51050326",
-      "title": "Three new Raku implementations, all built with LLMs",
-      "url": "https://raku-advent.blog/2026/12/25/day-25-raku-2026-review/",
-      "summary": "How time flies. Yet another year has flown by! New implementations The big news of 2026 is that there are now three additional implementations of the Raku Programming Language in development. All o…",
+      "id": "51054983",
+      "title": "Evil Attractor States in LLMs",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "summary": "TL;DR • Headline: When left to talk to another copy of themselves about whatever they wanted to, a number of the models I tested from Mistral, xAI (…",
       "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-25T15:11:52Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 19,
-      "author": "freelaptops",
-      "likes": 2,
-      "views": 0,
-      "retweets": 0,
-      "text": "How time flies. Yet another year has flown by! New implementations The big news of 2026 is that there are now three additional implementations of the Raku Programming Language in development. All o…",
-      "author_name": "freelaptops"
-    },
-    {
-      "id": "51050112",
-      "title": "King Video: Free AI Video Generator Online",
-      "url": "https://www.kingvideo.org/",
-      "summary": "King Video is a free AI video generator online. Turn text or images into videos in your browser with no signup, or sign in for HD models with sound.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-25T14:49:14Z",
+      "publishedAt": "2026-12-25T23:17:07Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
       "score": 15,
-      "author": "wsm123456",
+      "author": "crab2",
       "likes": 1,
       "views": 0,
       "retweets": 0,
-      "text": "King Video is a free AI video generator online. Turn text or images into videos in your browser with no signup, or sign in for HD models with sound.",
-      "author_name": "wsm123456"
+      "text": "TL;DR • Headline: When left to talk to another copy of themselves about whatever they wanted to, a number of the models I tested from Mistral, xAI (…",
+      "author_name": "crab2"
     },
     {
-      "id": "51048479",
-      "title": "A better way to secure LLM agents",
-      "url": "https://computronium.causalens.com/blog/actions-not-keys",
-      "summary": "Give agents actions, not keys. Ephemeral action microVMs enforce narrow operational permissions without handing over secrets or maintaining intermediate servers.",
+      "id": "51054733",
+      "title": "The path to an AI-native SDLC: where and how to start",
+      "url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+      "summary": "How to start building an AI-native SDLC with Claude Code: the prerequisites, then three steps to set targets, find your longest wait, and fix one bottleneck.",
       "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-25T11:38:34Z",
+      "publishedAt": "2026-12-25T22:45:13Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 17,
+      "author": "cebert",
+      "likes": 3,
+      "views": 0,
+      "retweets": 0,
+      "text": "How to start building an AI-native SDLC with Claude Code: the prerequisites, then three steps to set targets, find your longest wait, and fix one bottleneck.",
+      "author_name": "cebert"
+    },
+    {
+      "id": "51054250",
+      "title": "The case against a zero-sum AI race",
+      "url": "https://restofworld.org/2026/us-china-ai-race-safety/",
+      "summary": "A winner-take-all AI contest between the U.S. and China slows global adoption, sidelines open-weight innovation, and makes the technology less safe.",
+      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
+      "publishedAt": "2026-12-25T21:40:17Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 21,
+      "author": "runningmike",
+      "likes": 7,
+      "views": 1,
+      "retweets": 0,
+      "text": "A winner-take-all AI contest between the U.S. and China slows global adoption, sidelines open-weight innovation, and makes the technology less safe.",
+      "author_name": "runningmike"
+    },
+    {
+      "id": "51054130",
+      "title": "I built a text to speech Chrome extension Check it out",
+      "url": "https://chromewebstore.google.com/detail/vibereader-ai-text-to-spe/okipibldhkjehnbopcheggbgmobpceap",
+      "summary": "Text to speech & read aloud with natural AI voices. Listen to webpages, PDFs, Google Docs with word-by-word highlighting. Free plan.",
+      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
+      "publishedAt": "2026-12-25T21:26:52Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 30,
+      "author": "intotheabyss999",
+      "likes": 1,
+      "views": 0,
+      "retweets": 0,
+      "text": "Text to speech & read aloud with natural AI voices. Listen to webpages, PDFs, Google Docs with word-by-word highlighting. Free plan.",
+      "author_name": "intotheabyss999"
+    },
+    {
+      "id": "51053782",
+      "title": "Exposed servers reveal how AI agents are going after the US government",
+      "url": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
+      "summary": "Exposed attacker servers uncovered by SOCRadar reveal five campaigns where autonomous AI agents running ARTEX probed 51 U.S. government organizations, breached defense suppliers, and exploited the NemesIIS flaw.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-25T20:52:23Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 18,
+      "author": "ModelForge",
+      "likes": 4,
+      "views": 0,
+      "retweets": 0,
+      "text": "Exposed attacker servers uncovered by SOCRadar reveal five campaigns where autonomous AI agents running ARTEX probed 51 U.S. government organizations, breached defense suppliers, and exploited the NemesIIS flaw.",
+      "author_name": "ModelForge"
+    },
+    {
+      "id": "51053490",
+      "title": "Virtua Fighter – Unused Graphics and Models, Debug Tools, Development History",
+      "url": "https://sudden-desu.net/entry/virtua-fighter/",
+      "summary": "Near the top of the pantheon of the Great Works of Sega’s golden years, alongside legends like Sonic, Bare Knuckle, Phantasy Star, and Sakura Taisen, sits …",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-25T20:25:39Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
       "score": 16,
-      "author": "mmnfrdmcx",
+      "author": "Lammy",
       "likes": 2,
       "views": 0,
       "retweets": 0,
-      "text": "Give agents actions, not keys. Ephemeral action microVMs enforce narrow operational permissions without handing over secrets or maintaining intermediate servers.",
-      "author_name": "mmnfrdmcx"
+      "text": "Near the top of the pantheon of the Great Works of Sega’s golden years, alongside legends like Sonic, Bare Knuckle, Phantasy Star, and Sakura Taisen, sits …",
+      "author_name": "Lammy"
+    },
+    {
+      "id": "51052631",
+      "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD",
+      "url": "https://blog.cloudflare.com/tepd-disaggregation/",
+      "summary": "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-25T18:57:37Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 18,
+      "author": "oleksg",
+      "likes": 1,
+      "views": 0,
+      "retweets": 0,
+      "text": "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput.",
+      "author_name": "oleksg"
+    },
+    {
+      "id": "51051158",
+      "title": "Hackers steal KLM employees' personal information in data breach",
+      "url": "https://nltimes.nl/2026/12/25/hackers-steal-klm-employees-personal-information-data-breach",
+      "summary": "Personal data belonging to KLM employees has been stolen, according to De Telegraaf, which cited internal communications sent to employees. A company spokesperson has confirmed that KLM is aware of a security breach involving the online ordering system of a supplier of the airline’s employee uniforms.The stolen informa…",
+      "interpretation": "这类事件往往暴露真实瓶颈：算力、数据中心和安全性才是大规模落地的关键变量，而不只是模型名称本身。",
+      "publishedAt": "2026-12-25T16:38:48Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 29,
+      "author": "Ayandjk",
+      "likes": 11,
+      "views": 0,
+      "retweets": 0,
+      "text": "Personal data belonging to KLM employees has been stolen, according to De Telegraaf, which cited internal communications sent to employees. A company spokesperson has confirmed that KLM is aware of a security breach involving the online ordering system of a supplier of the airline’s employee uniforms.The stolen informa…",
+      "author_name": "Ayandjk"
     },
     {
       "id": "51046820",
@@ -95,9 +195,9 @@
         "AI",
         "科技"
       ],
-      "score": 19,
+      "score": 20,
       "author": "guessmyname",
-      "likes": 3,
+      "likes": 4,
       "views": 0,
       "retweets": 0,
       "text": "Some HelloFresh customer information was accessed in an AI powered attack, the company said. Full payment details and passwords were not exposed.",
@@ -175,53 +275,13 @@
         "AI",
         "科技"
       ],
-      "score": 531,
+      "score": 546,
       "author": "zacalot",
-      "likes": 500,
-      "views": 223,
+      "likes": 515,
+      "views": 231,
       "retweets": 0,
       "text": "What version of Codex CLI is running? codex-cli 0.179.0 What subscription do you have? Pro 100 Which model were you using? Astra-6.3 What platform is your computer? No response What terminal emulator and version are you using (if applica...",
       "author_name": "zacalot"
-    },
-    {
-      "id": "51041908",
-      "title": "Could an AI Agent Go Rogue Inside Anthropic? METR's Test [video]",
-      "url": "https://www.youtube.com/watch?v=21xcqcDjuj0",
-      "summary": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-24T19:46:35Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 17,
-      "author": "josh-wrale",
-      "likes": 3,
-      "views": 0,
-      "retweets": 0,
-      "text": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
-      "author_name": "josh-wrale"
-    },
-    {
-      "id": "51033019",
-      "title": "Palo Alto to acquire 2-year-old Israeli AI cyber startup Terra for $550M",
-      "url": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6",
-      "summary": "The cybersecurity giant confirmed its agreement to acquire the Israeli company, whose AI agents simulate real-world cyberattacks and continuously test corporate defenses.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-24T04:08:19Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 19,
-      "author": "calebhudson",
-      "likes": 3,
-      "views": 0,
-      "retweets": 0,
-      "text": "The cybersecurity giant confirmed its agreement to acquire the Israeli company, whose AI agents simulate real-world cyberattacks and continuously test corporate defenses.",
-      "author_name": "calebhudson"
     },
     {
       "id": "50938915",
