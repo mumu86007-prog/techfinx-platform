@@ -1,107 +1,147 @@
 {
-  "version": "2026-12-24T23:26:27.057Z",
-  "generatedAt": "2026-12-24T23:26:27.057Z",
+  "version": "2026-12-25T15:40:04.767Z",
+  "generatedAt": "2026-12-25T15:40:04.767Z",
   "source": "hn.algolia",
   "items": [
     {
-      "id": "51044040",
-      "title": "AI Agents Need a Permission Slip. Who's Signing It?",
-      "url": "https://sdarchitect.blog/2026/12/24/your-ai-agents-need-a-permission-slip-whos-signing-it/",
-      "summary": "tl;dr: The smart money says the next bottleneck in AI isn&#8217;t intelligence. It is the Agent’s permission to act. I agree. But a permission slip checked at the door, and an AI chaperone on the b…",
+      "id": "51050326",
+      "title": "Three new Raku implementations, all built with LLMs",
+      "url": "https://raku-advent.blog/2026/12/25/day-25-raku-2026-review/",
+      "summary": "How time flies. Yet another year has flown by! New implementations The big news of 2026 is that there are now three additional implementations of the Raku Programming Language in development. All o…",
       "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-24T23:14:49Z",
+      "publishedAt": "2026-12-25T15:11:52Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
-      "score": 18,
-      "author": "SanjeevSharma",
-      "likes": 1,
+      "score": 19,
+      "author": "freelaptops",
+      "likes": 2,
       "views": 0,
       "retweets": 0,
-      "text": "tl;dr: The smart money says the next bottleneck in AI isn&#8217;t intelligence. It is the Agent’s permission to act. I agree. But a permission slip checked at the door, and an AI chaperone on the b…",
-      "author_name": "SanjeevSharma"
+      "text": "How time flies. Yet another year has flown by! New implementations The big news of 2026 is that there are now three additional implementations of the Raku Programming Language in development. All o…",
+      "author_name": "freelaptops"
     },
     {
-      "id": "51043912",
-      "title": "Create an AI clone of yourself that uses your computer and answers video calls",
-      "url": "https://github.com/dominikbraun/antitype",
-      "summary": "Spawn a live AI clone of yourself that looks and sounds like you, uses your computer, and answers video calls. - dominikbraun/antitype",
-      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-12-24T23:01:09Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 30,
-      "author": "EspressoGPT",
-      "likes": 1,
-      "views": 1,
-      "retweets": 0,
-      "text": "Spawn a live AI clone of yourself that looks and sounds like you, uses your computer, and answers video calls. - dominikbraun/antitype",
-      "author_name": "EspressoGPT"
-    },
-    {
-      "id": "51043905",
-      "title": "AI agents look a lot like malware [video]",
-      "url": "https://www.youtube.com/watch?v=YgsgyhA4LpU",
-      "summary": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+      "id": "51050112",
+      "title": "King Video: Free AI Video Generator Online",
+      "url": "https://www.kingvideo.org/",
+      "summary": "King Video is a free AI video generator online. Turn text or images into videos in your browser with no signup, or sign in for HD models with sound.",
       "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-24T23:00:28Z",
+      "publishedAt": "2026-12-25T14:49:14Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
       "score": 15,
-      "author": "todsacerdoti",
+      "author": "wsm123456",
       "likes": 1,
       "views": 0,
+      "retweets": 0,
+      "text": "King Video is a free AI video generator online. Turn text or images into videos in your browser with no signup, or sign in for HD models with sound.",
+      "author_name": "wsm123456"
+    },
+    {
+      "id": "51048479",
+      "title": "A better way to secure LLM agents",
+      "url": "https://computronium.causalens.com/blog/actions-not-keys",
+      "summary": "Give agents actions, not keys. Ephemeral action microVMs enforce narrow operational permissions without handing over secrets or maintaining intermediate servers.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-25T11:38:34Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 16,
+      "author": "mmnfrdmcx",
+      "likes": 2,
+      "views": 0,
+      "retweets": 0,
+      "text": "Give agents actions, not keys. Ephemeral action microVMs enforce narrow operational permissions without handing over secrets or maintaining intermediate servers.",
+      "author_name": "mmnfrdmcx"
+    },
+    {
+      "id": "51046820",
+      "title": "OpenAI CEO Sam Altman's $30M Doomsday Bunker [video]",
+      "url": "https://www.youtube.com/watch?v=BBu9gDD5bsQ",
+      "summary": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-25T06:44:02Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 19,
+      "author": "mgh2",
+      "likes": 5,
+      "views": 4,
       "retweets": 0,
       "text": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
-      "author_name": "todsacerdoti"
+      "author_name": "mgh2"
     },
     {
-      "id": "51043713",
-      "title": "I built a live, isometric replica of Amsterdam Schiphol Airport",
-      "url": "https://minischiphol.nl/",
-      "summary": "Explore a miniature Amsterdam Airport Schiphol with live aircraft, local weather and illustrated roads, runways and gates.",
-      "interpretation": "这类事件往往暴露真实瓶颈：算力、数据中心和安全性才是大规模落地的关键变量，而不只是模型名称本身。",
-      "publishedAt": "2026-12-24T22:40:20Z",
+      "id": "51046649",
+      "title": "HelloFresh says some customer information accessed in AI cyberattack",
+      "url": "https://globalnews.ca/news/12205710/hellofresh-ai-security-incident-customer-info/",
+      "summary": "Some HelloFresh customer information was accessed in an AI powered attack, the company said. Full payment details and passwords were not exposed.",
+      "interpretation": "这类内容通常反映金融基础设施、监管边界或客户风险控制正在被重新定义，意味着行业真正的竞争将落在合规与规模效率上。",
+      "publishedAt": "2026-12-25T06:13:08Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
-      "score": 20,
-      "author": "Mendox",
-      "likes": 4,
-      "views": 1,
-      "retweets": 0,
-      "text": "Explore a miniature Amsterdam Airport Schiphol with live aircraft, local weather and illustrated roads, runways and gates.",
-      "author_name": "Mendox"
-    },
-    {
-      "id": "51043494",
-      "title": "Can LLMs and Digital Twins Replace Market Research? Evidence from the B4P Bench",
-      "url": "https://flovv.github.io/digital-twins-and-b4p-bench/",
-      "summary": "Testing a frontier LLM on 60 German best4planning (B4P) tasks—why longer thinking and web search drop accuracy, and how it matches 2026 digital-twin studies.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-24T22:18:00Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 17,
-      "author": "sebg",
-      "likes": 1,
+      "score": 19,
+      "author": "guessmyname",
+      "likes": 3,
       "views": 0,
       "retweets": 0,
-      "text": "Testing a frontier LLM on 60 German best4planning (B4P) tasks—why longer thinking and web search drop accuracy, and how it matches 2026 digital-twin studies.",
-      "author_name": "sebg"
+      "text": "Some HelloFresh customer information was accessed in an AI powered attack, the company said. Full payment details and passwords were not exposed.",
+      "author_name": "guessmyname"
+    },
+    {
+      "id": "51046045",
+      "title": "Research Acceleration: The Jagged Frontier",
+      "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
+      "summary": "OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-25T04:12:33Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 32,
+      "author": "thiagomonteiro",
+      "likes": 3,
+      "views": 1,
+      "retweets": 0,
+      "text": "OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement.",
+      "author_name": "thiagomonteiro"
+    },
+    {
+      "id": "51044907",
+      "title": "70 of 100 B2B SaaS vendors list OpenAI as a subprocessor, 55 list Anthropic",
+      "url": "https://saassubprocessors.com/",
+      "summary": "Search 2875 subprocessors across 100 B2B SaaS vendors, reverse-lookup OpenAI/AWS/Snowflake dependencies, and get email alerts when lists change.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-25T01:02:25Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 18,
+      "author": "xenderlin",
+      "likes": 2,
+      "views": 0,
+      "retweets": 0,
+      "text": "Search 2875 subprocessors across 100 B2B SaaS vendors, reverse-lookup OpenAI/AWS/Snowflake dependencies, and get email alerts when lists change.",
+      "author_name": "xenderlin"
     },
     {
       "id": "51043124",
@@ -115,53 +155,13 @@
         "AI",
         "科技"
       ],
-      "score": 17,
+      "score": 18,
       "author": "wondersky",
-      "likes": 1,
+      "likes": 2,
       "views": 0,
       "retweets": 0,
       "text": "Advance notice of a security focused release of PaperCut NG/MF 26.0.8 and 25.0.15 scheduled for Tuesday, 29 December 2026.",
       "author_name": "wondersky"
-    },
-    {
-      "id": "51043085",
-      "title": "Llx – one of the fastest coding agents, for any ACP editor, other agents and CI",
-      "url": "https://github.com/localixai/localix-cli",
-      "summary": "A lightweight, high-performance coding agent for your terminal, editor and CI. macOS, Linux and Windows (beta) - localixai/localix-cli",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-24T21:35:57Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 35,
-      "author": "localixcli",
-      "likes": 6,
-      "views": 0,
-      "retweets": 0,
-      "text": "A lightweight, high-performance coding agent for your terminal, editor and CI. macOS, Linux and Windows (beta) - localixai/localix-cli",
-      "author_name": "localixcli"
-    },
-    {
-      "id": "51042786",
-      "title": "llm-xmas-pit: Make an LLM believe it broke prod on Christmas Eve",
-      "url": "https://www.vidarholen.net/contents/blog/llm-xmas-pit/",
-      "summary": "(This post was written by a human. The software was written by AI.) It captured… no, it captured no data (dangling symlink). Then the rollback deleted the real …",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-24T21:08:17Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 17,
-      "author": "koala_man",
-      "likes": 3,
-      "views": 0,
-      "retweets": 0,
-      "text": "(This post was written by a human. The software was written by AI.) It captured… no, it captured no data (dangling symlink). Then the rollback deleted the real …",
-      "author_name": "koala_man"
     },
     {
       "id": "51042083",
@@ -175,10 +175,10 @@
         "AI",
         "科技"
       ],
-      "score": 445,
+      "score": 531,
       "author": "zacalot",
-      "likes": 414,
-      "views": 175,
+      "likes": 500,
+      "views": 223,
       "retweets": 0,
       "text": "What version of Codex CLI is running? codex-cli 0.179.0 What subscription do you have? Pro 100 Which model were you using? Astra-6.3 What platform is your computer? No response What terminal emulator and version are you using (if applica...",
       "author_name": "zacalot"
@@ -202,46 +202,6 @@
       "retweets": 0,
       "text": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
       "author_name": "josh-wrale"
-    },
-    {
-      "id": "51039987",
-      "title": "OpenAI is dropping Intel Mac support for ChatGPT and Codex next month",
-      "url": "https://9to5mac.com/2026/12/23/openai-is-dropping-intel-mac-support-for-chatgpt-and-codex-next-month/",
-      "summary": "OpenAI has announced that its ChatGPT app and Codex tools will drop official support for Intel-based Macs next month. Here are the details.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-24T16:59:23Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 17,
-      "author": "geox",
-      "likes": 3,
-      "views": 1,
-      "retweets": 0,
-      "text": "OpenAI has announced that its ChatGPT app and Codex tools will drop official support for Intel-based Macs next month. Here are the details.",
-      "author_name": "geox"
-    },
-    {
-      "id": "51036293",
-      "title": "OpenAI to End ChatGPT and Codex Support for Intel Macs on January 15",
-      "url": "https://www.macrumors.com/2026/12/24/openai-to-end-chatgpt-and-codex-support-for-intel-macs-on-january-15/",
-      "summary": "OpenAI will end support for the ChatGPT desktop app, the Codex command-line tool, and the Codex IDE extension on Intel-based Macs on January 15, 2027.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-24T11:48:44Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 18,
-      "author": "tosh",
-      "likes": 4,
-      "views": 1,
-      "retweets": 0,
-      "text": "OpenAI will end support for the ChatGPT desktop app, the Codex command-line tool, and the Codex IDE extension on Intel-based Macs on January 15, 2027.",
-      "author_name": "tosh"
     },
     {
       "id": "51033019",
