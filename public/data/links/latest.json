@@ -1,187 +1,227 @@
 {
-  "version": "2026-12-25T23:26:39.242Z",
-  "generatedAt": "2026-12-25T23:26:39.242Z",
+  "version": "2026-12-26T14:50:41.385Z",
+  "generatedAt": "2026-12-26T14:50:41.385Z",
   "source": "hn.algolia",
   "items": [
     {
-      "id": "51054983",
-      "title": "Evil Attractor States in LLMs",
-      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-      "summary": "TL;DR • Headline: When left to talk to another copy of themselves about whatever they wanted to, a number of the models I tested from Mistral, xAI (…",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-25T23:17:07Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 15,
-      "author": "crab2",
-      "likes": 1,
-      "views": 0,
-      "retweets": 0,
-      "text": "TL;DR • Headline: When left to talk to another copy of themselves about whatever they wanted to, a number of the models I tested from Mistral, xAI (…",
-      "author_name": "crab2"
-    },
-    {
-      "id": "51054733",
-      "title": "The path to an AI-native SDLC: where and how to start",
-      "url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
-      "summary": "How to start building an AI-native SDLC with Claude Code: the prerequisites, then three steps to set targets, find your longest wait, and fix one bottleneck.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-25T22:45:13Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 17,
-      "author": "cebert",
-      "likes": 3,
-      "views": 0,
-      "retweets": 0,
-      "text": "How to start building an AI-native SDLC with Claude Code: the prerequisites, then three steps to set targets, find your longest wait, and fix one bottleneck.",
-      "author_name": "cebert"
-    },
-    {
-      "id": "51054250",
-      "title": "The case against a zero-sum AI race",
-      "url": "https://restofworld.org/2026/us-china-ai-race-safety/",
-      "summary": "A winner-take-all AI contest between the U.S. and China slows global adoption, sidelines open-weight innovation, and makes the technology less safe.",
+      "id": "51061116",
+      "title": "If AI is so good, why is no one using it?",
+      "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+      "summary": "Lack of trust in a technology devised by tech bros that exhibit contempt for their fellow humans remains a major issue for ordinary people",
       "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-12-25T21:40:17Z",
+      "publishedAt": "2026-12-26T14:04:26Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
-      "score": 21,
-      "author": "runningmike",
-      "likes": 7,
-      "views": 1,
+      "score": 24,
+      "author": "Brajeshwar",
+      "likes": 10,
+      "views": 10,
       "retweets": 0,
-      "text": "A winner-take-all AI contest between the U.S. and China slows global adoption, sidelines open-weight innovation, and makes the technology less safe.",
-      "author_name": "runningmike"
+      "text": "Lack of trust in a technology devised by tech bros that exhibit contempt for their fellow humans remains a major issue for ordinary people",
+      "author_name": "Brajeshwar"
     },
     {
-      "id": "51054130",
-      "title": "I built a text to speech Chrome extension Check it out",
-      "url": "https://chromewebstore.google.com/detail/vibereader-ai-text-to-spe/okipibldhkjehnbopcheggbgmobpceap",
-      "summary": "Text to speech & read aloud with natural AI voices. Listen to webpages, PDFs, Google Docs with word-by-word highlighting. Free plan.",
-      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-12-25T21:26:52Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 30,
-      "author": "intotheabyss999",
-      "likes": 1,
-      "views": 0,
-      "retweets": 0,
-      "text": "Text to speech & read aloud with natural AI voices. Listen to webpages, PDFs, Google Docs with word-by-word highlighting. Free plan.",
-      "author_name": "intotheabyss999"
-    },
-    {
-      "id": "51053782",
-      "title": "Exposed servers reveal how AI agents are going after the US government",
-      "url": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
-      "summary": "Exposed attacker servers uncovered by SOCRadar reveal five campaigns where autonomous AI agents running ARTEX probed 51 U.S. government organizations, breached defense suppliers, and exploited the NemesIIS flaw.",
+      "id": "51061080",
+      "title": "I stopped letting LLMs add numbers on IRS Schedule C statements",
+      "url": "https://taxsnap.v-low.com/notes/deterministic-schedule-c-parser",
+      "summary": "Three silent arithmetic bugs LLMs make on US bank/credit-card PDFs, and how separating pre-LLM regex PII redaction + Python Decimal math eliminated rounding drift.",
       "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-25T20:52:23Z",
+      "publishedAt": "2026-12-26T14:01:55Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
       "score": 18,
-      "author": "ModelForge",
-      "likes": 4,
+      "author": "huaspirit",
+      "likes": 2,
       "views": 0,
       "retweets": 0,
-      "text": "Exposed attacker servers uncovered by SOCRadar reveal five campaigns where autonomous AI agents running ARTEX probed 51 U.S. government organizations, breached defense suppliers, and exploited the NemesIIS flaw.",
-      "author_name": "ModelForge"
+      "text": "Three silent arithmetic bugs LLMs make on US bank/credit-card PDFs, and how separating pre-LLM regex PII redaction + Python Decimal math eliminated rounding drift.",
+      "author_name": "huaspirit"
     },
     {
-      "id": "51053490",
-      "title": "Virtua Fighter – Unused Graphics and Models, Debug Tools, Development History",
-      "url": "https://sudden-desu.net/entry/virtua-fighter/",
-      "summary": "Near the top of the pantheon of the Great Works of Sega’s golden years, alongside legends like Sonic, Bare Knuckle, Phantasy Star, and Sakura Taisen, sits …",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-25T20:25:39Z",
+      "id": "51060978",
+      "title": "German voice actors who fear being dubbed out of existence by AI",
+      "url": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
+      "summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
+      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
+      "publishedAt": "2026-12-26T13:48:56Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 36,
+      "author": "Brotikset",
+      "likes": 22,
+      "views": 20,
+      "retweets": 0,
+      "text": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
+      "author_name": "Brotikset"
+    },
+    {
+      "id": "51060914",
+      "title": "Smaller nations can verify U.S. and Chinese AI",
+      "url": "https://restofworld.org/2026/ai-safety-verification-smaller-nations/",
+      "summary": "The U.N. could help governments in Asia, Africa and Latin America independently verify AI systems and data centers operated by U.S. and Chinese companies.",
+      "interpretation": "这类事件往往暴露真实瓶颈：算力、数据中心和安全性才是大规模落地的关键变量，而不只是模型名称本身。",
+      "publishedAt": "2026-12-26T13:39:32Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
       "score": 16,
-      "author": "Lammy",
+      "author": "donohoe",
       "likes": 2,
       "views": 0,
       "retweets": 0,
-      "text": "Near the top of the pantheon of the Great Works of Sega’s golden years, alongside legends like Sonic, Bare Knuckle, Phantasy Star, and Sakura Taisen, sits …",
-      "author_name": "Lammy"
+      "text": "The U.N. could help governments in Asia, Africa and Latin America independently verify AI systems and data centers operated by U.S. and Chinese companies.",
+      "author_name": "donohoe"
     },
     {
-      "id": "51052631",
-      "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD",
-      "url": "https://blog.cloudflare.com/tepd-disaggregation/",
-      "summary": "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput.",
+      "id": "51060516",
+      "title": "Can LLMs and Digital Twins Replace Market Research? Evidence from the B4P Bench",
+      "url": "https://flovv.github.io/digital-twins-and-b4p-bench/",
+      "summary": "Testing a frontier LLM on 60 German best4planning (B4P) tasks—why longer thinking and web search drop accuracy, and how it matches 2026 digital-twin studies.",
       "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-25T18:57:37Z",
+      "publishedAt": "2026-12-26T12:52:35Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
-      "score": 18,
-      "author": "oleksg",
+      "score": 17,
+      "author": "flovv",
       "likes": 1,
-      "views": 0,
+      "views": 1,
       "retweets": 0,
-      "text": "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput.",
-      "author_name": "oleksg"
+      "text": "Testing a frontier LLM on 60 German best4planning (B4P) tasks—why longer thinking and web search drop accuracy, and how it matches 2026 digital-twin studies.",
+      "author_name": "flovv"
     },
     {
-      "id": "51051158",
-      "title": "Hackers steal KLM employees' personal information in data breach",
-      "url": "https://nltimes.nl/2026/12/25/hackers-steal-klm-employees-personal-information-data-breach",
-      "summary": "Personal data belonging to KLM employees has been stolen, according to De Telegraaf, which cited internal communications sent to employees. A company spokesperson has confirmed that KLM is aware of a security breach involving the online ordering system of a supplier of the airline’s employee uniforms.The stolen informa…",
-      "interpretation": "这类事件往往暴露真实瓶颈：算力、数据中心和安全性才是大规模落地的关键变量，而不只是模型名称本身。",
-      "publishedAt": "2026-12-25T16:38:48Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 29,
-      "author": "Ayandjk",
-      "likes": 11,
-      "views": 0,
-      "retweets": 0,
-      "text": "Personal data belonging to KLM employees has been stolen, according to De Telegraaf, which cited internal communications sent to employees. A company spokesperson has confirmed that KLM is aware of a security breach involving the online ordering system of a supplier of the airline’s employee uniforms.The stolen informa…",
-      "author_name": "Ayandjk"
-    },
-    {
-      "id": "51046820",
-      "title": "OpenAI CEO Sam Altman's $30M Doomsday Bunker [video]",
-      "url": "https://www.youtube.com/watch?v=BBu9gDD5bsQ",
-      "summary": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+      "id": "51058737",
+      "title": "Business Insider: I manage up to 8 AI agents all day at my startup",
+      "url": "https://www.businessinsider.com/i-manage-8-ai-agents-cant-switch-off-2026-12",
+      "summary": "Amrita Bhasin manages up to eight AI agents for design, customer decks, demos, and website work, but struggles to switch off.",
       "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-25T06:44:02Z",
+      "publishedAt": "2026-12-26T08:13:05Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
       "score": 19,
-      "author": "mgh2",
-      "likes": 5,
-      "views": 4,
+      "author": "waetsch",
+      "likes": 3,
+      "views": 5,
       "retweets": 0,
-      "text": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
-      "author_name": "mgh2"
+      "text": "Amrita Bhasin manages up to eight AI agents for design, customer decks, demos, and website work, but struggles to switch off.",
+      "author_name": "waetsch"
+    },
+    {
+      "id": "51058458",
+      "title": "Google, Meta publish their environmental footprint. OpenAI, Anthropic don't",
+      "url": "https://openbutterfly.com/research/ai-environmental-disclosure",
+      "summary": "Which energy, emissions and water figures 36 companies across the AI supply chain publish, how their two Scope 2 figures compare, and whether the reported numbers are consistent.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-26T07:32:15Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 18,
+      "author": "gayot",
+      "likes": 4,
+      "views": 0,
+      "retweets": 0,
+      "text": "Which energy, emissions and water figures 36 companies across the AI supply chain publish, how their two Scope 2 figures compare, and whether the reported numbers are consistent.",
+      "author_name": "gayot"
+    },
+    {
+      "id": "51058175",
+      "title": "AI 'pace-quitting' hits OpenAI, Anthropic, DeepMind in 2026",
+      "url": "https://aiweekly.co/alerts/ai-pace-quitting-hits-openai-anthropic-deepmind-in-2026",
+      "summary": "At least 16 safety researchers and engineers have left or been removed from OpenAI, Anthropic and Google DeepMind since February, and TechCrunch&#039;s…",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-26T06:48:48Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 16,
+      "author": "jethlo",
+      "likes": 2,
+      "views": 0,
+      "retweets": 0,
+      "text": "At least 16 safety researchers and engineers have left or been removed from OpenAI, Anthropic and Google DeepMind since February, and TechCrunch&#039;s…",
+      "author_name": "jethlo"
+    },
+    {
+      "id": "51057999",
+      "title": "OpenAPI-typekit, a maintained successor to OpenAPI-TypeScript and OpenAPI-fetch",
+      "url": "https://github.com/diobriggs/openapi-typekit",
+      "summary": "Maintained TypeScript tooling for OpenAPI 3.0, 3.1 and 3.2: openapi-typekit generates types, a drop-in successor to openapi-typescript, and openapi-typekit-fetch is a typed fetch client for them, a successor to openapi-fetch. - diobriggs/openapi-typekit",
+      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
+      "publishedAt": "2026-12-26T06:15:07Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 32,
+      "author": "ddrizzle99",
+      "likes": 1,
+      "views": 1,
+      "retweets": 0,
+      "text": "Maintained TypeScript tooling for OpenAPI 3.0, 3.1 and 3.2: openapi-typekit generates types, a drop-in successor to openapi-typescript, and openapi-typekit-fetch is a typed fetch client for them, a successor to openapi-fetch. - diobriggs/openapi-typekit",
+      "author_name": "ddrizzle99"
+    },
+    {
+      "id": "51057452",
+      "title": "Mathematicians call for boycott of Anthropic researcher over \"Leanslop\" proofs",
+      "url": "https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/",
+      "summary": "Mathematicians are calling for a boycott of Anthropic researcher Levent Alpöge in an open letter with 547 signatures. They accuse him of submitting 14.58 million lines of deliberately obfuscated Lean code for what he claims are landmark proofs of the abc conjecture, the extended Riemann hypothesis, and more. The letter…",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-26T04:36:13Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 23,
+      "author": "Jimmc414",
+      "likes": 7,
+      "views": 0,
+      "retweets": 0,
+      "text": "Mathematicians are calling for a boycott of Anthropic researcher Levent Alpöge in an open letter with 547 signatures. They accuse him of submitting 14.58 million lines of deliberately obfuscated Lean code for what he claims are landmark proofs of the abc conjecture, the extended Riemann hypothesis, and more. The letter…",
+      "author_name": "Jimmc414"
+    },
+    {
+      "id": "51055593",
+      "title": "Anthropic's New AI Research Data Looks Remarkably to OpenAI and Google's",
+      "url": "https://www.rameznaam.com/p/anthropics-new-ai-research-data-looks",
+      "summary": "Measurement of AI task success and time horizons inside the labs resemble each other much more than they resemble AI forecasts or static benchmarks.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-26T00:24:43Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 18,
+      "author": "Lithuanian",
+      "likes": 4,
+      "views": 2,
+      "retweets": 0,
+      "text": "Measurement of AI task success and time horizons inside the labs resemble each other much more than they resemble AI forecasts or static benchmarks.",
+      "author_name": "Lithuanian"
     },
     {
       "id": "51046649",
@@ -204,46 +244,6 @@
       "author_name": "guessmyname"
     },
     {
-      "id": "51046045",
-      "title": "Research Acceleration: The Jagged Frontier",
-      "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
-      "summary": "OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-25T04:12:33Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 32,
-      "author": "thiagomonteiro",
-      "likes": 3,
-      "views": 1,
-      "retweets": 0,
-      "text": "OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement.",
-      "author_name": "thiagomonteiro"
-    },
-    {
-      "id": "51044907",
-      "title": "70 of 100 B2B SaaS vendors list OpenAI as a subprocessor, 55 list Anthropic",
-      "url": "https://saassubprocessors.com/",
-      "summary": "Search 2875 subprocessors across 100 B2B SaaS vendors, reverse-lookup OpenAI/AWS/Snowflake dependencies, and get email alerts when lists change.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-25T01:02:25Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 18,
-      "author": "xenderlin",
-      "likes": 2,
-      "views": 0,
-      "retweets": 0,
-      "text": "Search 2875 subprocessors across 100 B2B SaaS vendors, reverse-lookup OpenAI/AWS/Snowflake dependencies, and get email alerts when lists change.",
-      "author_name": "xenderlin"
-    },
-    {
       "id": "51043124",
       "title": "PaperCut NG/MF hit by AI-generated zero-day chains; fix not until Dec 28",
       "url": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/",
@@ -264,24 +264,24 @@
       "author_name": "wondersky"
     },
     {
-      "id": "51042083",
-      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-      "url": "https://github.com/openai/codex/issues/70477",
-      "summary": "What version of Codex CLI is running? codex-cli 0.179.0 What subscription do you have? Pro 100 Which model were you using? Astra-6.3 What platform is your computer? No response What terminal emulator and version are you using (if applica...",
+      "id": "51033019",
+      "title": "Palo Alto to acquire 2-year-old Israeli AI cyber startup Terra for $550M",
+      "url": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6",
+      "summary": "The cybersecurity giant confirmed its agreement to acquire the Israeli company, whose AI agents simulate real-world cyberattacks and continuously test corporate defenses.",
       "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-24T20:02:13Z",
+      "publishedAt": "2026-12-24T04:08:19Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
-      "score": 546,
-      "author": "zacalot",
-      "likes": 515,
-      "views": 231,
+      "score": 19,
+      "author": "calebhudson",
+      "likes": 3,
+      "views": 0,
       "retweets": 0,
-      "text": "What version of Codex CLI is running? codex-cli 0.179.0 What subscription do you have? Pro 100 Which model were you using? Astra-6.3 What platform is your computer? No response What terminal emulator and version are you using (if applica...",
-      "author_name": "zacalot"
+      "text": "The cybersecurity giant confirmed its agreement to acquire the Israeli company, whose AI agents simulate real-world cyberattacks and continuously test corporate defenses.",
+      "author_name": "calebhudson"
     },
     {
       "id": "50938915",
