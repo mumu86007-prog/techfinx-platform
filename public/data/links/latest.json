@@ -1,107 +1,227 @@
 {
-  "version": "2026-12-26T14:50:41.385Z",
-  "generatedAt": "2026-12-26T14:50:41.385Z",
+  "version": "2026-12-26T22:42:34.217Z",
+  "generatedAt": "2026-12-26T22:42:34.218Z",
   "source": "hn.algolia",
   "items": [
     {
-      "id": "51061116",
-      "title": "If AI is so good, why is no one using it?",
-      "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
-      "summary": "Lack of trust in a technology devised by tech bros that exhibit contempt for their fellow humans remains a major issue for ordinary people",
+      "id": "51067083",
+      "title": "What 25,000 visiters taught an 80-year-old about building with AI",
+      "url": "https://wisdomtable.ai/story.html",
+      "summary": "An 80-year-old author who is not a programmer built an AI wisdom site on his iPad. What it cost, what broke, and what the critics got right.",
       "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-12-26T14:04:26Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 24,
-      "author": "Brajeshwar",
-      "likes": 10,
-      "views": 10,
-      "retweets": 0,
-      "text": "Lack of trust in a technology devised by tech bros that exhibit contempt for their fellow humans remains a major issue for ordinary people",
-      "author_name": "Brajeshwar"
-    },
-    {
-      "id": "51061080",
-      "title": "I stopped letting LLMs add numbers on IRS Schedule C statements",
-      "url": "https://taxsnap.v-low.com/notes/deterministic-schedule-c-parser",
-      "summary": "Three silent arithmetic bugs LLMs make on US bank/credit-card PDFs, and how separating pre-LLM regex PII redaction + Python Decimal math eliminated rounding drift.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-26T14:01:55Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 18,
-      "author": "huaspirit",
-      "likes": 2,
-      "views": 0,
-      "retweets": 0,
-      "text": "Three silent arithmetic bugs LLMs make on US bank/credit-card PDFs, and how separating pre-LLM regex PII redaction + Python Decimal math eliminated rounding drift.",
-      "author_name": "huaspirit"
-    },
-    {
-      "id": "51060978",
-      "title": "German voice actors who fear being dubbed out of existence by AI",
-      "url": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
-      "summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
-      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-12-26T13:48:56Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 36,
-      "author": "Brotikset",
-      "likes": 22,
-      "views": 20,
-      "retweets": 0,
-      "text": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
-      "author_name": "Brotikset"
-    },
-    {
-      "id": "51060914",
-      "title": "Smaller nations can verify U.S. and Chinese AI",
-      "url": "https://restofworld.org/2026/ai-safety-verification-smaller-nations/",
-      "summary": "The U.N. could help governments in Asia, Africa and Latin America independently verify AI systems and data centers operated by U.S. and Chinese companies.",
-      "interpretation": "这类事件往往暴露真实瓶颈：算力、数据中心和安全性才是大规模落地的关键变量，而不只是模型名称本身。",
-      "publishedAt": "2026-12-26T13:39:32Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 16,
-      "author": "donohoe",
-      "likes": 2,
-      "views": 0,
-      "retweets": 0,
-      "text": "The U.N. could help governments in Asia, Africa and Latin America independently verify AI systems and data centers operated by U.S. and Chinese companies.",
-      "author_name": "donohoe"
-    },
-    {
-      "id": "51060516",
-      "title": "Can LLMs and Digital Twins Replace Market Research? Evidence from the B4P Bench",
-      "url": "https://flovv.github.io/digital-twins-and-b4p-bench/",
-      "summary": "Testing a frontier LLM on 60 German best4planning (B4P) tasks—why longer thinking and web search drop accuracy, and how it matches 2026 digital-twin studies.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-26T12:52:35Z",
+      "publishedAt": "2026-12-26T21:44:25Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
       "score": 17,
-      "author": "flovv",
+      "author": "pmandelstein",
+      "likes": 3,
+      "views": 0,
+      "retweets": 0,
+      "text": "An 80-year-old author who is not a programmer built an AI wisdom site on his iPad. What it cost, what broke, and what the critics got right.",
+      "author_name": "pmandelstein"
+    },
+    {
+      "id": "51066924",
+      "title": "Interview with Depressed AI PM 2026",
+      "url": "https://www.youtube.com/watch?v=gSd9tSn4i3s",
+      "summary": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
+      "publishedAt": "2026-12-26T21:29:21Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 15,
+      "author": "Betelbuddy",
+      "likes": 1,
+      "views": 0,
+      "retweets": 0,
+      "text": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+      "author_name": "Betelbuddy"
+    },
+    {
+      "id": "51066902",
+      "title": "How Coding with AI Made Me a Dumber Software Engineer",
+      "url": "https://www.youtube.com/watch?v=WHIRZWgNsHo",
+      "summary": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
+      "publishedAt": "2026-12-26T21:27:34Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 19,
+      "author": "piorus",
+      "likes": 5,
+      "views": 0,
+      "retweets": 0,
+      "text": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+      "author_name": "piorus"
+    },
+    {
+      "id": "51066888",
+      "title": "Shot in Training to Sovereign Defense AI [video]",
+      "url": "https://www.youtube.com/watch?v=dtqK4oeLp70",
+      "summary": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
+      "publishedAt": "2026-12-26T21:26:02Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 15,
+      "author": "ClearwayLaw",
       "likes": 1,
       "views": 1,
       "retweets": 0,
-      "text": "Testing a frontier LLM on 60 German best4planning (B4P) tasks—why longer thinking and web search drop accuracy, and how it matches 2026 digital-twin studies.",
-      "author_name": "flovv"
+      "text": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+      "author_name": "ClearwayLaw"
+    },
+    {
+      "id": "51066521",
+      "title": "AI Videos are just like Six Seven",
+      "url": "https://idiallo.com/blog/ai-videos-are-six-seven",
+      "summary": "AI video are like six seven. They generate a lot of buzz, people swear by it, yet they are empty of meaning. They exist not to make a point. They are the point.",
+      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
+      "publishedAt": "2026-12-26T20:54:30Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 18,
+      "author": "firefoxd",
+      "likes": 4,
+      "views": 1,
+      "retweets": 0,
+      "text": "AI video are like six seven. They generate a lot of buzz, people swear by it, yet they are empty of meaning. They exist not to make a point. They are the point.",
+      "author_name": "firefoxd"
+    },
+    {
+      "id": "51066335",
+      "title": "Laminar: Your desktop, on every screen",
+      "url": "https://laminardesktop.org/",
+      "summary": "Use your Mac, PC, or Linux computer from your phone, laptop, TV, or Steam Deck. Answer a coding agent, dictate, or play games. It’s free and open source.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-26T20:36:47Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 15,
+      "author": "vikrum",
+      "likes": 1,
+      "views": 0,
+      "retweets": 0,
+      "text": "Use your Mac, PC, or Linux computer from your phone, laptop, TV, or Steam Deck. Answer a coding agent, dictate, or play games. It’s free and open source.",
+      "author_name": "vikrum"
+    },
+    {
+      "id": "51066272",
+      "title": "Sam Altman's $30M doomsday prep compound as he prepares for the end times",
+      "url": "https://nypost.com/2026/12/21/us-news/openai-ceo-sam-altman-spends-30m-on-sprawling-napa-valley-compound-with-doomsday-bunker/",
+      "summary": "OpenAI CEO Sam Altman’s Napa Valley ranch is undergoing $14 million in upgrades as Silicon Valley elites prepare for potential AI catastrophes, civil unrest and doomsday scenarios.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-26T20:31:15Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 28,
+      "author": "Levitating",
+      "likes": 14,
+      "views": 4,
+      "retweets": 0,
+      "text": "OpenAI CEO Sam Altman’s Napa Valley ranch is undergoing $14 million in upgrades as Silicon Valley elites prepare for potential AI catastrophes, civil unrest and doomsday scenarios.",
+      "author_name": "Levitating"
+    },
+    {
+      "id": "51066020",
+      "title": "zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0",
+      "url": "https://github.com/MuhammadSadiyev/zllm",
+      "summary": "Hardware-native CPU, GPU & NVMe acceleration for local LLMs: 13x-21.5x RAG prefill, 6.86x lm_head (D_KL=0.044), 12.9x FFN kernels - MuhammadSadiyev/zllm",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-26T20:11:08Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 35,
+      "author": "xabarquti",
+      "likes": 4,
+      "views": 0,
+      "retweets": 0,
+      "text": "Hardware-native CPU, GPU & NVMe acceleration for local LLMs: 13x-21.5x RAG prefill, 6.86x lm_head (D_KL=0.044), 12.9x FFN kernels - MuhammadSadiyev/zllm",
+      "author_name": "xabarquti"
+    },
+    {
+      "id": "51065320",
+      "title": "PixelDrawer: Giving AI agents pixel-level control over sprite animations",
+      "url": "https://llazzaro.itch.io/pixeldrawer/devlog/1915891/how-to-keep-pixel-art-stable-with-an-ai-agent-in-pixeldrawer",
+      "summary": "How to keep pixel art stable with an AI agent in PixelDrawer - PixelDrawer — Pixel Art &amp; Sprite Animation MCP Server by llazzaro",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-26T19:16:10Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 15,
+      "author": "llazzaro",
+      "likes": 1,
+      "views": 0,
+      "retweets": 0,
+      "text": "How to keep pixel art stable with an AI agent in PixelDrawer - PixelDrawer — Pixel Art &amp; Sprite Animation MCP Server by llazzaro",
+      "author_name": "llazzaro"
+    },
+    {
+      "id": "51065124",
+      "title": "A C++ compiler that is 40 times faster than GCC",
+      "url": "https://lemire.me/blog/2026/12/26/a-c-compiler-that-is-40-times-faster-than-gcc/",
+      "summary": "A few hours ago, a compiler called FTLC appeared. It promises to compile C and C++ much faster. FTLC is an unusual compiler. An object file (.o) contains your source code, and the machine code is generated when you link. The compiler sees the whole program at once. It optimizes maximally (-O3) by default, and &hellip;…",
+      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
+      "publishedAt": "2026-12-26T19:01:49Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 39,
+      "author": "usdogu",
+      "likes": 23,
+      "views": 10,
+      "retweets": 0,
+      "text": "A few hours ago, a compiler called FTLC appeared. It promises to compile C and C++ much faster. FTLC is an unusual compiler. An object file (.o) contains your source code, and the machine code is generated when you link. The compiler sees the whole program at once. It optimizes maximally (-O3) by default, and &hellip;…",
+      "author_name": "usdogu"
+    },
+    {
+      "id": "51063590",
+      "title": "Zerostack, the lightweight coding agent supports OpenAI subscriptions",
+      "url": "https://github.com/gi-dellav/zerostack/releases/tag/v1.8.8",
+      "summary": "Lightweight coding agent written in Rust, optimized for memory footprint and performance - Release v1.8.8 · gi-dellav/zerostack",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-26T17:06:04Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 30,
+      "author": "gidellav",
+      "likes": 1,
+      "views": 0,
+      "retweets": 0,
+      "text": "Lightweight coding agent written in Rust, optimized for memory footprint and performance - Release v1.8.8 · gi-dellav/zerostack",
+      "author_name": "gidellav"
     },
     {
       "id": "51058737",
@@ -118,7 +238,7 @@
       "score": 19,
       "author": "waetsch",
       "likes": 3,
-      "views": 5,
+      "views": 6,
       "retweets": 0,
       "text": "Amrita Bhasin manages up to eight AI agents for design, customer decks, demos, and website work, but struggles to switch off.",
       "author_name": "waetsch"
@@ -264,26 +384,6 @@
       "author_name": "wondersky"
     },
     {
-      "id": "51033019",
-      "title": "Palo Alto to acquire 2-year-old Israeli AI cyber startup Terra for $550M",
-      "url": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6",
-      "summary": "The cybersecurity giant confirmed its agreement to acquire the Israeli company, whose AI agents simulate real-world cyberattacks and continuously test corporate defenses.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-24T04:08:19Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 19,
-      "author": "calebhudson",
-      "likes": 3,
-      "views": 0,
-      "retweets": 0,
-      "text": "The cybersecurity giant confirmed its agreement to acquire the Israeli company, whose AI agents simulate real-world cyberattacks and continuously test corporate defenses.",
-      "author_name": "calebhudson"
-    },
-    {
       "id": "50938915",
       "title": "Replit built its own billing – is this the SaaSpocalypse for fintech?",
       "url": "https://getlago.com/blog/replit-built-its-own-billing-saaspocalypse-fintech",
@@ -302,46 +402,6 @@
       "retweets": 0,
       "text": "Replit built its own billing. What its migration, real-time balances and pricing architecture reveal about build versus buy and fintech defensibility.",
       "author_name": "jdenquin"
-    },
-    {
-      "id": "50922106",
-      "title": "FTC Secures $16M Order Against Klarna for Falsely Promising Buyer Protection",
-      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-secures-16-million-order-against-buy-now-pay-later-fintech-klarna-falsely-promising-buyer",
-      "summary": "Klarna, a major provider of buy now, pay later plans, will pay $16 million to settle Federal Trade Commission allegations that the company deceived consumers by falsely claiming that it provides bu",
-      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-12-16T16:44:42Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 15,
-      "author": "ChrisArchitect",
-      "likes": 1,
-      "views": 0,
-      "retweets": 0,
-      "text": "Klarna, a major provider of buy now, pay later plans, will pay $16 million to settle Federal Trade Commission allegations that the company deceived consumers by falsely claiming that it provides bu",
-      "author_name": "ChrisArchitect"
-    },
-    {
-      "id": "50866944",
-      "title": "Move Fast with Stable Infra: Fintech Engineering in the Age of AI",
-      "url": "https://www.tianjerry.com/blog/move-fast-with-stable-infra-fintech-engineering-ai",
-      "summary": "AI made moving fast a given. In fintech, the edge is stability, security, and data correctness: engineering values built on experience and taste, not speed alone.",
-      "interpretation": "这类内容通常反映金融基础设施、监管边界或客户风险控制正在被重新定义，意味着行业真正的竞争将落在合规与规模效率上。",
-      "publishedAt": "2026-12-12T16:34:54Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 17,
-      "author": "t7y",
-      "likes": 1,
-      "views": 0,
-      "retweets": 0,
-      "text": "AI made moving fast a given. In fintech, the edge is stability, security, and data correctness: engineering values built on experience and taste, not speed alone.",
-      "author_name": "t7y"
     }
   ]
 }
