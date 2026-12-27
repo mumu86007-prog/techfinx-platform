@@ -1,127 +1,67 @@
 {
-  "version": "2026-12-26T22:42:34.217Z",
-  "generatedAt": "2026-12-26T22:42:34.218Z",
+  "version": "2026-12-27T15:15:04.658Z",
+  "generatedAt": "2026-12-27T15:15:04.658Z",
   "source": "hn.algolia",
   "items": [
     {
-      "id": "51067083",
-      "title": "What 25,000 visiters taught an 80-year-old about building with AI",
-      "url": "https://wisdomtable.ai/story.html",
-      "summary": "An 80-year-old author who is not a programmer built an AI wisdom site on his iPad. What it cost, what broke, and what the critics got right.",
-      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-12-26T21:44:25Z",
+      "id": "51074530",
+      "title": "Vrakhir – The AI-agent-first Yoast alternative. Fast native CLI",
+      "url": "https://github.com/sergiotapia/vrakhir",
+      "summary": "The AI-agent-first Yoast alternative. A fast native CLI in Blood for SEO, readability, schema, and AEO audits with built-in SQLite history. - sergiotapia/vrakhir",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-27T15:00:43Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 30,
+      "author": "sergiotapia",
+      "likes": 1,
+      "views": 0,
+      "retweets": 0,
+      "text": "The AI-agent-first Yoast alternative. A fast native CLI in Blood for SEO, readability, schema, and AEO audits with built-in SQLite history. - sergiotapia/vrakhir",
+      "author_name": "sergiotapia"
+    },
+    {
+      "id": "51074429",
+      "title": "AI Shopping Agents Are Still a Negotiation, Not a Market",
+      "url": "https://epyhia.com/ai-shopping-agents-are-still-a-negotiation-not-a-market",
+      "summary": "The talk of an agentic shopping revolution is moving faster than the shoppers. Amazon is in talks with OpenAI and Meta to let their AI shopping agents operate on its marketplace, but no agreement has…",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-27T14:53:19Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
       "score": 17,
-      "author": "pmandelstein",
-      "likes": 3,
-      "views": 0,
-      "retweets": 0,
-      "text": "An 80-year-old author who is not a programmer built an AI wisdom site on his iPad. What it cost, what broke, and what the critics got right.",
-      "author_name": "pmandelstein"
-    },
-    {
-      "id": "51066924",
-      "title": "Interview with Depressed AI PM 2026",
-      "url": "https://www.youtube.com/watch?v=gSd9tSn4i3s",
-      "summary": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
-      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-12-26T21:29:21Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 15,
-      "author": "Betelbuddy",
+      "author": "arbuge",
       "likes": 1,
       "views": 0,
       "retweets": 0,
-      "text": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
-      "author_name": "Betelbuddy"
+      "text": "The talk of an agentic shopping revolution is moving faster than the shoppers. Amazon is in talks with OpenAI and Meta to let their AI shopping agents operate on its marketplace, but no agreement has…",
+      "author_name": "arbuge"
     },
     {
-      "id": "51066902",
-      "title": "How Coding with AI Made Me a Dumber Software Engineer",
-      "url": "https://www.youtube.com/watch?v=WHIRZWgNsHo",
+      "id": "51070772",
+      "title": "OpenAI's AI Agents Got Married. Look at What the Human Said [video]",
+      "url": "https://www.youtube.com/watch?v=IGUfJeCfVQQ",
       "summary": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
-      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-12-26T21:27:34Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 19,
-      "author": "piorus",
-      "likes": 5,
-      "views": 0,
-      "retweets": 0,
-      "text": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
-      "author_name": "piorus"
-    },
-    {
-      "id": "51066888",
-      "title": "Shot in Training to Sovereign Defense AI [video]",
-      "url": "https://www.youtube.com/watch?v=dtqK4oeLp70",
-      "summary": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
-      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-12-26T21:26:02Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 15,
-      "author": "ClearwayLaw",
-      "likes": 1,
-      "views": 1,
-      "retweets": 0,
-      "text": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
-      "author_name": "ClearwayLaw"
-    },
-    {
-      "id": "51066521",
-      "title": "AI Videos are just like Six Seven",
-      "url": "https://idiallo.com/blog/ai-videos-are-six-seven",
-      "summary": "AI video are like six seven. They generate a lot of buzz, people swear by it, yet they are empty of meaning. They exist not to make a point. They are the point.",
-      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-12-26T20:54:30Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 18,
-      "author": "firefoxd",
-      "likes": 4,
-      "views": 1,
-      "retweets": 0,
-      "text": "AI video are like six seven. They generate a lot of buzz, people swear by it, yet they are empty of meaning. They exist not to make a point. They are the point.",
-      "author_name": "firefoxd"
-    },
-    {
-      "id": "51066335",
-      "title": "Laminar: Your desktop, on every screen",
-      "url": "https://laminardesktop.org/",
-      "summary": "Use your Mac, PC, or Linux computer from your phone, laptop, TV, or Steam Deck. Answer a coding agent, dictate, or play games. It’s free and open source.",
       "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-26T20:36:47Z",
+      "publishedAt": "2026-12-27T05:41:12Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
       "score": 15,
-      "author": "vikrum",
+      "author": "BahmanTimas",
       "likes": 1,
       "views": 0,
       "retweets": 0,
-      "text": "Use your Mac, PC, or Linux computer from your phone, laptop, TV, or Steam Deck. Answer a coding agent, dictate, or play games. It’s free and open source.",
-      "author_name": "vikrum"
+      "text": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+      "author_name": "BahmanTimas"
     },
     {
       "id": "51066272",
@@ -135,113 +75,13 @@
         "AI",
         "科技"
       ],
-      "score": 28,
+      "score": 35,
       "author": "Levitating",
-      "likes": 14,
-      "views": 4,
+      "likes": 21,
+      "views": 6,
       "retweets": 0,
       "text": "OpenAI CEO Sam Altman’s Napa Valley ranch is undergoing $14 million in upgrades as Silicon Valley elites prepare for potential AI catastrophes, civil unrest and doomsday scenarios.",
       "author_name": "Levitating"
-    },
-    {
-      "id": "51066020",
-      "title": "zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0",
-      "url": "https://github.com/MuhammadSadiyev/zllm",
-      "summary": "Hardware-native CPU, GPU & NVMe acceleration for local LLMs: 13x-21.5x RAG prefill, 6.86x lm_head (D_KL=0.044), 12.9x FFN kernels - MuhammadSadiyev/zllm",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-26T20:11:08Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 35,
-      "author": "xabarquti",
-      "likes": 4,
-      "views": 0,
-      "retweets": 0,
-      "text": "Hardware-native CPU, GPU & NVMe acceleration for local LLMs: 13x-21.5x RAG prefill, 6.86x lm_head (D_KL=0.044), 12.9x FFN kernels - MuhammadSadiyev/zllm",
-      "author_name": "xabarquti"
-    },
-    {
-      "id": "51065320",
-      "title": "PixelDrawer: Giving AI agents pixel-level control over sprite animations",
-      "url": "https://llazzaro.itch.io/pixeldrawer/devlog/1915891/how-to-keep-pixel-art-stable-with-an-ai-agent-in-pixeldrawer",
-      "summary": "How to keep pixel art stable with an AI agent in PixelDrawer - PixelDrawer — Pixel Art &amp; Sprite Animation MCP Server by llazzaro",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-26T19:16:10Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 15,
-      "author": "llazzaro",
-      "likes": 1,
-      "views": 0,
-      "retweets": 0,
-      "text": "How to keep pixel art stable with an AI agent in PixelDrawer - PixelDrawer — Pixel Art &amp; Sprite Animation MCP Server by llazzaro",
-      "author_name": "llazzaro"
-    },
-    {
-      "id": "51065124",
-      "title": "A C++ compiler that is 40 times faster than GCC",
-      "url": "https://lemire.me/blog/2026/12/26/a-c-compiler-that-is-40-times-faster-than-gcc/",
-      "summary": "A few hours ago, a compiler called FTLC appeared. It promises to compile C and C++ much faster. FTLC is an unusual compiler. An object file (.o) contains your source code, and the machine code is generated when you link. The compiler sees the whole program at once. It optimizes maximally (-O3) by default, and &hellip;…",
-      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-12-26T19:01:49Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 39,
-      "author": "usdogu",
-      "likes": 23,
-      "views": 10,
-      "retweets": 0,
-      "text": "A few hours ago, a compiler called FTLC appeared. It promises to compile C and C++ much faster. FTLC is an unusual compiler. An object file (.o) contains your source code, and the machine code is generated when you link. The compiler sees the whole program at once. It optimizes maximally (-O3) by default, and &hellip;…",
-      "author_name": "usdogu"
-    },
-    {
-      "id": "51063590",
-      "title": "Zerostack, the lightweight coding agent supports OpenAI subscriptions",
-      "url": "https://github.com/gi-dellav/zerostack/releases/tag/v1.8.8",
-      "summary": "Lightweight coding agent written in Rust, optimized for memory footprint and performance - Release v1.8.8 · gi-dellav/zerostack",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-26T17:06:04Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 30,
-      "author": "gidellav",
-      "likes": 1,
-      "views": 0,
-      "retweets": 0,
-      "text": "Lightweight coding agent written in Rust, optimized for memory footprint and performance - Release v1.8.8 · gi-dellav/zerostack",
-      "author_name": "gidellav"
-    },
-    {
-      "id": "51058737",
-      "title": "Business Insider: I manage up to 8 AI agents all day at my startup",
-      "url": "https://www.businessinsider.com/i-manage-8-ai-agents-cant-switch-off-2026-12",
-      "summary": "Amrita Bhasin manages up to eight AI agents for design, customer decks, demos, and website work, but struggles to switch off.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-26T08:13:05Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 19,
-      "author": "waetsch",
-      "likes": 3,
-      "views": 6,
-      "retweets": 0,
-      "text": "Amrita Bhasin manages up to eight AI agents for design, customer decks, demos, and website work, but struggles to switch off.",
-      "author_name": "waetsch"
     },
     {
       "id": "51058458",
@@ -284,26 +124,6 @@
       "author_name": "jethlo"
     },
     {
-      "id": "51057999",
-      "title": "OpenAPI-typekit, a maintained successor to OpenAPI-TypeScript and OpenAPI-fetch",
-      "url": "https://github.com/diobriggs/openapi-typekit",
-      "summary": "Maintained TypeScript tooling for OpenAPI 3.0, 3.1 and 3.2: openapi-typekit generates types, a drop-in successor to openapi-typescript, and openapi-typekit-fetch is a typed fetch client for them, a successor to openapi-fetch. - diobriggs/openapi-typekit",
-      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-12-26T06:15:07Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 32,
-      "author": "ddrizzle99",
-      "likes": 1,
-      "views": 1,
-      "retweets": 0,
-      "text": "Maintained TypeScript tooling for OpenAPI 3.0, 3.1 and 3.2: openapi-typekit generates types, a drop-in successor to openapi-typescript, and openapi-typekit-fetch is a typed fetch client for them, a successor to openapi-fetch. - diobriggs/openapi-typekit",
-      "author_name": "ddrizzle99"
-    },
-    {
       "id": "51057452",
       "title": "Mathematicians call for boycott of Anthropic researcher over \"Leanslop\" proofs",
       "url": "https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/",
@@ -318,30 +138,10 @@
       "score": 23,
       "author": "Jimmc414",
       "likes": 7,
-      "views": 0,
+      "views": 3,
       "retweets": 0,
       "text": "Mathematicians are calling for a boycott of Anthropic researcher Levent Alpöge in an open letter with 547 signatures. They accuse him of submitting 14.58 million lines of deliberately obfuscated Lean code for what he claims are landmark proofs of the abc conjecture, the extended Riemann hypothesis, and more. The letter…",
       "author_name": "Jimmc414"
-    },
-    {
-      "id": "51055593",
-      "title": "Anthropic's New AI Research Data Looks Remarkably to OpenAI and Google's",
-      "url": "https://www.rameznaam.com/p/anthropics-new-ai-research-data-looks",
-      "summary": "Measurement of AI task success and time horizons inside the labs resemble each other much more than they resemble AI forecasts or static benchmarks.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-26T00:24:43Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 18,
-      "author": "Lithuanian",
-      "likes": 4,
-      "views": 2,
-      "retweets": 0,
-      "text": "Measurement of AI task success and time horizons inside the labs resemble each other much more than they resemble AI forecasts or static benchmarks.",
-      "author_name": "Lithuanian"
     },
     {
       "id": "51046649",
@@ -402,6 +202,46 @@
       "retweets": 0,
       "text": "Replit built its own billing. What its migration, real-time balances and pricing architecture reveal about build versus buy and fintech defensibility.",
       "author_name": "jdenquin"
+    },
+    {
+      "id": "50922106",
+      "title": "FTC Secures $16M Order Against Klarna for Falsely Promising Buyer Protection",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-secures-16-million-order-against-buy-now-pay-later-fintech-klarna-falsely-promising-buyer",
+      "summary": "Klarna, a major provider of buy now, pay later plans, will pay $16 million to settle Federal Trade Commission allegations that the company deceived consumers by falsely claiming that it provides bu",
+      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
+      "publishedAt": "2026-12-16T16:44:42Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 15,
+      "author": "ChrisArchitect",
+      "likes": 1,
+      "views": 0,
+      "retweets": 0,
+      "text": "Klarna, a major provider of buy now, pay later plans, will pay $16 million to settle Federal Trade Commission allegations that the company deceived consumers by falsely claiming that it provides bu",
+      "author_name": "ChrisArchitect"
+    },
+    {
+      "id": "50866944",
+      "title": "Move Fast with Stable Infra: Fintech Engineering in the Age of AI",
+      "url": "https://www.tianjerry.com/blog/move-fast-with-stable-infra-fintech-engineering-ai",
+      "summary": "AI made moving fast a given. In fintech, the edge is stability, security, and data correctness: engineering values built on experience and taste, not speed alone.",
+      "interpretation": "这类内容通常反映金融基础设施、监管边界或客户风险控制正在被重新定义，意味着行业真正的竞争将落在合规与规模效率上。",
+      "publishedAt": "2026-12-12T16:34:54Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 17,
+      "author": "t7y",
+      "likes": 1,
+      "views": 0,
+      "retweets": 0,
+      "text": "AI made moving fast a given. In fintech, the edge is stability, security, and data correctness: engineering values built on experience and taste, not speed alone.",
+      "author_name": "t7y"
     }
   ]
 }
