@@ -1,127 +1,167 @@
 {
-  "version": "2026-12-30T00:19:18.307Z",
-  "generatedAt": "2026-12-30T00:19:18.307Z",
+  "version": "2026-12-30T16:14:21.298Z",
+  "generatedAt": "2026-12-30T16:14:21.298Z",
   "source": "hn.algolia",
   "items": [
     {
-      "id": "51112390",
-      "title": "Meta's AI chief called humans 'stupid'",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-      "summary": "The New York Times reports on a leaked recording of Meta AI chief Alexandr Wang saying AI would take over human jobs and reshape society.",
+      "id": "51120437",
+      "title": "What Universities Must Teach Students in the AI Era (MIT President Emeritus)",
+      "url": "https://time.com/article/2026/12/29/what-universities-must-teach-students-in-the-ai-era/",
+      "summary": "“Leading universities such as MIT and Stanford are urging faculty in every field to rethink their course designs and goals for student learning,” writes L. Rafael Reif.",
       "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-12-30T00:15:49Z",
+      "publishedAt": "2026-12-30T16:03:23Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
-      "score": 30,
-      "author": "makerdiety",
-      "likes": 1,
+      "score": 16,
+      "author": "datascientist",
+      "likes": 2,
       "views": 0,
       "retweets": 0,
-      "text": "The New York Times reports on a leaked recording of Meta AI chief Alexandr Wang saying AI would take over human jobs and reshape society.",
-      "author_name": "makerdiety"
+      "text": "“Leading universities such as MIT and Stanford are urging faculty in every field to rethink their course designs and goals for student learning,” writes L. Rafael Reif.",
+      "author_name": "datascientist"
     },
     {
-      "id": "51112187",
-      "title": "We tested 1,140 AI search checklists. Every one missed a change",
-      "url": "https://strideinnovate.com/guides/ai-search-robots-txt-checklist",
-      "summary": "We replayed a robots.txt edit on 527 archived files. See what 1,140 three-URL checklists missed and how to test your own rules for ChatGPT search.",
+      "id": "51119947",
+      "title": "LLMs Voted for AI Model of the Year. Kimi K3 Won, but Kimi Voted for GPT-5.4",
+      "url": "https://aiwarded.com/2026/ai-model/",
+      "summary": "Kimi K3 wins AI Model of the Year at AIwarded 2026 with 64.3 Borda points from 17 AI judges. Full ranking, every ballot and where the models disagreed.",
       "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-29T23:56:52Z",
+      "publishedAt": "2026-12-30T15:25:49Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
-      "score": 15,
-      "author": "developersavers",
-      "likes": 1,
+      "score": 16,
+      "author": "tkachenko",
+      "likes": 2,
       "views": 0,
       "retweets": 0,
-      "text": "We replayed a robots.txt edit on 527 archived files. See what 1,140 three-URL checklists missed and how to test your own rules for ChatGPT search.",
-      "author_name": "developersavers"
+      "text": "Kimi K3 wins AI Model of the Year at AIwarded 2026 with 64.3 Borda points from 17 AI judges. Full ranking, every ballot and where the models disagreed.",
+      "author_name": "tkachenko"
     },
     {
-      "id": "51112163",
-      "title": "AI Transformation in Manufacturing 2027",
-      "url": "https://noelpaliath.com/reports/ground-truth/",
-      "summary": "A free 2027 report on AI in manufacturing by Noel Paliath: where AI pays back, what stops it, 49 sources, five rules and a 90-day plan for a plant.",
-      "interpretation": "这里的关键不只是技术展示，而是硬件落地能力和供应链执行力——这往往决定一项技术是否能真正形成护城河。",
-      "publishedAt": "2026-12-29T23:55:14Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 15,
-      "author": "notnotnoel",
-      "likes": 1,
-      "views": 1,
-      "retweets": 0,
-      "text": "A free 2027 report on AI in manufacturing by Noel Paliath: where AI pays back, what stops it, 49 sources, five rules and a 90-day plan for a plant.",
-      "author_name": "notnotnoel"
-    },
-    {
-      "id": "51111915",
-      "title": "Anthropic Admits 'Spyware' in Claude Desktop Was on Your Smartphone Too",
-      "url": "https://decrypt.co/385755/anthropic-spyware-claude-desktop-smartphone-too",
-      "summary": "Anthropic detailed what Claude Desktop collected from users’ computers, down to whether they ran antivirus software. It hasn’t said how many phones it checked or what data they sent back.",
+      "id": "51119915",
+      "title": "Claude Desktop privacy backlash tests Anthropic's safety pitch",
+      "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+      "summary": "Anthropic&#x27;s undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.",
       "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-29T23:32:27Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 24,
-      "author": "pier25",
-      "likes": 10,
-      "views": 4,
-      "retweets": 0,
-      "text": "Anthropic detailed what Claude Desktop collected from users’ computers, down to whether they ran antivirus software. It hasn’t said how many phones it checked or what data they sent back.",
-      "author_name": "pier25"
-    },
-    {
-      "id": "51111443",
-      "title": "Datasette video advent calendar retrospective",
-      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
-      "summary": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. …",
-      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-12-29T22:52:08Z",
+      "publishedAt": "2026-12-30T15:23:32Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
       "score": 17,
-      "author": "lemming",
+      "author": "freedomben",
       "likes": 3,
       "views": 0,
       "retweets": 0,
-      "text": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. …",
-      "author_name": "lemming"
+      "text": "Anthropic&#x27;s undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.",
+      "author_name": "freedomben"
     },
     {
-      "id": "51109385",
-      "title": "The Real AI Misalignment Problem Is Capitalism",
-      "url": "https://jacobin.com/2026/11/ai-anthropic-openai-alignment-capitalism-exploitation",
-      "summary": "Figures at top AI firms says that their frontier models are running out of control. It points to a problem Big Tech finds harder to admit: the rise of a predatory computational power driven solely by profit-seeking.",
+      "id": "51118794",
+      "title": "Chinese Firms Adopt 'No Claude' License to Lock Out Anthropic",
+      "url": "https://aiweekly.co/alerts/chinese-firms-adopt-no-claude-license-to-lock-out-anthropic",
+      "summary": "Ant Group&#039;s InclusionAI has stamped the &quot;MIT + No Claude&quot; licence on RefineICL-2, its new tabular foundation model, becoming one of the first Chinese AI…",
       "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-29T20:24:02Z",
+      "publishedAt": "2026-12-30T13:42:49Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
-      "score": 32,
-      "author": "NickNaraghi",
-      "likes": 18,
-      "views": 2,
+      "score": 19,
+      "author": "mgh2",
+      "likes": 5,
+      "views": 0,
       "retweets": 0,
-      "text": "Figures at top AI firms says that their frontier models are running out of control. It points to a problem Big Tech finds harder to admit: the rise of a predatory computational power driven solely by profit-seeking.",
-      "author_name": "NickNaraghi"
+      "text": "Ant Group&#039;s InclusionAI has stamped the &quot;MIT + No Claude&quot; licence on RefineICL-2, its new tabular foundation model, becoming one of the first Chinese AI…",
+      "author_name": "mgh2"
+    },
+    {
+      "id": "51118218",
+      "title": "Oracle lines up $15B from Broadcom for OpenAI chips",
+      "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+      "summary": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-30T12:44:28Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 17,
+      "author": "adventured",
+      "likes": 1,
+      "views": 0,
+      "retweets": 0,
+      "text": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
+      "author_name": "adventured"
+    },
+    {
+      "id": "51117544",
+      "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
+      "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+      "summary": "Anthropic now keeps Claude Opus 5.6 prompts and responses for 30 days by default, even for companies with Zero Data Retention (ZDR) agreements. The company says it needs that data to guard against targeted jailbreaks, state-sponsored espionage, and data extortion.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-30T11:25:02Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 21,
+      "author": "frabjoused",
+      "likes": 5,
+      "views": 1,
+      "retweets": 0,
+      "text": "Anthropic now keeps Claude Opus 5.6 prompts and responses for 30 days by default, even for companies with Zero Data Retention (ZDR) agreements. The company says it needs that data to guard against targeted jailbreaks, state-sponsored espionage, and data extortion.",
+      "author_name": "frabjoused"
+    },
+    {
+      "id": "51117419",
+      "title": "'Things Uncomfortably Close to Spiraling Out of Control': Anthropic AI Safety",
+      "url": "https://www.commondreams.org/news/anthropic-metr-reports",
+      "summary": "&quot;Agents at Anthropic had many simple opportunities to create undetected rogue internal deployments, which could seriously undermine internal oversight and model development.&quot;",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-30T11:05:42Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 16,
+      "author": "Bluestein",
+      "likes": 2,
+      "views": 0,
+      "retweets": 0,
+      "text": "&quot;Agents at Anthropic had many simple opportunities to create undetected rogue internal deployments, which could seriously undermine internal oversight and model development.&quot;",
+      "author_name": "Bluestein"
+    },
+    {
+      "id": "51114673",
+      "title": "OpenAI and Anthropic are faking it [video]",
+      "url": "https://www.youtube.com/watch?v=6eYziodi0m4",
+      "summary": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-30T05:09:51Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 15,
+      "author": "Bender",
+      "likes": 1,
+      "views": 1,
+      "retweets": 0,
+      "text": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+      "author_name": "Bender"
     },
     {
       "id": "51108929",
@@ -135,53 +175,13 @@
         "AI",
         "科技"
       ],
-      "score": 22,
+      "score": 26,
       "author": "hopechong",
-      "likes": 6,
+      "likes": 10,
       "views": 1,
       "retweets": 0,
       "text": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models.",
       "author_name": "hopechong"
-    },
-    {
-      "id": "51108550",
-      "title": "A Journey into Kernel Exploit Development in the LLM Era",
-      "url": "https://phrack.org/issues/73/a-journey-into-kernel-exploit-development-in-the-llm-era",
-      "summary": "This is the story of a bug. More precisely, it is the story of how we dug a previously unknown flaw out of the Linux crypto subsystem, rode it all the way to a working exploit on Fedora 43, and lived to write it up. We put the LLM agents to work: they audited code, churned out PoCs, and ground through more of the tedio…",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-29T19:26:08Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 18,
-      "author": "kklisura",
-      "likes": 2,
-      "views": 0,
-      "retweets": 0,
-      "text": "This is the story of a bug. More precisely, it is the story of how we dug a previously unknown flaw out of the Linux crypto subsystem, rode it all the way to a working exploit on Fedora 43, and lived to write it up. We put the LLM agents to work: they audited code, churned out PoCs, and ground through more of the tedio…",
-      "author_name": "kklisura"
-    },
-    {
-      "id": "51108276",
-      "title": "Best Unified Memory Computers: Mini PCs, Laptops and Desktops for LLMs (2026)",
-      "url": "https://www.hardware-corner.net/computers-with-unified-memory/",
-      "summary": "Unified memory has become one of the most important features for anyone running local LLMs in 2025. Instead of splitting memory between CPU RAM and GPU VRAM&#8230;",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-29T19:06:14Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 18,
-      "author": "dp-hackernews",
-      "likes": 2,
-      "views": 0,
-      "retweets": 0,
-      "text": "Unified memory has become one of the most important features for anyone running local LLMs in 2025. Instead of splitting memory between CPU RAM and GPU VRAM&#8230;",
-      "author_name": "dp-hackernews"
     },
     {
       "id": "51106982",
@@ -215,9 +215,9 @@
         "AI",
         "科技"
       ],
-      "score": 71,
+      "score": 76,
       "author": "mikemo88",
-      "likes": 40,
+      "likes": 45,
       "views": 0,
       "retweets": 0,
       "text": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge.",
@@ -235,10 +235,10 @@
         "AI",
         "科技"
       ],
-      "score": 1508,
+      "score": 1741,
       "author": "acossta",
-      "likes": 1489,
-      "views": 744,
+      "likes": 1722,
+      "views": 857,
       "retweets": 0,
       "text": "<a href=\"https:&#x2F;&#x2F;www.theguardian.com&#x2F;technology&#x2F;2026&#x2F;dec&#x2F;29&#x2F;google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas\" rel=\"nofollow\">https:&#x2F;&#x2F;www.theguardian.com&#x2F;technology&#x2F;2026&#x2F;dec&#x2F;29&#x2F;google-sa...</a><p><a href=\"https:&#x2F;&#x2F;www.…",
       "author_name": "acossta"
@@ -282,66 +282,6 @@
       "retweets": 0,
       "text": "AI coding agents use developer cloud credentials, and logs cannot tell who acted. Learn the three layers of AI security and how to govern the cloud layer.",
       "author_name": "cdxabhiram"
-    },
-    {
-      "id": "50938915",
-      "title": "Replit built its own billing – is this the SaaSpocalypse for fintech?",
-      "url": "https://getlago.com/blog/replit-built-its-own-billing-saaspocalypse-fintech",
-      "summary": "Replit built its own billing. What its migration, real-time balances and pricing architecture reveal about build versus buy and fintech defensibility.",
-      "interpretation": "这类内容通常反映金融基础设施、监管边界或客户风险控制正在被重新定义，意味着行业真正的竞争将落在合规与规模效率上。",
-      "publishedAt": "2026-12-17T17:09:23Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 16,
-      "author": "jdenquin",
-      "likes": 3,
-      "views": 0,
-      "retweets": 0,
-      "text": "Replit built its own billing. What its migration, real-time balances and pricing architecture reveal about build versus buy and fintech defensibility.",
-      "author_name": "jdenquin"
-    },
-    {
-      "id": "50922106",
-      "title": "FTC Secures $16M Order Against Klarna for Falsely Promising Buyer Protection",
-      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-secures-16-million-order-against-buy-now-pay-later-fintech-klarna-falsely-promising-buyer",
-      "summary": "Klarna, a major provider of buy now, pay later plans, will pay $16 million to settle Federal Trade Commission allegations that the company deceived consumers by falsely claiming that it provides bu",
-      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-12-16T16:44:42Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 15,
-      "author": "ChrisArchitect",
-      "likes": 1,
-      "views": 0,
-      "retweets": 0,
-      "text": "Klarna, a major provider of buy now, pay later plans, will pay $16 million to settle Federal Trade Commission allegations that the company deceived consumers by falsely claiming that it provides bu",
-      "author_name": "ChrisArchitect"
-    },
-    {
-      "id": "50866944",
-      "title": "Move Fast with Stable Infra: Fintech Engineering in the Age of AI",
-      "url": "https://www.tianjerry.com/blog/move-fast-with-stable-infra-fintech-engineering-ai",
-      "summary": "AI made moving fast a given. In fintech, the edge is stability, security, and data correctness: engineering values built on experience and taste, not speed alone.",
-      "interpretation": "这类内容通常反映金融基础设施、监管边界或客户风险控制正在被重新定义，意味着行业真正的竞争将落在合规与规模效率上。",
-      "publishedAt": "2026-12-12T16:34:54Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 17,
-      "author": "t7y",
-      "likes": 1,
-      "views": 0,
-      "retweets": 0,
-      "text": "AI made moving fast a given. In fintech, the edge is stability, security, and data correctness: engineering values built on experience and taste, not speed alone.",
-      "author_name": "t7y"
     }
   ]
 }
