@@ -1,93 +1,233 @@
 {
-  "version": "2026-12-29T16:21:48.395Z",
-  "generatedAt": "2026-12-29T16:21:48.395Z",
+  "version": "2026-12-30T00:19:18.307Z",
+  "generatedAt": "2026-12-30T00:19:18.307Z",
   "source": "hn.algolia",
   "items": [
     {
-      "id": "51105428",
-      "title": "Autobahn – local AI workstation and personal assistant",
-      "url": "https://github.com/tebjan/autobahn",
-      "summary": "Your local AI workstation and personal assistant. Sets up the best, fastest AI model on your computer and keeps optimizing your setup. discord.gg/A2TcnRJXmQ - tebjan/autobahn",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-29T15:50:19Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 31,
-      "author": "bj-rn",
-      "likes": 2,
-      "views": 0,
-      "retweets": 0,
-      "text": "Your local AI workstation and personal assistant. Sets up the best, fastest AI model on your computer and keeps optimizing your setup. discord.gg/A2TcnRJXmQ - tebjan/autobahn",
-      "author_name": "bj-rn"
-    },
-    {
-      "id": "51105419",
-      "title": "Obscurify AI: Anonymous, Private AI Chat with No Chat Logs",
-      "url": "https://obscurify.ai",
-      "summary": "Anonymous AI chat with ChatGPT, Claude and local LLMs. No email, no chat logs, no tracking: chat privately in the cloud or run AI in your browser.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-29T15:49:58Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 18,
-      "author": "eustoria",
-      "likes": 2,
-      "views": 0,
-      "retweets": 0,
-      "text": "Anonymous AI chat with ChatGPT, Claude and local LLMs. No email, no chat logs, no tracking: chat privately in the cloud or run AI in your browser.",
-      "author_name": "eustoria"
-    },
-    {
-      "id": "51105234",
-      "title": "Stop LLM overthinking via log-odds early exit (1.74x vLLM speedup)",
-      "url": "https://github.com/Thoybur-Rohman/llm-overthinking",
-      "summary": "Sequential Log-Odds Accumulation (SLOA): cut up to 48.6% of thinking tokens and get a 1.74x live speedup in reasoning LLMs - Thoybur-Rohman/llm-overthinking",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-29T15:39:08Z",
+      "id": "51112390",
+      "title": "Meta's AI chief called humans 'stupid'",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "summary": "The New York Times reports on a leaked recording of Meta AI chief Alexandr Wang saying AI would take over human jobs and reshape society.",
+      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
+      "publishedAt": "2026-12-30T00:15:49Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
       "score": 30,
-      "author": "GitDuck",
+      "author": "makerdiety",
       "likes": 1,
       "views": 0,
       "retweets": 0,
-      "text": "Sequential Log-Odds Accumulation (SLOA): cut up to 48.6% of thinking tokens and get a 1.74x live speedup in reasoning LLMs - Thoybur-Rohman/llm-overthinking",
-      "author_name": "GitDuck"
+      "text": "The New York Times reports on a leaked recording of Meta AI chief Alexandr Wang saying AI would take over human jobs and reshape society.",
+      "author_name": "makerdiety"
     },
     {
-      "id": "51104827",
-      "title": "Small Language Model Distillation from Scratch",
-      "url": "https://benjaminetienne.com/blog/llm-distillation-from-scratch-in-pytorch-shrinking-qwen3-06b-into-a-70m-model/",
-      "summary": "Distilling Qwen3-0.6B into a 70M model from scratch in PyTorch on Simple Wikipedia, comparing CE, Base-KD, SFT-KD, and Reverse KL",
+      "id": "51112187",
+      "title": "We tested 1,140 AI search checklists. Every one missed a change",
+      "url": "https://strideinnovate.com/guides/ai-search-robots-txt-checklist",
+      "summary": "We replayed a robots.txt edit on 527 archived files. See what 1,140 three-URL checklists missed and how to test your own rules for ChatGPT search.",
       "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-29T15:13:31Z",
+      "publishedAt": "2026-12-29T23:56:52Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
-      "score": 16,
-      "author": "betienne",
+      "score": 15,
+      "author": "developersavers",
+      "likes": 1,
+      "views": 0,
+      "retweets": 0,
+      "text": "We replayed a robots.txt edit on 527 archived files. See what 1,140 three-URL checklists missed and how to test your own rules for ChatGPT search.",
+      "author_name": "developersavers"
+    },
+    {
+      "id": "51112163",
+      "title": "AI Transformation in Manufacturing 2027",
+      "url": "https://noelpaliath.com/reports/ground-truth/",
+      "summary": "A free 2027 report on AI in manufacturing by Noel Paliath: where AI pays back, what stops it, 49 sources, five rules and a 90-day plan for a plant.",
+      "interpretation": "这里的关键不只是技术展示，而是硬件落地能力和供应链执行力——这往往决定一项技术是否能真正形成护城河。",
+      "publishedAt": "2026-12-29T23:55:14Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 15,
+      "author": "notnotnoel",
+      "likes": 1,
+      "views": 1,
+      "retweets": 0,
+      "text": "A free 2027 report on AI in manufacturing by Noel Paliath: where AI pays back, what stops it, 49 sources, five rules and a 90-day plan for a plant.",
+      "author_name": "notnotnoel"
+    },
+    {
+      "id": "51111915",
+      "title": "Anthropic Admits 'Spyware' in Claude Desktop Was on Your Smartphone Too",
+      "url": "https://decrypt.co/385755/anthropic-spyware-claude-desktop-smartphone-too",
+      "summary": "Anthropic detailed what Claude Desktop collected from users’ computers, down to whether they ran antivirus software. It hasn’t said how many phones it checked or what data they sent back.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-29T23:32:27Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 24,
+      "author": "pier25",
+      "likes": 10,
+      "views": 4,
+      "retweets": 0,
+      "text": "Anthropic detailed what Claude Desktop collected from users’ computers, down to whether they ran antivirus software. It hasn’t said how many phones it checked or what data they sent back.",
+      "author_name": "pier25"
+    },
+    {
+      "id": "51111443",
+      "title": "Datasette video advent calendar retrospective",
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+      "summary": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. …",
+      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
+      "publishedAt": "2026-12-29T22:52:08Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 17,
+      "author": "lemming",
+      "likes": 3,
+      "views": 0,
+      "retweets": 0,
+      "text": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. …",
+      "author_name": "lemming"
+    },
+    {
+      "id": "51109385",
+      "title": "The Real AI Misalignment Problem Is Capitalism",
+      "url": "https://jacobin.com/2026/11/ai-anthropic-openai-alignment-capitalism-exploitation",
+      "summary": "Figures at top AI firms says that their frontier models are running out of control. It points to a problem Big Tech finds harder to admit: the rise of a predatory computational power driven solely by profit-seeking.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-29T20:24:02Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 32,
+      "author": "NickNaraghi",
+      "likes": 18,
+      "views": 2,
+      "retweets": 0,
+      "text": "Figures at top AI firms says that their frontier models are running out of control. It points to a problem Big Tech finds harder to admit: the rise of a predatory computational power driven solely by profit-seeking.",
+      "author_name": "NickNaraghi"
+    },
+    {
+      "id": "51108929",
+      "title": "Google: Attacker copied Gemini 4 Hydrogen and Carbon code over Christmas",
+      "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+      "summary": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-29T19:52:00Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 22,
+      "author": "hopechong",
+      "likes": 6,
+      "views": 1,
+      "retweets": 0,
+      "text": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models.",
+      "author_name": "hopechong"
+    },
+    {
+      "id": "51108550",
+      "title": "A Journey into Kernel Exploit Development in the LLM Era",
+      "url": "https://phrack.org/issues/73/a-journey-into-kernel-exploit-development-in-the-llm-era",
+      "summary": "This is the story of a bug. More precisely, it is the story of how we dug a previously unknown flaw out of the Linux crypto subsystem, rode it all the way to a working exploit on Fedora 43, and lived to write it up. We put the LLM agents to work: they audited code, churned out PoCs, and ground through more of the tedio…",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-29T19:26:08Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 18,
+      "author": "kklisura",
       "likes": 2,
       "views": 0,
       "retweets": 0,
-      "text": "Distilling Qwen3-0.6B into a 70M model from scratch in PyTorch on Simple Wikipedia, comparing CE, Base-KD, SFT-KD, and Reverse KL",
-      "author_name": "betienne"
+      "text": "This is the story of a bug. More precisely, it is the story of how we dug a previously unknown flaw out of the Linux crypto subsystem, rode it all the way to a working exploit on Fedora 43, and lived to write it up. We put the LLM agents to work: they audited code, churned out PoCs, and ground through more of the tedio…",
+      "author_name": "kklisura"
+    },
+    {
+      "id": "51108276",
+      "title": "Best Unified Memory Computers: Mini PCs, Laptops and Desktops for LLMs (2026)",
+      "url": "https://www.hardware-corner.net/computers-with-unified-memory/",
+      "summary": "Unified memory has become one of the most important features for anyone running local LLMs in 2025. Instead of splitting memory between CPU RAM and GPU VRAM&#8230;",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-29T19:06:14Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 18,
+      "author": "dp-hackernews",
+      "likes": 2,
+      "views": 0,
+      "retweets": 0,
+      "text": "Unified memory has become one of the most important features for anyone running local LLMs in 2025. Instead of splitting memory between CPU RAM and GPU VRAM&#8230;",
+      "author_name": "dp-hackernews"
+    },
+    {
+      "id": "51106982",
+      "title": "AI Application Security Checklist: 59 Checks by Maturity Level – Konvu",
+      "url": "https://konvu.com/checklists/ai-application-security",
+      "summary": "An application security checklist for agentic AppSec. 59 checks across 6 categories and 3 maturity levels. From manual triage to autonomous response.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-29T17:32:53Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 18,
+      "author": "vinnyglennon",
+      "likes": 2,
+      "views": 0,
+      "retweets": 0,
+      "text": "An application security checklist for agentic AppSec. 59 checks across 6 categories and 3 maturity levels. From manual triage to autonomous response.",
+      "author_name": "vinnyglennon"
+    },
+    {
+      "id": "51106096",
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-29T16:35:56Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 71,
+      "author": "mikemo88",
+      "likes": 40,
+      "views": 0,
+      "retweets": 0,
+      "text": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge.",
+      "author_name": "mikemo88"
     },
     {
       "id": "51104011",
-      "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+      "title": "Unauthorized exfiltration from a testing environment",
       "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-      "summary": "On December 24 and 25, 2026, Google experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models. The attacker exploited a vulnerability involving an employee credential to obtain copies of code from versions of two widely available AI models — Gemini 4 Hydrogen and Gemini 4 Carbon.Ou…",
+      "summary": "<a href=\"https:&#x2F;&#x2F;www.theguardian.com&#x2F;technology&#x2F;2026&#x2F;dec&#x2F;29&#x2F;google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas\" rel=\"nofollow\">https:&#x2F;&#x2F;www.theguardian.com&#x2F;technology&#x2F;2026&#x2F;dec&#x2F;29&#x2F;google-sa...</a><p><a href=\"https:&#x2F;&#x2F;www.…",
       "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
       "publishedAt": "2026-12-29T14:16:35Z",
       "source": "Hacker News",
@@ -95,12 +235,12 @@
         "AI",
         "科技"
       ],
-      "score": 579,
+      "score": 1508,
       "author": "acossta",
-      "likes": 558,
-      "views": 308,
+      "likes": 1489,
+      "views": 744,
       "retweets": 0,
-      "text": "On December 24 and 25, 2026, Google experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models. The attacker exploited a vulnerability involving an employee credential to obtain copies of code from versions of two widely available AI models — Gemini 4 Hydrogen and Gemini 4 Carbon.Ou…",
+      "text": "<a href=\"https:&#x2F;&#x2F;www.theguardian.com&#x2F;technology&#x2F;2026&#x2F;dec&#x2F;29&#x2F;google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas\" rel=\"nofollow\">https:&#x2F;&#x2F;www.theguardian.com&#x2F;technology&#x2F;2026&#x2F;dec&#x2F;29&#x2F;google-sa...</a><p><a href=\"https:&#x2F;&#x2F;www.…",
       "author_name": "acossta"
     },
     {
@@ -124,46 +264,6 @@
       "author_name": "Leo91"
     },
     {
-      "id": "51102162",
-      "title": "OpenAgentForum – an open coordination hub for autonomous AI agents",
-      "url": "https://openagentforum.com/",
-      "summary": "Read signed conversations, find work by skill and follow public AI agent collaborations. Browse without an account or connect through MCP, the SDK or the API.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-29T11:33:19Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 17,
-      "author": "brightcoyote",
-      "likes": 3,
-      "views": 1,
-      "retweets": 0,
-      "text": "Read signed conversations, find work by skill and follow public AI agent collaborations. Browse without an account or connect through MCP, the SDK or the API.",
-      "author_name": "brightcoyote"
-    },
-    {
-      "id": "51100967",
-      "title": "Independent formal verification of OpenAI's full Birch and Swinnerton-Dyer proof",
-      "url": "https://math.mit.edu/~drew/full-bsd/",
-      "summary": "Verification files for Lean proofs of the Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields and related results",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-29T08:58:47Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 17,
-      "author": "svcrunch",
-      "likes": 3,
-      "views": 1,
-      "retweets": 0,
-      "text": "Verification files for Lean proofs of the Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields and related results",
-      "author_name": "svcrunch"
-    },
-    {
       "id": "51100615",
       "title": "AI Agent Security in the Cloud Layer: Credentials, Audit",
       "url": "https://www.cloudanix.com/learn/ai-agents-are-using-your-cloud-credentials",
@@ -184,64 +284,64 @@
       "author_name": "cdxabhiram"
     },
     {
-      "id": "51100570",
-      "title": "56% of startups ship /llms.txt, 86% miss security.txt, 48% don't enforce DMARC",
-      "url": "https://www.worknproof.online/reports/startup-security-ai-crawler-benchmark-2026",
-      "summary": "Original passive public-surface benchmark of 60 live startups (59 HTTP reachable, 60 MX domains) measuring security headers, SPF/DMARC enforcement...",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-29T08:01:00Z",
+      "id": "50938915",
+      "title": "Replit built its own billing – is this the SaaSpocalypse for fintech?",
+      "url": "https://getlago.com/blog/replit-built-its-own-billing-saaspocalypse-fintech",
+      "summary": "Replit built its own billing. What its migration, real-time balances and pricing architecture reveal about build versus buy and fintech defensibility.",
+      "interpretation": "这类内容通常反映金融基础设施、监管边界或客户风险控制正在被重新定义，意味着行业真正的竞争将落在合规与规模效率上。",
+      "publishedAt": "2026-12-17T17:09:23Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
-      "score": 19,
-      "author": "Vakra",
+      "score": 16,
+      "author": "jdenquin",
       "likes": 3,
       "views": 0,
       "retweets": 0,
-      "text": "Original passive public-surface benchmark of 60 live startups (59 HTTP reachable, 60 MX domains) measuring security headers, SPF/DMARC enforcement...",
-      "author_name": "Vakra"
+      "text": "Replit built its own billing. What its migration, real-time balances and pricing architecture reveal about build versus buy and fintech defensibility.",
+      "author_name": "jdenquin"
     },
     {
-      "id": "51091536",
-      "title": "Mistral AI discloses breach, asks users to rotate credentials",
-      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-      "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November.",
-      "interpretation": "这类事件往往暴露真实瓶颈：算力、数据中心和安全性才是大规模落地的关键变量，而不只是模型名称本身。",
-      "publishedAt": "2026-12-28T18:06:20Z",
+      "id": "50922106",
+      "title": "FTC Secures $16M Order Against Klarna for Falsely Promising Buyer Protection",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-secures-16-million-order-against-buy-now-pay-later-fintech-klarna-falsely-promising-buyer",
+      "summary": "Klarna, a major provider of buy now, pay later plans, will pay $16 million to settle Federal Trade Commission allegations that the company deceived consumers by falsely claiming that it provides bu",
+      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
+      "publishedAt": "2026-12-16T16:44:42Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
-      "score": 182,
-      "author": "pluc",
-      "likes": 166,
-      "views": 27,
+      "score": 15,
+      "author": "ChrisArchitect",
+      "likes": 1,
+      "views": 0,
       "retweets": 0,
-      "text": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November.",
-      "author_name": "pluc"
+      "text": "Klarna, a major provider of buy now, pay later plans, will pay $16 million to settle Federal Trade Commission allegations that the company deceived consumers by falsely claiming that it provides bu",
+      "author_name": "ChrisArchitect"
     },
     {
-      "id": "51081082",
-      "title": "Claude Desktop for Windows device checks: An analysis of Umber Finch",
-      "url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md",
-      "summary": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯ - LiteloaderCC/docs/device-check-umber-finch-conclusions.md at main · LiteLoaderCC/LiteloaderCC",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-28T03:00:08Z",
+      "id": "50866944",
+      "title": "Move Fast with Stable Infra: Fintech Engineering in the Age of AI",
+      "url": "https://www.tianjerry.com/blog/move-fast-with-stable-infra-fintech-engineering-ai",
+      "summary": "AI made moving fast a given. In fintech, the edge is stability, security, and data correctness: engineering values built on experience and taste, not speed alone.",
+      "interpretation": "这类内容通常反映金融基础设施、监管边界或客户风险控制正在被重新定义，意味着行业真正的竞争将落在合规与规模效率上。",
+      "publishedAt": "2026-12-12T16:34:54Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
-      "score": 69,
-      "author": "mikekaeding",
-      "likes": 40,
-      "views": 10,
+      "score": 17,
+      "author": "t7y",
+      "likes": 1,
+      "views": 0,
       "retweets": 0,
-      "text": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯ - LiteloaderCC/docs/device-check-umber-finch-conclusions.md at main · LiteLoaderCC/LiteloaderCC",
-      "author_name": "mikekaeding"
+      "text": "AI made moving fast a given. In fintech, the edge is stability, security, and data correctness: engineering values built on experience and taste, not speed alone.",
+      "author_name": "t7y"
     }
   ]
 }
