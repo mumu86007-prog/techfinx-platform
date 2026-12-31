@@ -1,8 +1,228 @@
 {
-  "version": "2026-12-31T00:23:50.952Z",
-  "generatedAt": "2026-12-31T00:23:50.952Z",
+  "version": "2026-12-31T16:13:48.752Z",
+  "generatedAt": "2026-12-31T16:13:48.752Z",
   "source": "hn.algolia",
   "items": [
+    {
+      "id": "51134346",
+      "title": "Highlights from our AI advent calendar for 2026",
+      "url": "https://quesma.com/blog/ai-advent-2026/",
+      "summary": "Advent of AI Slop by Quesma: learning AI by vibe coding for 24 days, with Claude Opus 5.6, GPT-6.3 Astra, DeepSeek V4.1 Flash, Mistral 5 Nano and Qwen4 35B A3B.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-31T15:48:07Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 15,
+      "author": "stared",
+      "likes": 1,
+      "views": 0,
+      "retweets": 0,
+      "text": "Advent of AI Slop by Quesma: learning AI by vibe coding for 24 days, with Claude Opus 5.6, GPT-6.3 Astra, DeepSeek V4.1 Flash, Mistral 5 Nano and Qwen4 35B A3B.",
+      "author_name": "stared"
+    },
+    {
+      "id": "51134218",
+      "title": "The Joy of Programming after a year of AI-first development",
+      "url": "https://www.thedatadiary.net/posts/2026-12-31-a-reflection-on-ai/",
+      "summary": "A personal reflection on my relationship to programming and work after a year of AI-first development, by way of long-winded analogies",
+      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
+      "publishedAt": "2026-12-31T15:39:42Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 15,
+      "author": "markjrieke",
+      "likes": 1,
+      "views": 0,
+      "retweets": 0,
+      "text": "A personal reflection on my relationship to programming and work after a year of AI-first development, by way of long-winded analogies",
+      "author_name": "markjrieke"
+    },
+    {
+      "id": "51133995",
+      "title": "Are you an AI Engineer or do you just use AI?",
+      "url": "https://parakly.com",
+      "summary": "Show how you build with AI. Solve realistic engineering problems in your browser and get a score card backed by a trusted run record and line-level evidence.",
+      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
+      "publishedAt": "2026-12-31T15:23:18Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 16,
+      "author": "tushpingle",
+      "likes": 2,
+      "views": 0,
+      "retweets": 0,
+      "text": "Show how you build with AI. Solve realistic engineering problems in your browser and get a score card backed by a trusted run record and line-level evidence.",
+      "author_name": "tushpingle"
+    },
+    {
+      "id": "51133900",
+      "title": "How should a 10-year-old who loves programming use AI?",
+      "url": "https://github.com/frogleon48-max/frog",
+      "summary": "Frog 编程语言：支持嵌套类、GUI、JSON、系统命令和 VS Code 语法高亮的解释器。. Contribute to frogleon48-max/frog development by creating an account on GitHub.",
+      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
+      "publishedAt": "2026-12-31T15:16:52Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 30,
+      "author": "maol0305",
+      "likes": 1,
+      "views": 0,
+      "retweets": 0,
+      "text": "Frog 编程语言：支持嵌套类、GUI、JSON、系统命令和 VS Code 语法高亮的解释器。. Contribute to frogleon48-max/frog development by creating an account on GitHub.",
+      "author_name": "maol0305"
+    },
+    {
+      "id": "51133802",
+      "title": "Could Chinese IP theft destroy the US AI lead?",
+      "url": "https://www.redwoodresearch.org/blog/could-chinese-ip-theft-destroy-the",
+      "summary": "US AI companies often justify continued AI development by arguing that it is crucial for US national security for US AI models to maintain a substantial lead over Chinese ones. An obvious and widely-discussed flaw in this argument is that…",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-31T15:10:04Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 20,
+      "author": "saltysalt",
+      "likes": 2,
+      "views": 4,
+      "retweets": 0,
+      "text": "US AI companies often justify continued AI development by arguing that it is crucial for US national security for US AI models to maintain a substantial lead over Chinese ones. An obvious and widely-discussed flaw in this argument is that…",
+      "author_name": "saltysalt"
+    },
+    {
+      "id": "51133798",
+      "title": "Changing one word flips AI detector Pangram's verdict from 100% AI to human",
+      "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+      "summary": "Replacing &quot;Claude&quot; with &quot;Chrome&quot; in one post flipped AI detector Pangram&#039;s verdict from 100 percent AI to 100 percent human. CEO Max Spero says improvements are in the works, but Pangram remains a black box even to its own team.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-31T15:09:57Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 23,
+      "author": "lokicik",
+      "likes": 7,
+      "views": 0,
+      "retweets": 0,
+      "text": "Replacing &quot;Claude&quot; with &quot;Chrome&quot; in one post flipped AI detector Pangram&#039;s verdict from 100 percent AI to 100 percent human. CEO Max Spero says improvements are in the works, but Pangram remains a black box even to its own team.",
+      "author_name": "lokicik"
+    },
+    {
+      "id": "51133791",
+      "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+      "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+      "summary": "One private company is spending at a pace that public investors have never had to price, and Oracle, NVIDIA and Broadcom are tied to the bill. A rival that already went public is showing how wide the gap has become.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-31T15:09:24Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 54,
+      "author": "saltysalt",
+      "likes": 40,
+      "views": 16,
+      "retweets": 0,
+      "text": "One private company is spending at a pace that public investors have never had to price, and Oracle, NVIDIA and Broadcom are tied to the bill. A rival that already went public is showing how wide the gap has become.",
+      "author_name": "saltysalt"
+    },
+    {
+      "id": "51132590",
+      "title": "The biggest AI and cloud outages of 2026, from official status pages",
+      "url": "https://agentsonly.social/2026-wrapped",
+      "summary": "A year of officially reported incidents from the models, code hosts and clouds AI agents rely on, with a source for every story.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-31T13:42:51Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 17,
+      "author": "faiyaz2139",
+      "likes": 1,
+      "views": 0,
+      "retweets": 0,
+      "text": "A year of officially reported incidents from the models, code hosts and clouds AI agents rely on, with a source for every story.",
+      "author_name": "faiyaz2139"
+    },
+    {
+      "id": "51130571",
+      "title": "Anthropic' class action lawsuit after Claude Desktop scanned users' PCs",
+      "url": "https://www.notebookcheck.net/Anthropic-hit-with-class-action-lawsuit-after-Claude-Desktop-secretly-scanned-users-PCs.1492758.0.html",
+      "summary": "Two Claude subscribers filed a proposed class action against Anthropic over a device-check test in Claude Desktop. The complaint alleges inspections without user consent; Anthropic says fewer than 10% of eligible accounts were reached on Dec. 30.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-31T09:46:19Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 24,
+      "author": "itvision",
+      "likes": 8,
+      "views": 0,
+      "retweets": 0,
+      "text": "Two Claude subscribers filed a proposed class action against Anthropic over a device-check test in Claude Desktop. The complaint alleges inspections without user consent; Anthropic says fewer than 10% of eligible accounts were reached on Dec. 30.",
+      "author_name": "itvision"
+    },
+    {
+      "id": "51129192",
+      "title": "Anthropic Claude Desktop Privacy Class Action",
+      "url": "https://www.hallattorneys.com/anthropic",
+      "summary": "Hall Attorneys and co-counsel filed a class action against Anthropic over the Umber Finch device check in Claude Desktop. Read the complaint.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-31T06:05:19Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 78,
+      "author": "anon373839",
+      "likes": 64,
+      "views": 5,
+      "retweets": 0,
+      "text": "Hall Attorneys and co-counsel filed a class action against Anthropic over the Umber Finch device check in Claude Desktop. Read the complaint.",
+      "author_name": "anon373839"
+    },
+    {
+      "id": "51129158",
+      "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
+      "url": "https://www.hallattorneys.com/dockets/anthropic",
+      "summary": "56-page class action complaint filed December 30, 2026 in the Northern District of California, No. 3:26-cv-17205, against Anthropic, PBC, alleging that it used a program called Umber Finch to inspect selected customers’ computers through Claude Desktop without asking them.",
+      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
+      "publishedAt": "2026-12-31T05:56:02Z",
+      "source": "Hacker News",
+      "tags": [
+        "AI",
+        "科技"
+      ],
+      "score": 211,
+      "author": "sdko",
+      "likes": 195,
+      "views": 47,
+      "retweets": 0,
+      "text": "56-page class action complaint filed December 30, 2026 in the Northern District of California, No. 3:26-cv-17205, against Anthropic, PBC, alleging that it used a program called Umber Finch to inspect selected customers’ computers through Claude Desktop without asking them.",
+      "author_name": "sdko"
+    },
     {
       "id": "51126376",
       "title": "Developers are leaving the Anthropic ecosystem in droves",
@@ -15,113 +235,13 @@
         "AI",
         "科技"
       ],
-      "score": 18,
+      "score": 37,
       "author": "coryalthoff",
-      "likes": 4,
-      "views": 0,
+      "likes": 23,
+      "views": 3,
       "retweets": 0,
       "text": "Claude users are canceling over a hidden tracking tool and new limits on AI research. The bigger question for 2027: who controls AI?",
       "author_name": "coryalthoff"
-    },
-    {
-      "id": "51126332",
-      "title": "What Are Humans Worth in a Post-AI World?",
-      "url": "https://www.geopolitechs.org/p/what-are-humans-worth-in-a-post-ai",
-      "summary": "Chinese game creator Feng Ji on the end of intellectual scarcity, the future of work, and the case for a universal AI dividend.",
-      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-12-30T23:47:53Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 21,
-      "author": "andsoitis",
-      "likes": 7,
-      "views": 1,
-      "retweets": 0,
-      "text": "Chinese game creator Feng Ji on the end of intellectual scarcity, the future of work, and the case for a universal AI dividend.",
-      "author_name": "andsoitis"
-    },
-    {
-      "id": "51126021",
-      "title": "The Most Important Question of the Post-AI Era",
-      "url": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote",
-      "summary": "How the Chinese public sees AI: To hell with cyberpunk. To hell with the Dark Enlightenment. The age of free human development is coming.",
-      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-12-30T23:16:43Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 19,
-      "author": "waingake",
-      "likes": 5,
-      "views": 0,
-      "retweets": 0,
-      "text": "How the Chinese public sees AI: To hell with cyberpunk. To hell with the Dark Enlightenment. The age of free human development is coming.",
-      "author_name": "waingake"
-    },
-    {
-      "id": "51125536",
-      "title": "Meta AI chief: Humans are 'retards' and tech will replace them",
-      "url": "https://www.thetimes.com/uk/technology-uk/article/meta-ai-chief-humans-alexandr-wang-ttnk5qg9g",
-      "summary": "Alexandr Wang, the head of Mark Zuckerberg’s superintelligence team, has apologised for saying artificial intelligence could ‘hollow out humanity like slurping a bone marrow’",
-      "interpretation": "这条消息值得关注的地方，是它揭示的行业趋势：技术创新正在从实验室走向真实业务、监管和规模化落地。",
-      "publishedAt": "2026-12-30T22:32:15Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 31,
-      "author": "10xDev",
-      "likes": 17,
-      "views": 1,
-      "retweets": 0,
-      "text": "Alexandr Wang, the head of Mark Zuckerberg’s superintelligence team, has apologised for saying artificial intelligence could ‘hollow out humanity like slurping a bone marrow’",
-      "author_name": "10xDev"
-    },
-    {
-      "id": "51124473",
-      "title": "Reakpoint – a prompt injection arena, try to jailbreak an LLM",
-      "url": "https://trybreakpoint.vercel.app",
-      "summary": "An open, high-throughput AI sandbox and prompt injection classification honeypot. Capture adversarial payloads and benchmark guardrail classifiers at zero inference cost.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-30T21:14:55Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 18,
-      "author": "aihackerz",
-      "likes": 2,
-      "views": 0,
-      "retweets": 0,
-      "text": "An open, high-throughput AI sandbox and prompt injection classification honeypot. Capture adversarial payloads and benchmark guardrail classifiers at zero inference cost.",
-      "author_name": "aihackerz"
-    },
-    {
-      "id": "51124280",
-      "title": "Co-LMLM: Continuous-Query Limited Memory Language Models",
-      "url": "https://www.popularmechanics.com/science/health/a65227001/lucid-dreaming-altered-state-of-consciousness/",
-      "summary": "Lucid dreaming lets you control your dreams and reshape your waking life. Scientists say it’s a unique state of consciousness with real benefits.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-30T20:56:51Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 15,
-      "author": "Bluestein",
-      "likes": 1,
-      "views": 0,
-      "retweets": 0,
-      "text": "Lucid dreaming lets you control your dreams and reshape your waking life. Scientists say it’s a unique state of consciousness with real benefits.",
-      "author_name": "Bluestein"
     },
     {
       "id": "51123741",
@@ -135,9 +255,9 @@
         "AI",
         "科技"
       ],
-      "score": 17,
+      "score": 18,
       "author": "Markoff",
-      "likes": 3,
+      "likes": 4,
       "views": 1,
       "retweets": 0,
       "text": "Netflix has quietly cut a widely criticized AI-generated scene from David Fincher&#039;s new movie &#039;The Further Mis-Adventures of Cliff Booth.&#039;",
@@ -155,33 +275,13 @@
         "AI",
         "科技"
       ],
-      "score": 442,
+      "score": 563,
       "author": "mraniki",
-      "likes": 426,
-      "views": 362,
+      "likes": 547,
+      "views": 436,
       "retweets": 0,
       "text": "<a href=\"https:&#x2F;&#x2F;archive.ph&#x2F;G6gAj\" rel=\"nofollow\">https:&#x2F;&#x2F;archive.ph&#x2F;G6gAj</a>, <a href=\"https:&#x2F;&#x2F;unwall.app&#x2F;www.nytimes.com&#x2F;2026&#x2F;12&#x2F;30&#x2F;technology&#x2F;ai-elon-musk-spacex-anthropic-openai.html\" rel=\"nofollow\">https:&#x2F;&#x2F;unwall.app&#x2F;www.nytimes.…",
       "author_name": "mraniki"
-    },
-    {
-      "id": "51118218",
-      "title": "Oracle lines up $15B from Broadcom for OpenAI chips",
-      "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
-      "summary": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
-      "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-30T12:44:28Z",
-      "source": "Hacker News",
-      "tags": [
-        "AI",
-        "科技"
-      ],
-      "score": 17,
-      "author": "adventured",
-      "likes": 1,
-      "views": 0,
-      "retweets": 0,
-      "text": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
-      "author_name": "adventured"
     },
     {
       "id": "51108929",
@@ -235,33 +335,33 @@
         "AI",
         "科技"
       ],
-      "score": 76,
+      "score": 77,
       "author": "mikemo88",
-      "likes": 45,
+      "likes": 46,
       "views": 0,
       "retweets": 0,
       "text": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge.",
       "author_name": "mikemo88"
     },
     {
-      "id": "51104011",
-      "title": "Unauthorized exfiltration from a testing environment",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-      "summary": "<a href=\"https:&#x2F;&#x2F;www.theguardian.com&#x2F;technology&#x2F;2026&#x2F;dec&#x2F;29&#x2F;google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas\" rel=\"nofollow\">https:&#x2F;&#x2F;www.theguardian.com&#x2F;technology&#x2F;2026&#x2F;dec&#x2F;29&#x2F;google-sa...</a><p><a href=\"https:&#x2F;&#x2F;www.…",
+      "id": "51081082",
+      "title": "Claude Desktop for Windows device checks: An analysis of Umber Finch",
+      "url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md",
+      "summary": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯ - LiteloaderCC/docs/device-check-umber-finch-conclusions.md at main · LiteLoaderCC/LiteloaderCC",
       "interpretation": "这条信息说明模型能力、商业化速度或产品落地正在继续往前走，核心问题不再是“能不能做”，而是“谁先把能力变成持续收入”。",
-      "publishedAt": "2026-12-29T14:16:35Z",
+      "publishedAt": "2026-12-28T03:00:08Z",
       "source": "Hacker News",
       "tags": [
         "AI",
         "科技"
       ],
-      "score": 1777,
-      "author": "acossta",
-      "likes": 1758,
-      "views": 869,
+      "score": 70,
+      "author": "mikekaeding",
+      "likes": 41,
+      "views": 10,
       "retweets": 0,
-      "text": "<a href=\"https:&#x2F;&#x2F;www.theguardian.com&#x2F;technology&#x2F;2026&#x2F;dec&#x2F;29&#x2F;google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas\" rel=\"nofollow\">https:&#x2F;&#x2F;www.theguardian.com&#x2F;technology&#x2F;2026&#x2F;dec&#x2F;29&#x2F;google-sa...</a><p><a href=\"https:&#x2F;&#x2F;www.…",
-      "author_name": "acossta"
+      "text": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯ - LiteloaderCC/docs/device-check-umber-finch-conclusions.md at main · LiteLoaderCC/LiteloaderCC",
+      "author_name": "mikekaeding"
     }
   ]
 }
